@@ -1,0 +1,2522 @@
+{
+  "1": {
+    "title": "Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis",
+    "lead": "",
+    "blocks": []
+  },
+  "2": {
+    "title": "A uniformly bounded difference",
+    "lead": "How closely can a trace measured in a gauge ensemble follow an arithmetic tally at every real cutoff?",
+    "blocks": [
+      [
+        "h",
+        "Abstract"
+      ],
+      [
+        "p",
+        "We assign one oriented square to each ordinary prime p, prescribe a perimeter log p, and put an SU(2) matrix on every edge. A square has two possible conjugacy classes of holonomy. Their relative Wilson weights give a negative central sign with probability p⁻⁴. The same sign persists through every winding of that square. The geometry selects precisely the powers pᵏ ≤ x."
+      ],
+      [
+        "p",
+        "Let S denote the tally of the prescribed phases and G the mean normalized Wilson-trace tally. Even windings contribute equally. For odd windings, a trigonometric telescoping identity controls an entire prime row uniformly in the number of terms. Its cost is summable over the primes. For every real x ≥ 1 we obtain"
+      ],
+      [
+        "math",
+        "|S(x)-G(x)|\\leq \\frac{1}{2}\\left(1-\\frac{1}{\\lfloor x\\rfloor}\\right)<\\frac{1}{2}."
+      ],
+      [
+        "p",
+        "The same bound yields an absolute discrepancy below one on every finite interval. Independence across squares gives an exact finite variance and a uniform second-moment bound for a single field. Comparison with the ordinary Chebyshev function then makes centering G at square-root scale equivalent to the Riemann hypothesis, with the exponent quantified over every positive ε."
+      ],
+      [
+        "h",
+        "Scope of the physical model"
+      ],
+      [
+        "p",
+        "The construction specifies the prime lengths and the phase distribution. The dynamical question for a common-coupling interacting lattice law is whether its transport statistics can generate comparable arithmetic information independently. This paper supplies a calibrated example and a criterion against which such a law can be tested."
+      ]
+    ]
+  },
+  "3": {
+    "title": "Contents",
+    "lead": "The proof can be read in either direction. Start with Chapter 3 for the half-unit estimate or with Chapter 5 for the arithmetic criterion.",
+    "blocks": [
+      [
+        "toc",
+        ""
+      ]
+    ]
+  },
+  "4": {
+    "title": "How to read the claims",
+    "lead": "Four kinds of evidence enter the paper. Each answers a different mathematical question.",
+    "blocks": [
+      [
+        "table",
+        {
+          "headers": [
+            "Claim",
+            "What verifies it",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Half-unit tracking",
+              "Explicit prime-row bound for every real x ≥ 1",
+              "23–32"
+            ],
+            [
+              "Sample and window theorems",
+              "Product law, variance, endpoint comparison",
+              "33–41"
+            ],
+            [
+              "Centering G implies RH",
+              "Mellin transform, holomorphic continuation, zero exclusion",
+              "42–50"
+            ],
+            [
+              "RH implies centering G",
+              "Published Chebyshev estimate with exact mathematical transfer",
+              "51–52"
+            ],
+            [
+              "Finite observations",
+              "Reproducible enclosures and independent matrix checks",
+              "53–59"
+            ],
+            [
+              "Formal evidence",
+              "Typed statements, proof terms, per-declaration axiom audit",
+              "60–88"
+            ]
+          ]
+        }
+      ],
+      [
+        "h",
+        "The role of each hypothesis"
+      ],
+      [
+        "p",
+        "The prime-labelled square ensemble is a probability model defined in the paper. Its tracking theorem holds without the Riemann hypothesis. The theorem in the reverse arithmetic direction begins with a bound on G valid for every positive exponent allowance. The forward direction imports the classical consequence of RH for ψ as a named mathematical input."
+      ],
+      [
+        "p",
+        "Blue source references take the reader to an exact declaration and its proof. The file and original source lines appear next to the reference. The appendix prints the proof code in source order. The PDF also embeds the complete files. When a declaration checks an algebraic part of a geometric argument, the proof identifies that part. Calculations marked as quadrature are numerical diagnostics. Statements that use exact enclosures specify their certificate separately."
+      ]
+    ]
+  },
+  "5": {
+    "title": "Notation and cutoff conventions",
+    "lead": "A change of tally, cutoff convention or sampling rule changes the question being answered.",
+    "blocks": [
+      [
+        "table",
+        {
+          "headers": [
+            "Symbol",
+            "Definition in this edition"
+          ],
+          "rows": [
+            [
+              "p, k, x",
+              "An ordinary prime, a positive winding, and a real cutoff x ≥ 1."
+            ],
+            [
+              "N, Kₚ",
+              "N = ⌊x⌋ and Kₚ is the largest k ≥ 0 such that pᵏ ≤ N."
+            ],
+            [
+              "θₚ, zₚ",
+              "The prescribed SU(2) eigenphase and zₚ = exp(iθₚ)."
+            ],
+            [
+              "σₚ, δₚ",
+              "The random central sign and its negative probability δₚ = p⁻⁴."
+            ],
+            [
+              "ψ(x)",
+              "Sum of log p over the admitted prime powers."
+            ],
+            [
+              "S(x)",
+              "The same sum weighted by the real part of zₚᵏ."
+            ],
+            [
+              "F(x,ω), G(x)",
+              "A single-field Wilson tally and its expectation under the sign law."
+            ],
+            [
+              "ΔₕF(x)",
+              "The increment F(x+h)−F(x), with the left endpoint excluded."
+            ]
+          ]
+        }
+      ],
+      [
+        "h",
+        "Quantifiers at a real cutoff"
+      ],
+      [
+        "p",
+        "At x = pᵏ the winding k already contributes. Between consecutive integers every tally is constant, while the centering function x continues to move. The board therefore receives both integer records and proofs for all real cutoffs."
+      ],
+      [
+        "p",
+        "An estimate Oε(x¹ᐟ²⁺ε) for every ε > 0 allows its multiplicative constant and onset to depend on ε. The half-unit theorem has one explicit constant and begins at x = 1. The phrase “square-root criterion” throughout the paper uses the quantified exponent convention stated in Chapter 5."
+      ]
+    ]
+  },
+  "6": {
+    "title": "The open strip and its gauge coordinates",
+    "lead": "The first model has a fixed, finite interaction and a conditional law that can be written down on every fibre. Its elementary geometry explains exactly which variables survive.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 1.1. One independent face variable per square"
+      ],
+      [
+        "p",
+        "Take two horizontal paths with vertices b₀,…,bₘ and t₀,…,tₘ, where m ≥ 1. Join bⱼ to tⱼ for every j. Give each oriented edge a matrix in SU(2), the group of unitary two-by-two matrices of determinant one. The opposite orientation carries the inverse. The strip has 2m + 2 vertices, 3m + 1 unoriented edges and Dₘ = 6m + 2 oriented edges. Modulo gauge transformations fixed at b₀, its fields have exactly m independent SU(2) coordinates."
+      ],
+      [
+        "p",
+        "Proof. The bottom row and all m + 1 rungs form a connected subgraph with 2m + 1 edges. Removing any one disconnects it, so it is a spanning tree. Starting with the identity frame at b₀, successively choose the frame at each child to set its incoming tree transport to the identity. The tree has a unique root-to-child path, so every choice is forced and consistent. Each remaining top edge therefore specifies one arbitrary matrix. Orient it leftwards. The counterclockwise face product, moved to the root along the tree, equals this matrix. Conversely these m matrices and identity tree transports give the unique representative. Conditional on the original tree transports, the transformed top edges are independent Haar under the reference measure: their left and right multipliers are fixed. Integrating the tree fields preserves product Haar. Restoring the root frame conjugates every face matrix together."
+      ],
+      [
+        "figure",
+        {
+          "path": "figures/strip-tree.png",
+          "caption": "An open strip with four faces. Fixing frames along the blue spanning tree leaves one gold link for each face variable."
+        }
+      ],
+      [
+        "p",
+        "The formal count uses disjoint types for horizontal edges and rungs. The tree construction supplies the geometric part of the proof."
+      ],
+      [
+        "ref",
+        "WilsonStrip.stripCounts"
+      ],
+      [
+        "ref",
+        "WilsonExample.changeFrame"
+      ]
+    ]
+  },
+  "7": {
+    "title": "Relative transport and recovery of the field",
+    "lead": "Choose one face as a reference. Its absolute transport and the relative transports of the other faces retain the full gauge-fixed information.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 1.2. A global coordinate change"
+      ],
+      [
+        "p",
+        "Set X = H₁ for the first face holonomy. For 2 ≤ j ≤ m put wⱼ = X⁻¹Hⱼ and set w₁ = I. The coordinates (X,w₂,…,wₘ) give a bijection on the product of m copies of SU(2), preserve product Haar probability, and commute with a common change of frame."
+      ],
+      [
+        "math",
+        "H_j=Xw_j,\\qquad (gXg^{-1})(gw_jg^{-1})=gH_jg^{-1}."
+      ],
+      [
+        "p",
+        "Proof. The inverse sends (X,w) to the list with entries Xwⱼ. Associativity and cancellation prove both inverse identities even when X is central. Fix X for the measure calculation. Each map wⱼ ↦ Xwⱼ preserves normalized left Haar measure. Applying this change of variables in each of the m − 1 inner product integrals and then integrating in X gives equality for every bounded measurable test function. The displayed conjugation identity proves covariance. These operations also preserve continuity, so the coordinate map and its inverse are continuous. For m = 1 the relative coordinate is the unique empty tuple."
+      ],
+      [
+        "p",
+        "The relative variables need a common reference frame before they can be compared. The tree choice in Proposition 1.1 supplies that frame. Changing it conjugates X and w together, so traces of the reconstructed loops give the same answer. Lean checks the full coordinate inverse for an arbitrary index type and the two-factor Haar change used successively in the proof."
+      ],
+      [
+        "ref",
+        "WilsonStrip.fibreRecovery"
+      ],
+      [
+        "ref",
+        "WilsonExample.haarTest"
+      ]
+    ]
+  },
+  "8": {
+    "title": "Conditional Wilson probability on every fibre",
+    "lead": "The probability below is specified at each retained value w. This matters because fixing all relative transports to the identity names a single fibre, which may have marginal probability zero.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 1.3. A continuous version of the conditional law"
+      ],
+      [
+        "p",
+        "Write h(U) = Re tr(U)/2 and let β > 0. On a strip of m faces give the original product Haar law density proportional to exp(βΣⱼh(Hⱼ)). Conditional on w, the remaining transport X has the probability measure"
+      ],
+      [
+        "math",
+        "P_w(dX)=Z(w)^{-1}\\exp\\!\\left(\\beta\\sum_{j=1}^{m}h(Xw_j)\\right)dX."
+      ],
+      [
+        "p",
+        "Here dX is Haar probability and Z(w) is the integral of the numerator against dX. Since each h lies in [−1,1], the normalizing mass lies between exp(−βm) and exp(βm), uniformly over w for this fixed m."
+      ],
+      [
+        "p",
+        "Proof. Lemma 1.2 makes the reference measure the product dX dw. Given a bounded measurable test function, integrate first in X and multiply the normalized inner integral by Z(w). The factors cancel and integration in w recovers the original joint integral. Dividing by the full partition function identifies the marginal of w and proves the conditional-law identity. For a continuous test function the integrand is continuous on a compact product and bounded by a constant independent of w. Dominated convergence makes its normalized integral continuous. Thus this formula extends directly to aligned and balanced fibres. Their predictions can be compared even when fixing a fibre singles out a point of zero marginal mass."
+      ],
+      [
+        "p",
+        "The Lean reference proves the conditional integration identity for an integrable weighted test and nonzero normalizer. The open strip has independent Wilson face variables before retention, even though adjacent faces share links. A four-dimensional vacuum would require a separate determination of its conditional density."
+      ],
+      [
+        "ref",
+        "WilsonExample.normalizedMixture"
+      ]
+    ]
+  },
+  "9": {
+    "title": "The quaternion sum and the radial probability",
+    "lead": "The strip action can be compressed to a single quaternion. A central relative field goes further and makes every loop character a function of one real angle.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 1.4. Radial reduction"
+      ],
+      [
+        "p",
+        "Identify SU(2) with the unit quaternions. The function h is the scalar part. Put T = Σⱼwⱼ and t = |T| in the Euclidean quaternion norm. If t > 0 set Q = T/t. Right Haar invariance and real linearity in the second factor show that Y = XQ has density proportional to exp(βt h(Y)). If T = 0, X is Haar. This uses the linear sum in the ambient quaternion algebra, where addition is defined."
+      ],
+      [
+        "math",
+        "\\sum_j h(Xw_j)=\\operatorname{Re}(XT),\\qquad s=\\beta\\sum_j\\varepsilon_j."
+      ],
+      [
+        "p",
+        "For wⱼ = εⱼI, εⱼ ∈ {−1,1}, retain the angle of X itself, including a signed parameter s. Write X = cos θ + n sin θ with n an imaginary unit direction and 0 ≤ θ ≤ π. The spherical volume element on the unit three-sphere is sin²θ dθ times surface area on the unit two-sphere. Hence θ has density proportional to exp(s cos θ) sin²θ. Endpoint directions do not affect the integral."
+      ],
+      [
+        "p",
+        "Proof of the character rule. In tree gauge each traversal of a top edge supplies a factor εⱼX or its inverse. All factors commute in a fixed configuration. The loop therefore contributes a product of signs times X raised to its signed traversal number k. The two eigenvalues of X are exp(±iθ), so the normalized trace equals the same sign times cos(kθ). Lean checks the action grouping, signed loop product and character identity."
+      ],
+      [
+        "ref",
+        "WilsonExample.groupedAction"
+      ],
+      [
+        "ref",
+        "WilsonExample.wholeLoop"
+      ],
+      [
+        "ref",
+        "WilsonExample.circleCharacter"
+      ]
+    ]
+  },
+  "10": {
+    "title": "A radial estimate with its exact remainder",
+    "lead": "The aligned field concentrates near the identity. Integration by parts gives its dependence on the coupling with an explicit constant and no asymptotic expansion.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 1.5. Character loss at positive radial parameter"
+      ],
+      [
+        "p",
+        "Put vₛ(θ) = exp(s cos θ) sin²θ and write Zₛ for its integral on [0,π]. Write Dₛ for the integral of (1 − cos θ)vₛ and Jₛ for the integral of (1 − cos θ)² exp(s cos θ), on the same interval. Let Mₛ(k) be the vₛ-normalized mean of cos(kθ). For s > 0 and integer k ≥ 0,"
+      ],
+      [
+        "math",
+        "sD_s=\\frac{3}{2}Z_s-\\frac{1}{2}J_s,\\qquad 0\\leq 1-M_s(k)\\leq\\frac{3k^2}{2s}."
+      ],
+      [
+        "p",
+        "Proof. Differentiate exp(s cos θ) sin θ (1 − cos θ). The three terms sum to (3/2)vₛ − (1/2)(1 − cos θ)² exp(s cos θ) − s(1 − cos θ)vₛ. The endpoint values vanish. Integration proves the identity. Both Dₛ and Jₛ are nonnegative and the positive density on the interior gives Zₛ > 0, so the first character loss is at most 3/(2s). For z = exp(iθ), the finite geometric sum gives |1 − zᵏ| ≤ k|1 − z|. Divide the squared inequality by two and use |1 − z|² = 2(1 − Re z). Integrating proves the stated bound."
+      ],
+      [
+        "p",
+        "The identity holds at any real s, whereas dividing by s with the displayed inequality uses its positive sign. The balanced case s = 0 has its own exact character calculation on page 12."
+      ],
+      [
+        "ref",
+        "WilsonExample.radialIdentity"
+      ],
+      [
+        "ref",
+        "WilsonExample.radialMeanBound"
+      ],
+      [
+        "ref",
+        "WilsonExample.expectedPower"
+      ]
+    ]
+  },
+  "11": {
+    "title": "Aligned strips at one bare coupling",
+    "lead": "One can improve matching as the assigned prime increases without changing the bare interaction strength. In this example the size of the strip carries that dependence.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 1.6. Logarithmic-cube matching on the aligned fibres"
+      ],
+      [
+        "p",
+        "Fix β > 0. Give each prime p a strip of mₚ = 2p² faces, put every wⱼ = I, and observe powers of its first face Xₚ. Define Kₚ(x) as the greatest integer k with pᵏ ≤ x. The expected aligned tally Aβ(x) sums log p times M₂βp²(k) over primes p ≤ x and 1 ≤ k ≤ Kₚ(x). For all real x ≥ 2,"
+      ],
+      [
+        "math",
+        "0\\leq\\psi(x)-A_\\beta(x)\\leq\\frac{3(\\log x)^3}{4\\beta(\\log 2)^2}."
+      ],
+      [
+        "p",
+        "Proof. Each term of ψ carries unit weight. Lemma 1.5 bounds its character deficit by 3k²/(4βp²). For K ≥ 1, Σₖ₌₁ᴷ k² ≤ K³, and Kₚ(x) log p ≤ log x. Thus the group of terms at p costs at most 3(log x)³/[4βp²(log p)²]. The sum of 1/p² is bounded by the sum over n ≥ 2 of 1/[n(n − 1)], which telescopes to one. Replacing log p by log 2 proves the bound. The cutoff changes only at integers. For real x the sums agree with their values at its floor, while the displayed upper bound increases."
+      ],
+      [
+        "p",
+        "At p = 2 this construction uses eight faces with effective parameter 8β. It shows how the field produces a character close to one once the prime label and the retained field have been assigned. These choices will be tested by changing the retained field on the next page."
+      ],
+      [
+        "ref",
+        "WilsonExample.alignedMatching"
+      ],
+      [
+        "ref",
+        "WilsonExample.floorMatching"
+      ],
+      [
+        "ref",
+        "WilsonExample.primeBudget"
+      ]
+    ]
+  },
+  "12": {
+    "title": "Balanced fibres erase most winding frequencies",
+    "lead": "Keeping the strip and the action fixed while reversing half of the retained signs changes the mean of every marked loop family in a calculable way.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 1.7. The balanced tally is supported on squares"
+      ],
+      [
+        "p",
+        "Use 2p² faces at each p as before. Choose p² relative signs of each kind, with w₁ = I for the marked first face. Their sum vanishes, so Xₚ is Haar and its kth normalized character has mean M₀(k). For x ≥ 1 the balanced expected tally is"
+      ],
+      [
+        "math",
+        "A_{\\rm bal}(x)=-\\frac{1}{2}\\,\\vartheta(\\sqrt{x}),\\qquad \\vartheta(y)=\\sum_{p\\leq y}\\log p."
+      ],
+      [
+        "p",
+        "Proof. At s = 0 the angle density is 2 sin²θ/π. Using 2 sin²θ = 1 − cos(2θ), cosine orthogonality on [0,π] gives M₀(0) = 1 and M₀(2) = −1/2. For every other positive integer k it gives zero. Only pairs (p,2) with p² ≤ x contribute, proving the formula. Consequently the deficit from ψ is at least ψ itself."
+      ],
+      [
+        "p",
+        "To see its scale without a prime number theorem, let n be a positive integer. The largest coefficient in the expansion of (1 + 1)²ⁿ is the middle one, hence is at least 4ⁿ/(2n + 1). Its exponent at p is the sum of floor differences ⌊2n/pʲ⌋ − 2⌊n/pʲ⌋, each either zero or one. Taking logarithms bounds the coefficient above by ψ(2n). Thus along even cutoffs the balanced deficit grows at least as 2n log 2 − log(2n + 1). The underlying finite integer lower bound is also Mathlib’s Chebyshev.psi_ge at 2n. Thus the same strip graphs admit both the aligned and the balanced outcomes."
+      ],
+      [
+        "ref",
+        "WilsonExample.balancedHarmonics"
+      ],
+      [
+        "ref",
+        "WilsonExample.balancedSquareProjection"
+      ],
+      [
+        "ref",
+        "WilsonExample.balancedFiniteLower"
+      ]
+    ]
+  },
+  "13": {
+    "title": "What a centred spectral gap controls",
+    "lead": "A gap gives an inverse estimate on centred observables. An elementary two-state model shows exactly which information is still needed to recover their uncentred means.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 1.8. Equal gaps and different Wilson-test means"
+      ],
+      [
+        "p",
+        "On {0,1} put mass q on 1 with 0 < q < 1. Let mᵩ(f) = (1 − q)f(0) + qf(1) and let Lᵩf = (f − mᵩ(f))/64. In the real Hilbert space with this probability weight, the positive generator has gap exactly 1/64 for every q. Its mean of the test h(j) = j is q. These two values are the normalized traces of diag(i,−i) and I."
+      ],
+      [
+        "p",
+        "Proof. Constants span the kernel. Its orthogonal complement is the line mᵩ(f) = 0, on which the generator multiplies by 1/64. This line has positive dimension because both states have positive mass. The two lines span the whole space. The mean of Lᵩf vanishes on every input. Conversely, for any centred F, f = 64F is a solution of Lᵩf = F, unique up to a constant. Direct evaluation gives m¼(h) = 1/4 and m¾(h) = 3/4."
+      ],
+      [
+        "math",
+        "\\left(\\exists f:\\ L_q f=h-c\\right)\\quad\\Longleftrightarrow\\quad c=m_q(h)."
+      ],
+      [
+        "p",
+        "This solvability test explains why a gap cannot fix a coarse exterior spectral measure: the right-hand side of the Poisson equation must already have the correct mean under the field law. The identical numerical gap in the two finite examples leaves two different compatibility conditions. This argument concerns a two-state generator; its value was selected to make the comparison explicit."
+      ],
+      [
+        "ref",
+        "WilsonStrip.poissonCompatibility"
+      ],
+      [
+        "ref",
+        "WilsonStrip.centredInverse"
+      ],
+      [
+        "ref",
+        "WilsonStrip.distinctIndicatorMeans"
+      ]
+    ]
+  },
+  "14": {
+    "title": "Perturbation of the aligned fibre",
+    "lead": "An exactly central retained field is a convenient point for calculation. A direct estimate also gives a region around it containing noncommuting relative transports.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 1.9. A finite-cutoff stability estimate"
+      ],
+      [
+        "p",
+        "On the strip at p assume |wⱼ − I| < 1/p in quaternion norm for all j and put m = 2p². If β > 0, the kth marked character deficit satisfies"
+      ],
+      [
+        "math",
+        "0\\leq1-\\mathbb{E}_w h(X^k)\\leq\\left(\\frac{3}{\\beta}+4\\right)\\frac{k^2}{p^2}."
+      ],
+      [
+        "p",
+        "Proof. With T = Σⱼwⱼ and t = |T|, the vector T/m is within 1/p of I. The reverse triangle inequality gives t ≥ m(1 − 1/p) ≥ p². Also |T/t − T/m| = |1 − t/m| ≤ 1/p, so Q = T/t satisfies |Q − I| ≤ 2/p. The variable Y = XQ has positive radial parameter βt. Quaternion multiplication by a unit preserves norm. Thus |X − I| ≤ |Y − I| + |Q − I|. Squaring, using (a + b)² ≤ 2a² + 2b² and 1 − h(X) = |X − I|²/2, gives an expected deficit at most 3/(βt) + 4/p². The winding inequality of Lemma 1.5 adds the factor k²."
+      ],
+      [
+        "p",
+        "For any fixed finite set of primes these strict inequalities define an open set in the retained coordinates. Small rotations about two distinct quaternion axes give explicit noncommuting examples. The retained-coordinate density is positive, so this finite-dimensional open set has positive probability. Its probability as the cutoff tends to infinity would require an additional estimate. The cited formal statements certify the norm budget, winding step and constants."
+      ],
+      [
+        "ref",
+        "WilsonExample.normDirectionLoss"
+      ],
+      [
+        "ref",
+        "WilsonExample.perturbedNumerator"
+      ],
+      [
+        "ref",
+        "WilsonExample.powerTraceDeficit"
+      ]
+    ]
+  },
+  "15": {
+    "title": "One random constant for all aligned cutoffs",
+    "lead": "A bound on each expected tally can be strengthened to a statement for a single sampled aligned field across the entire sequence of cutoffs.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 1.10. Almost-sure logarithmic-cube control on the strip"
+      ],
+      [
+        "p",
+        "Give each Xₚ its aligned law with parameter 2βp² on a common probability space and form the realised tally Aω by replacing Mₛ(k) with h(Xₚᵏ). No independence assumption is needed. The following nonnegative random sum is almost surely finite and controls all x ≥ 2 at once:"
+      ],
+      [
+        "math",
+        "C(\\omega)=\\sum_p\\frac{1-h(X_p)}{(\\log p)^2},\\qquad 0\\leq\\psi(x)-A_\\omega(x)\\leq C(\\omega)(\\log x)^3."
+      ],
+      [
+        "p",
+        "Proof. Summing the pointwise winding inequality at a prime gives loss at most Kₚ(x)³ log p times 1 − h(Xₚ). The defining inequality Kₚ(x) log p ≤ log x gives the claimed deterministic bound on every finite partial sum. The k = 1 estimate of Lemma 1.5 now bounds the expected value of C by 3/[4β(log 2)²], using the telescoping prime budget. Monotone convergence applies to the nonnegative partial sums and implies that the limiting C is finite with probability one. On that event the deterministic inequality holds for every real cutoff, all of which use the same field. For example the probability that C exceeds t > 0 is at most its stated expectation bound divided by t."
+      ],
+      [
+        "p",
+        "Lean checks the row budget, the prime estimate and the almost-sure finiteness criterion for any countable family of measurable nonnegative field costs. The ensuing prime-square ensemble will replace the logarithmic-cube loss in the comparison of two tallies by a deterministic half-unit bound for their expectations."
+      ],
+      [
+        "ref",
+        "WilsonExample.rowLogBudget"
+      ],
+      [
+        "ref",
+        "WilsonStrip.sameFieldFinite"
+      ],
+      [
+        "ref",
+        "WilsonExample.primeBudget"
+      ]
+    ]
+  },
+  "16": {
+    "title": "The SU(2)-weighted non-backtracking operator",
+    "lead": "Graph primes come from a different indexing rule. They are primitive closed walks, up to a change of starting point, with no immediate reversal even at the closing join.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 2.1. Gauge covariance and rooted loops"
+      ],
+      [
+        "p",
+        "Let E be the set of oriented edges and ē denote reversal of e. For a field U with Uē = Uₑ⁻¹, the non-backtracking operator Bᵤ acts on one colour vector in ℂ² per oriented edge. Its block in position (e,f) is U(f) if head(e) = tail(f) and f ≠ ē, and zero otherwise. A vertex frame g changes U(f) to g(tail f) U(f) g(head f)⁻¹. The resulting operator is similar to Bᵤ."
+      ],
+      [
+        "math",
+        "B_{gU}=D_g B_U D_g^{-1},\\qquad (D_g)_{ee}=g_{\\mathrm{head}(e)}."
+      ],
+      [
+        "p",
+        "Proof. On an allowed transition, the two vertex labels at the join coincide. Thus the left and right diagonal multipliers give exactly the change of frame on U(f). On a forbidden transition the block remains zero. For the trace of Bᵤⁿ, multiply n blocks and then sum the diagonal blocks. Every surviving term is the colour trace of transport around a rooted closed reduced walk with n steps. The last factor enforces the final join. Cyclic invariance makes the trace independent of the choice of root. Opposite orientations are counted separately throughout. The normalized trace divides by the colour dimension two."
+      ],
+      [
+        "p",
+        "Lean checks gauge covariance and the rooted trace expansion for arbitrary edge weights in a semiring, including noncommuting matrix weights. The formal path recurrence appends one allowed transition at a time; the diagonal sum enforces the closing condition."
+      ],
+      [
+        "ref",
+        "WilsonStrip.transitionGauge"
+      ],
+      [
+        "ref",
+        "WilsonStrip.rootedTrace"
+      ]
+    ]
+  },
+  "17": {
+    "title": "An exterior spectral measure on a central fibre",
+    "lead": "The conditional fibre law determines the complete matrix distribution in this finite strip. Its exterior eigenvalues can therefore be integrated against the radial probability directly.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 2.2. Spectral prediction from retained signs"
+      ],
+      [
+        "p",
+        "Fix ε₁ = 1 and all other central retained signs. Write r for the spectral radius of the scalar unweighted non-backtracking matrix and assume r > 1. Set R = √r. For phase angle θ and colour σ = ±1, let Bσ(θ) be the Dₘ-dimensional matrix whose tree weights are one and whose leftward top weights are εⱼ exp(iσθ), with inverse weights on reversed edges. Let Pₛ be the angle law from Proposition 1.4. The normalized conditional exterior measure is"
+      ],
+      [
+        "math",
+        "\\eta=\\frac{1}{2}\\int\\sum_{\\sigma=\\pm1}\\sum_{\\lambda\\in\\mathrm{Spec}(B_\\sigma)}\\mathbf{1}_{|\\lambda|>R}\\,\\delta_\\lambda\\,dP_s(\\theta)."
+      ],
+      [
+        "p",
+        "Proof. All top edge matrices are signed copies of X. A single unitary basis diagonalizes X and hence every colour block at once. The two induced matrices are precisely B₊ and B₋. The trace of a matrix power sums eigenvalue powers with algebraic multiplicity, by upper triangularization, including at repeated roots. The coefficients of each characteristic polynomial vary continuously with θ, and so does the multiset of its roots. Integrating the finite root-counting kernels therefore defines a Borel measure, including when a root is on the boundary. Each discarded root has modulus at most R; after colour normalization its joint nth-moment contribution has modulus at most DₘRⁿ. This gives a finite prediction determined by the retained data and β before counting prime cycles."
+      ],
+      [
+        "p",
+        "The two formal declarations prove the exact finite-multiset split and the bound on the discarded complex moment."
+      ],
+      [
+        "ref",
+        "WilsonStrip.exteriorMomentSplit"
+      ],
+      [
+        "ref",
+        "WilsonStrip.interiorNormBound"
+      ]
+    ]
+  },
+  "18": {
+    "title": "A prime-cycle estimate with all repetitions included",
+    "lead": "Isolating the exterior eigenvalues estimates primitive Wilson sums. A second calculation is needed because matrix traces also count powers of shorter cycles.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 2.3. A finite-strip square-root estimate"
+      ],
+      [
+        "p",
+        "For n ≥ 1 let Pₙ be the sum of the normalized SU(2) characters over oriented primitive cycles of length n. Keep the conditional law and r > 1 of Proposition 2.2, and put D = Dₘ. Then"
+      ],
+      [
+        "math",
+        "\\left|\\mathbb{E}P_n-\\frac{1}{n}\\int z^n\\,d\\eta(z)\\right|\\leq\\frac{D}{n}\\left(1+\\frac{r}{r-1}\\right)r^{n/2}."
+      ],
+      [
+        "p",
+        "Proof. Every cyclically reduced rooted word has a unique least period d dividing n. A primitive cyclic class of length n has n distinguishable rootings. A shorter class repeated n/d times has d rootings. Each repeated character has modulus at most one by unitarity. All such terms with least period d are bounded by the number of scalar rooted d-walks, namely tr(B₀ᵈ), where B₀ is unweighted. This nonnegative trace is bounded by Drᵈ by summing eigenvalues with algebraic multiplicity. A proper divisor of n is at most ⌊n/2⌋. Enlarging the sum from divisors to all integers in this range bounds repetitions by D[r/(r − 1)]rⁿᐟ². The discarded interior moment has modulus at most Drⁿᐟ² by Proposition 2.2. Adding these costs and dividing by n proves the claim."
+      ],
+      [
+        "p",
+        "For odd n the strip is bipartite, so no such cycle exists and the paired spectrum gives zero odd moments. The uniform formula remains valid. The formal references prove the geometric-series and triangle bounds; the least-period argument above identifies the terms to which those bounds apply."
+      ],
+      [
+        "ref",
+        "WilsonExample.geometricCap"
+      ],
+      [
+        "ref",
+        "WilsonExample.splitBulkRepeats"
+      ],
+      [
+        "ref",
+        "WilsonStrip.interiorNormBound"
+      ]
+    ]
+  },
+  "19": {
+    "title": "The two-square determinant from three branches",
+    "lead": "Two adjacent plaquettes give the smallest strip with repeated choices of continuation after a non-backtracking walk leaves a branch vertex.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 2.4. Exact aligned and balanced determinants"
+      ],
+      [
+        "p",
+        "For m = 2 the two middle vertices each have degree three. They are joined by branches of lengths 1, 3 and 3. Within either length-three branch, continuation is forced. Set z = exp(iθ), a = (z + z⁻¹)/2, and let e = ±1 be the second retained sign. The scalar determinant det(I − uB₊) is the polynomial Pₑ below."
+      ],
+      [
+        "math",
+        "P_+=1-4au^4+(2-4a^2)u^6+4a^2u^8+4au^{10}+u^{12}-4u^{14},"
+      ],
+      [
+        "math",
+        "P_-=1+(4a^2-2)u^6+(4-4a^2)u^8+u^{12}-4u^{14}."
+      ],
+      [
+        "p",
+        "Proof. For a triple (A,B,C) let M(A,B,C) have zero diagonal and off-diagonal entries constant down each column, equal respectively to A, B and C. The zero diagonal bars immediate return along the same branch. Traversing branches in the two senses has weights (u,z⁻¹u³,ezu³) and (u,zu³,ez⁻¹u³). Eliminating the internal deterministic edge states in I − uB₊ uses a triangular block with diagonal one, so leaves its determinant unchanged. On the branch states the two directions form diagonal identity blocks and off-diagonal blocks −M₊, −M₋. Eliminating one identity block gives det(I − M₊M₋). Expansion of this three-by-three determinant, followed by z + z⁻¹ = 2a, yields the polynomials. Both are invariant under z ↦ z⁻¹, so the full two-colour determinant is Pₑ²."
+      ],
+      [
+        "p",
+        "The Lean scripts expand the reduced determinant. The independent Python calculation starts from the full 14 directed edges and recovers each coefficient by rooted traces. See validation/strip_windows.py."
+      ],
+      [
+        "ref",
+        "WilsonExample.stripDetAligned"
+      ],
+      [
+        "ref",
+        "WilsonExample.stripDetBalanced"
+      ]
+    ]
+  },
+  "20": {
+    "title": "Spectral radius and the first visible moment",
+    "lead": "The same two-cell determinant gives two independent checks. Its first nonconstant coefficient detects the sign pattern. The unweighted matrix determines the radius used in the exterior cutoff.",
+    "blocks": [
+      [
+        "h",
+        "Corollary 2.5. A fourth moment and a scalar radius"
+      ],
+      [
+        "p",
+        "For a fixed angle, the rooted trace at n = 4, after division by four rootings and two colours, is 2a(1 + e). For the scalar unweighted field the radius r is the unique real solution greater than one to r⁴ = r + 2."
+      ],
+      [
+        "math",
+        "P_+(1,u)=(1-u^6)(1-u^3-2u^4)(1+u^3-2u^4)."
+      ],
+      [
+        "p",
+        "Proof. Every reduced four-cycle is one of the two unit faces, in either orientation. Each contributes a or ea according to its face, giving 2a + 2ea. Equivalently, −log det(I − uB) has coefficient tr(Bⁿ)/n at uⁿ near u = 0. Its coefficient at the first possible length, four, agrees with the cycle count and vanishes on the balanced fibre. For the unweighted graph set a = e = 1 and factor Proposition 2.4. Let u₀ be the positive solution of u₀³ + 2u₀⁴ = 1. Monotonicity gives 0 < u₀ < 1. For |u| < u₀ the sum of absolute perturbations |u|³ + 2|u|⁴ is less than one, so none of the three factors vanishes. A factor does vanish at u₀, hence 1/u₀ is the scalar spectral radius and satisfies the claimed equation."
+      ],
+      [
+        "p",
+        "These checks distinguish moments from individual phases. They determine the finite-strip cutoff while leaving the full Wilson sum dependent on the radial measure."
+      ],
+      [
+        "ref",
+        "WilsonExample.scalarFactorization"
+      ],
+      [
+        "ref",
+        "WilsonExample.firstFourCoefficient"
+      ]
+    ]
+  },
+  "21": {
+    "title": "Recovering an assigned label from transport",
+    "lead": "The labelled construction now chooses an integer-dependent phase. Before computing a weighted prime sum, one can ask exactly how the assigned integer can be read and with what resolution.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 2.6. Inversion of the phase code"
+      ],
+      [
+        "p",
+        "For p ≥ 2 set aₚ = (p² − 1)/(p² + 1). It is the half-trace of the determinant-one unitary diagonal matrix with eigenvalues zₚ and its conjugate, where zₚ = (p² − 1 + 2ip)/(p² + 1). Then"
+      ],
+      [
+        "math",
+        "p=\\sqrt{\\frac{1+a_p}{1-a_p}},\\qquad a_{p+1}-a_p=\\frac{2(2p+1)}{(p^2+1)((p+1)^2+1)}."
+      ],
+      [
+        "p",
+        "Proof. The squared modulus of the numerator of zₚ equals (p² + 1)². Dividing the sum and difference of 1 and aₚ gives p²; taking the nonnegative square root recovers p. Direct subtraction gives the displayed positive spacing. A single observation y cannot lie within distance δ of both adjacent labels when twice δ is less than their spacing, by the triangle inequality. The threshold therefore shrinks at order p⁻³. At p = 2 the trace code is 3/5 and at p = 3 it is 4/5. An uncertainty strictly less than 1/10 separates these two candidates. In the aligned strips one can also recover p from the assigned size 2p²."
+      ],
+      [
+        "p",
+        "Every step of the inversion works for composite integers as well. Primality is an external rule that selects which squares or strips are present. This distinction matters in applying the Riemann criterion later: the model can reveal which integer was encoded even though it did not select that integer from the primes by autonomous dynamics."
+      ],
+      [
+        "ref",
+        "WilsonExample.readInteger"
+      ],
+      [
+        "ref",
+        "WilsonExample.traceSpacing"
+      ],
+      [
+        "ref",
+        "WilsonExample.decodeSeparation"
+      ]
+    ]
+  },
+  "22": {
+    "title": "Why prime-power cutoffs need additional labels",
+    "lead": "One can turn a fixed graph length into a multiplicative scale, but the resulting grid is too coarse for the required arithmetic centring. The obstruction is already visible on one interval.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 2.7. A one-scale observation cannot track the diagonal"
+      ],
+      [
+        "p",
+        "Let q > 1 and let F be constant on each interval [qⁿ,qⁿ⁺¹). If |F(x) − x| ≤ C throughout [a,b) = [qⁿ,qⁿ⁺¹), then C ≥ (b − a)/2. In particular no bound |F(x) − x| = O(x¹ᐟ²⁺ε) can hold eventually on the entire real axis for a fixed 0 < ε < 1/2."
+      ],
+      [
+        "math",
+        "\\sup_{q^n\\leq x<q^{n+1}} |F(x)-x|\\ \\geq\\ \\frac{1}{2}(q-1)q^n."
+      ],
+      [
+        "p",
+        "Proof. Write v for the constant value on the cell. For every t in [a,b), the triangle inequality gives t − a ≤ |t − v| + |v − a| ≤ 2C. Let t increase to b to obtain the bound, without needing F(b) = v. If the proposed eventual estimate held with constant K, the cell would admit C = K q⁽ⁿ⁺¹⁾⁽¹ᐟ²⁺ε⁾. Division by qⁿ makes this quantity tend to zero relative to the positive half-width coefficient because 1/2 + ε < 1. This is impossible for large n."
+      ],
+      [
+        "p",
+        "An unweighted geometric walk length records an integer. All unit plaquettes, for instance, have four edges regardless of their assigned mark. The prime-square construction will add the energy log p and a winding threshold k log p ≤ log x. It is precisely this extra datum that places jumps at pᵏ and escapes the single-grid obstruction. The next model uses the SU(2) phases from Proposition 2.6 in that finer filtration."
+      ],
+      [
+        "ref",
+        "WilsonStrip.cellWidthBound"
+      ],
+      [
+        "ref",
+        "WilsonExample.twoEndpointControl"
+      ]
+    ]
+  },
+  "23": {
+    "title": "A prime fixes the length of a square",
+    "lead": "The integer label enters the geometry at one precise point. A path of geometric length k log p is counted when its multiplicative length exp(k log p) reaches the cutoff.",
+    "blocks": [
+      [
+        "h",
+        "Definition 3.1 · Marked square ensemble"
+      ],
+      [
+        "p",
+        "For each ordinary prime p, take four directed edges forming a square with edge lengths (log p)/4. Each edge also has its oppositely directed copy. The components are disjoint. A reduced closed walk in one component must continue around that square because the only alternative at a vertex immediately reverses the preceding edge. Thus each nonempty reduced closed walk is a repetition of either orientation of the boundary. Cyclic shifts of its starting vertex represent the same cycle."
+      ],
+      [
+        "math",
+        "L_{p,k}=k\\log p,\\qquad \\exp L_{p,k}=p^k,\\qquad k=1,2,\\ldots"
+      ],
+      [
+        "p",
+        "Choose one orientation per component. The real normalized trace in SU(2) has the same value on a holonomy and its inverse, so half the sum over both orientations gives the same tally. Every admitted winding receives the weight log p of its primitive cycle. Giving it the repeated length k log p instead would change the arithmetic observable."
+      ],
+      [
+        "p",
+        "For x ≥ 1 put N = ⌊x⌋. For p ≤ N let K<sub>p</sub> be the largest k with p<super>k</super> ≤ N. Every sum at a real cutoff now has a finite set of terms. On a half-open cell [N,N+1) this set is constant, and at a prime-power endpoint the new term is already included. The source definitions WilsonTracking.S and WilsonTracking.G in Research/Tracking.lean use the integer logarithm p.log N. This makes the cutoff comparison exact."
+      ],
+      [
+        "p",
+        "This construction gives lengths to the marks used in the strip. It deliberately selects primes in advance. The interacting strip law of the preceding chapter and the sign law defined on the next pages describe different probability measures."
+      ],
+      [
+        "p",
+        "Formal cutoff arithmetic uses the integer logarithm at N, with the bound below. The physical square is specified here as a four-edge cycle."
+      ],
+      [
+        "ref",
+        "WilsonExample.integerLogBudget"
+      ]
+    ]
+  },
+  "24": {
+    "title": "The full edge assignment and its gauge invariance",
+    "lead": "The marked phase specifies a genuine gauge field. Every forward and reverse edge has a matrix, and a change of the four vertex frames cancels from the loop trace.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 3.2 · Special-unitary transport in every frame"
+      ],
+      [
+        "math",
+        "z_p=\\frac{p^2-1+2ip}{p^2+1},\\qquad D_p=\\mathrm{diag}(z_p,\\overline{z_p}),\\qquad H_p=\\sigma_pD_p."
+      ],
+      [
+        "p",
+        "Here σ<sub>p</sub> is either +1 or −1. Assign the matrices I, I, I, H<sub>p</sub> successively around the chosen orientation, and assign their inverses to the reversed edges. Their product is H<sub>p</sub>. Every winding k has holonomy H<sub>p</sub><super>k</super>, calculated with the same central sign at each traversal."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> The identity (p²−1)²+4p²=(p²+1)² gives |z<sub>p</sub>|=1. The diagonal entries are conjugate, hence their product is one and the matrix is unitary. Multiplication by the central matrix −I preserves both properties in dimension two. Its normalized trace at winding k is σ<sub>p</sub><super>k</super> Re(z<sub>p</sub><super>k</super>)."
+      ],
+      [
+        "p",
+        "To verify gauge invariance, let g<sub>j</sub> be an independent choice of frame at vertex j. An edge j→j+1 changes from U<sub>j</sub> to g<sub>j</sub>U<sub>j</sub>g<sub>j+1</sub><super>−1</super>, with the indices taken modulo four. Multiplying the four edges cancels each interior frame against its inverse and gives g<sub>0</sub>H<sub>p</sub>g<sub>0</sub><super>−1</super>. The same cancellation holds at every power. Cyclicity of trace removes the one remaining frame. Haar randomization of those frames, if performed, leaves every tally below unchanged."
+      ],
+      [
+        "p",
+        "For an open edge the endpoint frames remain visible. The trace comparison therefore applies after traversing the complete square or a repetition of it. In particular, one may compute in the displayed three-identity-edge gauge even when the stored links are obtained by four distinct, noncommuting vertex gauges."
+      ],
+      [
+        "ref",
+        "WilsonTracking.holonomy_SU2"
+      ],
+      [
+        "ref",
+        "WilsonTracking.trace_winding"
+      ],
+      [
+        "ref",
+        "WilsonSquare.square_frame"
+      ],
+      [
+        "ref",
+        "WilsonSquare.frame_power"
+      ],
+      [
+        "ref",
+        "WilsonSquare.trace_frame"
+      ]
+    ]
+  },
+  "25": {
+    "title": "The sign law from two Wilson weights",
+    "lead": "A normalized two-point Wilson weight introduces a genuine difference between the arithmetic mark and the field mean. The probability law can be specified before any cutoff is chosen.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 3.3 · Gibbs calibration and expected trace"
+      ],
+      [
+        "p",
+        "Put a<sub>p</sub> = Re z<sub>p</sub>. Give each conjugacy class of ±D<sub>p</sub> half the reference mass. Its orbital measure is the law of Q(±D<sub>p</sub>)Q<super>−1</super> for Haar-uniform Q in SU(2). Give H the weight exp(β<sub>p</sub> Re tr H/2). Since p ≥ 2, the class traces ±a<sub>p</sub> are distinct and a<sub>p</sub> is positive. Prescribe"
+      ],
+      [
+        "math",
+        "\\beta_p=\\frac{\\log(p^4-1)}{2a_p},\\qquad \\delta_p=\\mathbb{P}(\\sigma_p=-1)=p^{-4}."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Divide the negative exponential by the sum of the positive and negative exponentials. Multiplying numerator and denominator by exp(β<sub>p</sub>a<sub>p</sub>) gives 1/(1+exp(2β<sub>p</sub>a<sub>p</sub>)). Substituting the displayed β<sub>p</sub> yields p<super>−4</super>. A Wilson weight relative to this two-class support, with strength depending on p, is part of the design. The fixed-coupling strip studied earlier has another support and another conditional law."
+      ],
+      [
+        "math",
+        "m_{p,k}=\\left(1-\\delta_p+\\delta_p(-1)^k\\right)\\mathrm{Re}(z_p^k)."
+      ],
+      [
+        "p",
+        "Choose the signs independently across p and keep each sign fixed for all windings of its square. Averaging the two normalized traces from Proposition 3.2 gives m<sub>p,k</sub>. Define S with coefficients Re(z<sub>p</sub><super>k</super>) and G with coefficients m<sub>p,k</sub>, summing log p times each coefficient over p<super>k</super> ≤ x. If F<sub>ω</sub> uses the sampled signs, then G(x)=E F<sub>ω</sub>(x) by linearity of the finite sum. Independence will enter the variance calculation. The expectation identity itself only uses the individual sign probabilities."
+      ],
+      [
+        "p",
+        "At the first prime the probability ratio of positive to negative signs is 15 to 1. At every later prime both classes still have positive mass. The randomness changes the law of repeated Wilson observations even though the underlying set of admitted windings is deterministic."
+      ],
+      [
+        "ref",
+        "WilsonSquare.gibbs_calibration"
+      ],
+      [
+        "ref",
+        "WilsonTracking.matrix_mixture"
+      ],
+      [
+        "ref",
+        "WilsonTracking.marginal_probability"
+      ],
+      [
+        "ref",
+        "WilsonTracking.expected_tally"
+      ]
+    ]
+  },
+  "26": {
+    "title": "Cancellation of the odd windings",
+    "lead": "Within one square all windings use the same sign. The even windings cancel from S−G, while consecutive odd contributions combine into a single endpoint.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 3.4 · The odd-winding endpoint"
+      ],
+      [
+        "p",
+        "For a prime p write z<sub>p</sub>=exp(iθ<sub>p</sub>), so sin θ<sub>p</sub> = 2p/(p²+1) > 0. If K windings enter, set m=⌈K/2⌉. By Proposition 3.3 the signed row discrepancy is 2δ<sub>p</sub> log p times the sum of cos((2j+1)θ<sub>p</sub>) over 0 ≤ j < m."
+      ],
+      [
+        "math",
+        "2\\sin\\theta\\sum_{j=0}^{m-1}\\cos((2j+1)\\theta)=\\sin(2m\\theta)."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> One summand after multiplication is sin((2j+2)θ)−sin(2jθ). The upper sine of one term equals the lower sine of the next. Their sum leaves sin(2mθ)−sin 0, including zero for the empty sum. Thus each even winding leaves the discrepancy at its preceding odd-winding value."
+      ],
+      [
+        "figure",
+        {
+          "path": "figures/winding-two.png",
+          "caption": "Prime two, K=0,…,20. The ordinate is the signed row discrepancy multiplied by sin θ₂/(δ₂ log 2). Joined pairs are an odd winding and the following even winding. The graph uses exact rational endpoints before plotting."
+        }
+      ],
+      [
+        "ref",
+        "WilsonTracking.mixture_difference"
+      ],
+      [
+        "ref",
+        "WilsonTracking.imaginary_step"
+      ],
+      [
+        "ref",
+        "WilsonTracking.row_telescope"
+      ]
+    ]
+  },
+  "27": {
+    "title": "The half-unit bound at every real cutoff",
+    "lead": "The endpoint of one prime row stays bounded regardless of how many times the cycle winds. A second telescoping sum controls all prime rows at once.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 3.5 · Uniform half-unit tracking"
+      ],
+      [
+        "math",
+        "|S(x)-G(x)|\\leq\\frac{1}{2}\\left(1-\\frac{1}{\\lfloor x\\rfloor}\\right)<\\frac{1}{2},\\qquad x\\geq1."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Let d<sub>p</sub>(x) denote the weighted signed discrepancy from the p-square. Lemma 3.4 gives the endpoint and its absolute bound"
+      ],
+      [
+        "math",
+        "d_p(x)=\\frac{\\delta_p\\log p}{\\sin\\theta_p}\\sin(2m\\theta_p),\\qquad |d_p(x)|\\leq\\frac{(p^2+1)\\log p}{2p^5}."
+      ],
+      [
+        "p",
+        "Use log p ≤ p−1. Then (p²+1)(p−1) = p³−p²+p−1 ≤ p³, which bounds the entire row by 1/(2p²). This uses the sign probability p<super>−4</super>, the size of sin θ<sub>p</sub>, and cancellation in the winding sum. It requires no estimate for the distribution of the primes."
+      ],
+      [
+        "p",
+        "Now N=⌊x⌋≥1. The triangle inequality bounds the total by the sum of the row bounds. Enlarge the index set from primes to the integers 2,…,N, whose terms are positive. For n≥2, 1/n² ≤ 1/[n(n−1)] = 1/(n−1)−1/n. Hence the sum is at most (1−1/N)/2, strictly below 1/2 for every finite N. For N=1 both sums vanish."
+      ],
+      [
+        "p",
+        "The estimate is uniform in the largest winding and in the number of squares present. All cutoffs between two consecutive integers yield exactly the same S and G, with the new winding included at the left endpoint of its cell."
+      ],
+      [
+        "p",
+        "The row estimate is taken after summing the odd windings. Bounding each winding independently would leave a factor of K in each row. In particular the prime-two row stays controlled even when arbitrarily many larger windings are admitted."
+      ],
+      [
+        "ref",
+        "WilsonTracking.row_magnitude"
+      ],
+      [
+        "ref",
+        "WilsonTracking.row_tracking"
+      ],
+      [
+        "ref",
+        "WilsonTracking.uniform_tracking"
+      ]
+    ]
+  },
+  "28": {
+    "title": "The constants and the first nonzero discrepancy",
+    "lead": "The tracking theorem quantifies over every real cutoff with a single onset. The first two prime rows give a small example in which exact arithmetic distinguishes S from the field mean.",
+    "blocks": [
+      [
+        "h",
+        "Corollary 3.6 · A common constant for all positive exponents"
+      ],
+      [
+        "math",
+        "|S(x)-G(x)|\\leq B_\\varepsilon x^{1/2+\\varepsilon},\\qquad B_\\varepsilon=\\frac{1}{2},\\quad X_\\varepsilon=1."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Fix ε > 0. For x ≥ 1 the power x<super>1/2+ε</super> is at least one, so Theorem 3.5 implies the inequality with exactly the constants displayed. They work simultaneously for every ε in (0,1/2) and for every larger positive ε. This estimate concerns the mean tally G. A single randomly drawn field has its own cutoff-independent estimate later in the paper."
+      ],
+      [
+        "p",
+        "At 1 ≤ x < 2, neither sum has a term. At x=2 the first normalized arithmetic trace is 3/5. Its negative sign occurs with probability 1/16, so its expected sign is 7/8. Multiplying the difference of the two traces by log 2 gives"
+      ],
+      [
+        "math",
+        "S(2)=\\frac{3}{5}\\log2,\\qquad G(2)=\\frac{21}{40}\\log2,\\qquad S(2)-G(2)=\\frac{3}{40}\\log2."
+      ],
+      [
+        "p",
+        "At x=3, the positive first trace for p=3 is 4/5 and its flip probability is 1/81. The discrepancy increases by (8/405) log 3. At x=4 the new winding is the second traversal of the p=2 square. Both tallies acquire −(7/25) log 2, because Re(z₂²)=2(3/5)²−1. Thus the discrepancy at 4 equals its value at 3. This small computation shows both mechanisms before more prime rows accumulate."
+      ],
+      [
+        "p",
+        "For a draw with negative first sign the observed tally at two is −(3/5) log 2. Its distance from S is (6/5) log 2, already greater than one half. The distinction between the mean and a single draw is visible before passing to any limit."
+      ],
+      [
+        "ref",
+        "WilsonTracking.explicit_tracking"
+      ],
+      [
+        "ref",
+        "WilsonTracking.field_tracks"
+      ],
+      [
+        "ref",
+        "WilsonTracking.first_cutoff"
+      ],
+      [
+        "ref",
+        "WilsonSquare.first_negative_sample"
+      ]
+    ]
+  },
+  "29": {
+    "title": "Keeping arbitrary prescribed prime phases",
+    "lead": "The field can also preserve phases from a separate arithmetic construction. A logarithmic tracking estimate holds for all unit phases, even when the endpoint denominator degenerates.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 3.7 · A phase-independent logarithmic bound"
+      ],
+      [
+        "p",
+        "Choose arbitrary u<sub>p</sub> of modulus one. Replace z<sub>p</sub> by u<sub>p</sub> in both the arithmetic and Wilson rows, keeping the prime perimeters, weights and flip probabilities. Write S<sub>u</sub> and G<sub>u</sub> for the resulting tallies. Then for every real x ≥ 1,"
+      ],
+      [
+        "math",
+        "|S_u(x)-G_u(x)|\\leq 2\\log x."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> A single flip changes the normalized trace by at most 2 because both traces are in [−1,1]. After multiplying by its probability and by log p, the absolute discrepancy for K<sub>p</sub> active windings is at most 2p<super>−4</super>K<sub>p</sub> log p ≤ 2p<super>−4</super> log x. Use p<super>−4</super> ≤ p<super>−2</super> and the integer reciprocal-square telescope of Theorem 3.5. The resulting logarithm is of smaller order than x<super>1/2+ε</super> for every ε > 0."
+      ],
+      [
+        "p",
+        "The imaginary part of u<sub>p</sub> may vanish. For example, when u<sub>p</sub>=1, every odd winding changes its trace from +1 to −1 after a flip. Its row discrepancy after K windings is 2δ<sub>p</sub> log p ⌈K/2⌉. Taking all u<sub>p</sub>=1 makes all these discrepancies nonnegative. At the cutoffs 2<super>2m</super> the row p=2 alone contributes (m/8) log 2. This is (log x)/16 on those cutoffs. The logarithmic order is therefore sharp over the class of prescribed phases."
+      ],
+      [
+        "p",
+        "The sign measure is still defined when a prescribed phase has zero real part. In that case the two signed matrices have equal trace and are conjugate in SU(2). The probability prescription continues to make sense even when these traces cannot calibrate a two-class Gibbs contrast."
+      ],
+      [
+        "ref",
+        "WilsonTracking.prescribed_phases_tracking"
+      ],
+      [
+        "ref",
+        "WilsonSquare.real_phase_pairs"
+      ]
+    ]
+  },
+  "30": {
+    "title": "An arithmetic envelope for the marked tally",
+    "lead": "The transfer to Chebyshev’s function requires a different comparison. Here every loss comes from replacing the unit prime-power coefficient by the real part of a winding.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 3.8 · Cubic logarithmic arithmetic envelope"
+      ],
+      [
+        "math",
+        "0\\leq\\psi(x)-S(x)\\leq \\frac{2(\\log x)^3}{(\\log 2)^2},\\qquad x\\geq1."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> For a unit complex number z, the squared chord identity gives 2(1−Re(z<super>k</super>))=|1−z<super>k</super>|². The finite geometric identity bounds |1−z<super>k</super>| by k|1−z|. For our rational phase |1−z<sub>p</sub>|²=4/(p²+1), since Re z<sub>p</sub>=(p²−1)/(p²+1). Therefore"
+      ],
+      [
+        "math",
+        "0\\leq1-\\mathrm{Re}(z_p^k)\\leq\\frac{2k^2}{p^2+1}."
+      ],
+      [
+        "p",
+        "Sum this inequality over the K<sub>p</sub> windings at p. Since every k² ≤ K<sub>p</sub>², their sum is at most K<sub>p</sub>³. The cutoff gives K<sub>p</sub> log p ≤ log x, whence K<sub>p</sub>³ log p ≤ (log x)³/(log p)² ≤ (log x)³/(log 2)². The sum of 1/(p²+1) over active primes is at most one by the reciprocal-square telescope. Multiplying these estimates proves the upper bound, while the nonnegative chord losses prove the lower bound."
+      ],
+      [
+        "p",
+        "All coefficients in ψ and S use the same primes, cutoff and winding multiplicities. This permits a termwise comparison at every x. The bound is for ψ−S. The signed discrepancy S−G involves a central sign average and can change sign. Combining these two comparisons, with their correct signs, gives the estimate for ψ−G on the next page."
+      ],
+      [
+        "p",
+        "For x in [1,2), the prime rows are empty, and for x=1 the logarithmic bound vanishes as well. At an integer prime power, the newly included chord deficit is nonnegative, so the accumulated arithmetic loss in this model is nondecreasing."
+      ],
+      [
+        "ref",
+        "WilsonTracking.winding_loss"
+      ],
+      [
+        "ref",
+        "WilsonTracking.arithmetic_envelope"
+      ],
+      [
+        "ref",
+        "WilsonTracking.arithmetic_tracks"
+      ]
+    ]
+  },
+  "31": {
+    "title": "The prime-two winding row",
+    "lead": "One fixed prime already distinguishes two meanings of tracking. In the rational reference field, each winding can lose a little trace relative to its Chebyshev weight. The total loss at a single prime can grow with the number of windings.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 3.9 · A lower bound from one prime"
+      ],
+      [
+        "p",
+        "Let K = ⌊log x/log 2⌋ for x ≥ 2. For each integer k ≥ 0, the inequality 2<super>k</super> ≤ x is equivalent to 2<super>k</super> ≤ ⌊x⌋, so K also equals the integer logarithm used in the script. The ordinary-minus-rational discrepancy is bounded below by the contribution of the prime 2. The bound remains valid when its right-hand side is negative."
+      ],
+      [
+        "math",
+        "\\psi(x)-S(x)\\ \\geq\\ (\\log 2)(K-\\sqrt{5})."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Put z = (3+4i)/5. The prime-two contribution to S is (log 2) times the real part of the sum of the first K powers of z. Multiplying that complex sum by z−1 gives the telescoping expression below."
+      ],
+      [
+        "math",
+        "(z-1)\\sum_{j=1}^{K}z^j=z(z^K-1),\\qquad |z-1|=\\frac{2}{\\sqrt{5}}."
+      ],
+      [
+        "p",
+        "Both z and z<super>K</super> lie on the unit circle. The numerator has modulus at most two by the triangle inequality. Division gives an upper bound of √5 for the modulus of the entire sum and hence for its real part. Chebyshev assigns weight log 2 to every one of these K terms. Their difference therefore contributes at least (log 2)(K−√5)."
+      ],
+      [
+        "p",
+        "For any other prime p and winding k the signed deficit is (log p)(1−Re(z<sub>p</sub><super>k</super>)), which is nonnegative because |z<sub>p</sub>| = 1. Keeping the prime-two row gives the conclusion for the full sum. When x equals a power of two the new winding is included. Thus the floor convention also covers the jump itself."
+      ],
+      [
+        "ref",
+        "WilsonWindows.prime_two_row"
+      ],
+      [
+        "ref",
+        "WilsonWindows.rational_prime_two_lower"
+      ]
+    ]
+  },
+  "32": {
+    "title": "Reconciling the two discrepancies",
+    "lead": "The half-unit estimate compares the mean of the random field with its rational reference tally. The preceding lower bound compares that reference with the ordinary arithmetic weights. Combining the two gives a signed estimate with different behavior at its two ends.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 3.10 · A bounded tracking discrepancy and an unbounded arithmetic discrepancy"
+      ],
+      [
+        "p",
+        "For x ≥ 2 let K = ⌊log x/log 2⌋. The following two inequalities refer to the same mean G and the same real cutoff."
+      ],
+      [
+        "math",
+        "(\\log 2)(K-\\sqrt{5})-\\frac{1}{2}\\ \\leq\\ \\psi(x)-G(x),"
+      ],
+      [
+        "math",
+        "\\psi(x)-G(x)\\ \\leq\\ \\frac{2(\\log x)^3}{(\\log 2)^2}+\\frac{1}{2}."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Write ψ−G = (ψ−S)+(S−G). Proposition 3.9 bounds the first difference from below. The chord estimate summed over all primes bounds it from above by the cubic logarithm. The absolute half-unit bound applies to the second difference at both signs. Adding the corresponding bounds proves the inequalities."
+      ],
+      [
+        "p",
+        "In particular ψ(x)−G(x) tends to positive infinity along the entire real half-line. Given a real target A, choose an integer m with (log 2)(m−√5)−1/2 ≥ A. At every x ≥ max(2,2<super>m</super>) we have K ≥ m, so the lower bound holds permanently beyond this cutoff."
+      ],
+      [
+        "p",
+        "The uniform half unit persists as the arithmetic discrepancy grows. Its comparison partner is S, whose high windings of the fixed prime 2 cancel in a bounded complex geometric sum. Chebyshev adds the full positive weight at each winding. The cubic-logarithmic upper bound still places this growing discrepancy below every square-root-plus-ε scale."
+      ],
+      [
+        "ref",
+        "WilsonWindows.reconciliation_band"
+      ],
+      [
+        "ref",
+        "WilsonWindows.field_deficit_tends_to_infinity"
+      ]
+    ]
+  },
+  "33": {
+    "title": "Two possible traces on one square",
+    "lead": "At a fixed prime a single sign chooses the holonomy of the square. Once that sign has been chosen, all windings of the square are determined. This gives an exact formula for the fluctuation contributed by that prime.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 4.1. Variance of a two-state trace"
+      ],
+      [
+        "p",
+        "Let a real observable take value a with probability 1 − d and value b with probability d, where 0 ≤ d ≤ 1. Its mean is m = (1 − d)a + db. Its variance is d(1 − d)(a − b)². Both sides vanish for either deterministic endpoint, so the formula includes d = 0 and d = 1."
+      ],
+      [
+        "math",
+        "(1-d)(a-m)^2+d(b-m)^2=d(1-d)(a-b)^2."
+      ],
+      [
+        "p",
+        "Proof. Subtraction of the mean gives a − m = d(a − b) and b − m = −(1 − d)(a − b). Multiplying the two squared deviations by their probabilities gives the common coefficient (1 − d)d² + d(1 − d)². Factoring d(1 − d) leaves d + (1 − d) = 1. This also derives the identity without dividing by either probability."
+      ],
+      [
+        "ref",
+        "WilsonBoard.two_state_variance"
+      ],
+      [
+        "p",
+        "For a prime p and real cutoff x ≥ 1, write K for the largest k ≥ 0 with p<super>k</super> ≤ x. The positive and negative row values Y<super>+</super> and Y<super>−</super> are the sums of the corresponding normalized traces times log p. Their difference A retains only odd windings, since a central sign raised to an even power is one."
+      ],
+      [
+        "math",
+        "A_p(x)=2\\log p\\sum_{\\substack{1\\leq k\\leq K\\\\k\\ {\\rm odd}}}\\cos(k\\theta_p)."
+      ],
+      [
+        "p",
+        "At x = 2 only the first winding of the first prime appears. Its trace is ±3/5, so a = (3/5)log 2 and b = −a. With d = 1/16 the mean is (21/40)log 2 and the variance is (27/320)(log 2)². A deterministic expectation can therefore track S closely at a cutoff where the sampled observable still has strictly positive variance."
+      ],
+      [
+        "ref",
+        "WilsonBoard.variance_at_two"
+      ]
+    ]
+  },
+  "34": {
+    "title": "The variance of a sampled Wilson tally",
+    "lead": "The random variables indexed by different primes are independent in the specified product ensemble. This permits an exact calculation of the fluctuation in the tally at any real cutoff, including cutoffs at prime powers.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 4.2. Exact variance at each cutoff"
+      ],
+      [
+        "p",
+        "Let B<sub>p</sub> be the indicator that component p takes its negative sign. Its mean is d<sub>p</sub> = p<super>−4</super>. Let F denote the sampled tally, G its ensemble mean and S its value when every sign is positive. With A<sub>p</sub>(x) the difference of the two row values in Lemma 4.1, the following identities hold."
+      ],
+      [
+        "math",
+        "F_\\omega(x)= S(x)-\\sum_{p\\leq x} B_p(\\omega) A_p(x),\\qquad G(x)=S(x)-\\sum_{p\\leq x}d_p A_p(x)."
+      ],
+      [
+        "math",
+        "V(x):=\\mathrm{Var}\\,F_\\omega(x)=\\sum_{p\\leq x}d_p(1-d_p) A_p(x)^2."
+      ],
+      [
+        "p",
+        "Proof. A positive sign changes the reference row by zero. A negative sign changes it by exactly −A<sub>p</sub>. Summing this pointwise identity gives the first formula, and integrating the finite sum gives the second. Each row takes just two finite values, hence has a finite second moment. A finite sum of such rows has a finite second moment as well."
+      ],
+      [
+        "p",
+        "Subtract the second identity from the first and square. For indices p and q with p distinct from q, independence makes the expectation of (B<sub>p</sub> − d<sub>p</sub>)(B<sub>q</sub> − d<sub>q</sub>) the product of the two centered means, namely zero. The diagonal term at p is d<sub>p</sub>(1 − d<sub>p</sub>)A<sub>p</sub>² by Lemma 4.1. Summing the diagonal terms proves the variance identity."
+      ],
+      [
+        "p",
+        "The same sign is used for the first, third and every other odd winding of one prime. This is why one squares the entire amplitude A<sub>p</sub>. On each interval of real x with a fixed integer part the formula is unchanged. An endpoint that is itself a prime power is counted because the cutoff includes equality."
+      ],
+      [
+        "ref",
+        "WilsonBoard.sample_L2"
+      ],
+      [
+        "ref",
+        "WilsonBoard.sample_variance"
+      ],
+      [
+        "ref",
+        "WilsonTracking.expected_tally"
+      ]
+    ]
+  },
+  "35": {
+    "title": "A uniform bound for the variance",
+    "lead": "The number of contributing prime powers grows with the cutoff. A bound on the size of each entire prime row gives a single convergent numerical series that pays for this growth.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 4.3. Uniform second moments about the ensemble mean"
+      ],
+      [
+        "p",
+        "Let V<sub>*</sub> be the explicit series displayed below. For every real cutoff the variance is at most V<sub>*</sub>. This bounds the mean squared deviation of a field draw about G at each cutoff with one constant. The same sequence of signs generates the tallies at every cutoff."
+      ],
+      [
+        "math",
+        "V_* =16\\sum_{n=1}^{\\infty}n^{-3/2},\\qquad \\mathbb{E}\\left[(F_\\omega(x)-G(x))^2\\right]=V(x)\\leq V_*."
+      ],
+      [
+        "p",
+        "Proof. Write z<sub>p</sub> = exp(iθ<sub>p</sub>). For m odd windings the sum of twice their cosines is sin(2mθ<sub>p</sub>)/sin θ<sub>p</sub>, by telescoping the consecutive sine differences. Its numerator has absolute value at most one. The phase definition gives 1/sin θ<sub>p</sub> = (p² + 1)/(2p) ≤ p for p ≥ 2. Thus |A<sub>p</sub>| ≤ p log p for every winding count, including zero."
+      ],
+      [
+        "math",
+        "d_p(1-d_p)A_p(x)^2\\leq\\frac{(\\log p)^2}{p^2}\\leq16p^{-3/2}."
+      ],
+      [
+        "p",
+        "For the first inequality insert d<sub>p</sub> = p<super>−4</super> and 1 − d<sub>p</sub> ≤ 1. For the second, integrate 1/t ≤ t<super>−3/4</super> on [1,p] to obtain log p ≤ 4(p<super>1/4</super> − 1) ≤ 4p<super>1/4</super>. Squaring and dividing by p² gives the displayed comparison. All summands are nonnegative. Extending the finite prime sum from Theorem 4.2 to all positive integers therefore increases the upper bound. The integrable power t<super>−3/2</super> on [1,∞) proves convergence. The Lean series starts at natural index zero. The real-power convention in that library sets its zeroth summand to zero."
+      ],
+      [
+        "p",
+        "This estimate uses the odd-winding cancellation before squaring. Applying an absolute value separately to every cosine would replace that cancellation by a quantity that grows with the number of windings. V<sub>*</sub> is an envelope. Theorem 4.2 remains available whenever the specific cutoff requires its actual variance."
+      ],
+      [
+        "ref",
+        "WilsonBoard.amplitude_bound"
+      ],
+      [
+        "ref",
+        "WilsonBoard.log_majorant"
+      ],
+      [
+        "ref",
+        "WilsonBoard.varianceBudget_summable"
+      ],
+      [
+        "ref",
+        "WilsonBoard.variance_uniform"
+      ],
+      [
+        "ref",
+        "WilsonBoard.mean_square_centered"
+      ]
+    ]
+  },
+  "36": {
+    "title": "Sampling variation and deterministic bias",
+    "lead": "Comparing one draw with the prime-labelled reference S introduces two quantities. The drawing procedure has a variance, and the expected field has a deterministic displacement from S. The two terms can be separated exactly.",
+    "blocks": [
+      [
+        "h",
+        "Corollary 4.4. Mean-square tracking and a probability bound"
+      ],
+      [
+        "p",
+        "For x ≥ 1 the mean squared distance between a sampled tally and S is the variance plus the square of the difference of means. In particular, it is at most V<sub>*</sub> + 1/4. For every t > 0, the probability of a deviation of size at least t from G at a fixed x is at most V<sub>*</sub>/t²."
+      ],
+      [
+        "math",
+        "\\mathbb{E}\\left[(F_\\omega(x)-S(x))^2\\right]=V(x)+(G(x)-S(x))^2\\leq V_*+\\frac{1}{4}."
+      ],
+      [
+        "math",
+        "\\mathbb{P}\\{|F_\\omega(x)-G(x)|\\geq t\\}\\leq\\frac{V(x)}{t^2}\\leq\\frac{V_*}{t^2}."
+      ],
+      [
+        "p",
+        "Proof. Decompose F − S as (F − G) + (G − S) and expand the square. The factor G − S is deterministic, and E(F − G) = 0, so the mixed expectation vanishes. The remaining terms are V(x) and the squared displacement. The half-unit tracking theorem bounds the second by 1/4. Proposition 4.3 bounds the first by V<sub>*</sub>. For the probability estimate, integrate the pointwise inequality t² times the indicator of |F − G| ≥ t is at most (F − G)². Division by t² is valid because t is positive."
+      ],
+      [
+        "p",
+        "The centering value in the probability inequality is G(x). Evaluating different cutoffs on one field reuses the same signs. A statement that the inequality holds for every fixed x controls each of those marginal distributions. Estimating the probability that at least one of many cutoffs crosses a threshold would require accounting for that separate event. The pathwise finite-flip argument elsewhere in the paper addresses the behavior of an entire draw using a different calculation."
+      ],
+      [
+        "ref",
+        "WilsonBoard.bias_variance"
+      ],
+      [
+        "ref",
+        "WilsonBoard.mean_square_tracking"
+      ],
+      [
+        "ref",
+        "WilsonBoard.fluctuation_probability"
+      ],
+      [
+        "h",
+        "Corollary 4.4a · Almost-sure tracking of one sampled field"
+      ],
+      [
+        "p",
+        "With probability one there is a finite sample-dependent constant C that bounds |F(x,ω)−S(x)| simultaneously for all x ≥ 1. The probability of any negative sign at a prime larger than M is at most the sum of p⁻⁴ over those primes. This tail tends to zero, so the set B of negative primes is almost surely finite. Positive rows cancel. The odd-winding identity on each remaining row gives C = Σ over p in B of (log p)/sin θₚ. The comparison of Chapter 5 therefore gives the same RH centering criterion almost surely for the sampled tally."
+      ],
+      [
+        "ref",
+        "WilsonTracking.finite_flips_track"
+      ],
+      [
+        "ref",
+        "WilsonTracking.realized_tracking"
+      ],
+      [
+        "ref",
+        "WilsonTracking.realized_rh_iff"
+      ]
+    ]
+  },
+  "37": {
+    "title": "Wilson weight entering a window",
+    "lead": "A detector with two real cutoff settings measures a difference of tallies. The relevant window is open on the left and closed on the right, so a winding counted at the lower endpoint has already been included.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 4.5 · A discrepancy below one unit per window"
+      ],
+      [
+        "p",
+        "Write ΔH(x,y) = H(y)−H(x) for y ≥ x ≥ 1. Since the mean is a cumulative sum, ΔG counts exactly the expected marked weight with x < p<super>k</super> ≤ y. Put N = ⌊x⌋ and M = ⌊y⌋. Then"
+      ],
+      [
+        "math",
+        "|\\Delta G(x,y)-\\Delta S(x,y)|\\leq 1-\\frac{1}{2N}-\\frac{1}{2M}<1."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Set E(t) = G(t)−S(t). Both differences have the same cutoff convention, hence ΔG−ΔS = E(y)−E(x). The triangle inequality bounds the modulus by |E(y)|+|E(x)|. Use the two finite-floor estimates at y and x respectively. Since both floors are positive integers, the displayed upper bound is strictly less than one."
+      ],
+      [
+        "p",
+        "This pointwise estimate holds for all widths, including windows too narrow to contain a prime power. A window inside one open unit cell has zero increment in both tallies. A window with right endpoint at a prime power includes its entire marked contribution. These endpoint facts also show why a comparison of smoothed curves would describe a different observation."
+      ],
+      [
+        "p",
+        "For y = x+h with h > 0, one may divide this absolute bias by h. Its effect on the average marked weight per unit cutoff is then less than 1/h. Control of this bias follows directly from the field law and requires no arithmetic centering assumption."
+      ],
+      [
+        "ref",
+        "WilsonWindows.window_tracking"
+      ],
+      [
+        "ref",
+        "WilsonWindows.window_tracking_lt_one"
+      ]
+    ]
+  },
+  "38": {
+    "title": "The two endpoint estimates",
+    "lead": "To predict the amount of marked weight entering a growing window we must compare both endpoint tallies with their real cutoffs. A numerical bound at the left endpoint alone leaves the right endpoint undetermined.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 4.6 · An explicit relative window bound"
+      ],
+      [
+        "p",
+        "Let F be a real-valued tally. Fix x ≥ 1, 0 < ε < η < 1/2, C ≥ 0, and x<super>1/2+η</super> ≤ h ≤ x. Write a = 1/2+ε. Assume |F(t)−t| ≤ Ct<super>a</super> at each of the two points t = x and t = x+h. Then"
+      ],
+      [
+        "math",
+        "\\left|\\frac{F(x+h)-F(x)}{h}-1\\right|\\leq 3C x^{\\varepsilon-\\eta}."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> The signed error in the increment is [F(x+h)−(x+h)]−[F(x)−x]. The triangle inequality gives C((x+h)<super>a</super>+x<super>a</super>). From h ≤ x we get x+h ≤ 2x. Since 0 < a < 1, the first power is at most 2<super>a</super>x<super>a</super> ≤ 2x<super>a</super>. Thus the numerator is at most 3Cx<super>a</super>."
+      ],
+      [
+        "p",
+        "The lower bound on h is positive. Dividing by h and then using h ≥ x<super>1/2+η</super> gives the result by subtracting the exponents. The factor 3 is independent of x, h and the field. The hypothesis supplies C, which can depend on ε and the function F."
+      ],
+      [
+        "p",
+        "The proof uses both width restrictions for different reasons. The upper bound compares two powers on one scale. The lower bound pays for the absolute endpoint uncertainty when we normalize by h. The strict margin η−ε makes the remaining power decay."
+      ],
+      [
+        "ref",
+        "WilsonWindows.window_relative_bound"
+      ]
+    ]
+  },
+  "39": {
+    "title": "An onset simultaneous in all widths",
+    "lead": "Uniformity concerns the order of choices. Once the tolerance exponents and the field are fixed, one cutoff must work for every allowable width at every larger real x.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 4.7 · Uniform rate inherited from centering"
+      ],
+      [
+        "p",
+        "Suppose the tally F satisfies |F(t)−t| = O<sub>ε</sub>(t<super>1/2+ε</super>) for each positive ε. Fix 0 < ε < η < 1/2. There exist C<sub>ε</sub> > 0 and X<sub>ε</sub> ≥ 1 such that for every x ≥ X<sub>ε</sub>,"
+      ],
+      [
+        "math",
+        "\\sup_{x^{1/2+\\eta}\\leq h\\leq x}\\left|\\frac{F(x+h)-F(x)}{h}-1\\right|\\leq 3C_\\varepsilon x^{\\varepsilon-\\eta}."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> For the chosen ε, the centering hypothesis gives one positive constant and one onset valid on the full real tail. Increase the onset to at least one. If x is on that tail and the width h is admissible, then h is positive, so x+h is also on the same tail. Lemma 4.6 now applies with exactly the same constant for both endpoints."
+      ],
+      [
+        "p",
+        "The right-hand side is independent of the choice of h. For x ≥ 1 the admissible interval is nonempty because 1/2+η < 1. Taking the supremum over it gives the displayed estimate. The Lean declaration uses the equivalent universal inequality over h, which avoids choosing a maximizing width."
+      ],
+      [
+        "p",
+        "The result includes adaptive choices of width that depend on x, since the fixed upper bound already applies to every h in the interval. It gives no conclusion for a width below the lower endpoint. Interpretation of a finer observation therefore requires a correspondingly stronger estimate or separate input about cancellation inside the window."
+      ],
+      [
+        "ref",
+        "WilsonWindows.centered_window_rate"
+      ]
+    ]
+  },
+  "40": {
+    "title": "A physical prediction conditional on RH",
+    "lead": "The quantity ΔG/h is the expected marked Wilson weight per unit of arithmetic cutoff. Its limit expresses a statement about a gauge-field observable after the intervals and the weight normalization have been fixed.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 4.8 · The conditional window law"
+      ],
+      [
+        "p",
+        "Assume the ordinary Riemann hypothesis. For the prime-labelled ensemble of this paper and every fixed 0 < η < 1/2,"
+      ],
+      [
+        "math",
+        "\\lim_{x\\to\\infty}\\;\\sup_{x^{1/2+\\eta}\\leq h\\leq x}\\left|\\frac{G(x+h)-G(x)}{h}-1\\right|=0."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> The classical Chebyshev criterion in NIST DLMF (25.16.4) gives the all-exponent centering family for ψ. The deterministic arithmetic comparison and the half-unit estimate transfer that family to G by the triangle inequality. Take ε = η/2 in Proposition 4.7. The uniform upper bound becomes 3C<sub>η/2</sub>x<super>−η/2</super>, which tends to zero. Given a tolerance δ > 0, choose x above the centering onset and large enough that this bound is below δ. One choice serves every admissible width."
+      ],
+      [
+        "p",
+        "For the signed weight, a ratio near one is consistent with individual positive and negative winding traces. The theorem concerns their aggregate over the window and expectation over the sign law. The absolute scale h is expressed in the prime-power cutoff x, even though each entering loop has geometric length log(p<super>k</super>)."
+      ],
+      [
+        "p",
+        "This use of RH has a direction: RH supplies a prediction for the constructed observable. The all-exponent centering estimate for G itself is separately equivalent to RH. The window convergence alone has not been used as the converse criterion."
+      ],
+      [
+        "ref",
+        "WilsonWindows.rh_window_law"
+      ]
+    ]
+  },
+  "41": {
+    "title": "A window with four measured weights",
+    "lead": "At x = 64 take h = 16. This is an endpoint of the admissible window range for η = 1/6, because the cube root of 64 is four and its square is sixteen. The field calculation at this one window uses no asymptotic hypothesis.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 4.9 · Exact reduction on (64,80]"
+      ],
+      [
+        "p",
+        "Let P = {67,71,73,79} and a<sub>p</sub> = (p²−1)/(p²+1). Then the two actual increments are the following finite sums."
+      ],
+      [
+        "math",
+        "S(80)-S(64)=\\sum_{p\\in P}a_p\\log p,"
+      ],
+      [
+        "math",
+        "G(80)-G(64)=\\sum_{p\\in P}(1-2p^{-4})a_p\\log p."
+      ],
+      [
+        "p",
+        "<b>Proof.</b> Sieving the interval gives exactly the four primes in P. A composite prime power in this interval would have a prime base at most √80, hence base 2, 3, 5 or 7. For each base, the powers on either side are respectively 64 and 128, 27 and 81, 25 and 125, and 49 and 343. None contributes. The new marks are therefore first windings of the four listed primes, and the two identities follow from the first winding trace and its expected central sign."
+      ],
+      [
+        "p",
+        "The mean decrement relative to the rational increment is exactly twice the sum of p<super>−4</super>a<sub>p</sub>log p over P. It is positive in this example because each a<sub>p</sub> is positive. The left endpoint 64 is itself a prime power, 2<super>6</super>, and was already counted in both baseline tallies. Including it a second time would change the observable."
+      ],
+      [
+        "p",
+        "The identities can be checked by evaluating only four holonomies. This finite observation illustrates normalization and the endpoint rule. The uniform limit in Theorem 4.8 ranges over all sufficiently large cutoffs and uses the specified arithmetic hypothesis."
+      ],
+      [
+        "p",
+        "Directed interval evaluation encloses ΔS between 17.1207060632 and 17.1207060633 and ΔG between 17.1207047844 and 17.1207047845. Every sign assignment has positive probability, so the sixteen possible restrictions can also be enumerated exactly. The resulting window variance lies between 0.0000109144 and 0.0000109145. The replay script records both methods."
+      ],
+      [
+        "ref",
+        "WilsonWindows.worked_window"
+      ]
+    ]
+  },
+  "42": {
+    "title": "The arithmetic quantity seen by the mean",
+    "lead": "Proposition 5.1 carries the finite-cutoff tracking estimate to the ordinary Chebyshev function. It gives a bound that can be used before making any hypothesis about zeta zeros.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 5.1 · The ordinary comparison at a real cutoff"
+      ],
+      [
+        "p",
+        "For every real x ≥ 1, let ψ(x) be the sum of log p over prime powers p<super>k</super> ≤ x, with one summand for each integer k ≥ 1. In S(x) the same summand carries its prescribed real phase. In G(x) the phase is replaced by the expected normalized trace of the Wilson holonomy. These three tallies have exactly the same cutoff convention."
+      ],
+      [
+        "math",
+        "|\\psi(x)-G(x)|\\ \\leq\\ \\frac{2(\\log x)^3}{(\\log 2)^2}+\\frac{1}{2}."
+      ],
+      [
+        "p",
+        "Proof. Add and subtract S(x). The prime-power estimate gives 0 ≤ ψ(x) − S(x) ≤ 2(log x)³/(log 2)². Half-unit tracking gives |S(x) − G(x)| ≤ (1 − 1/⌊x⌋)/2. Apply the triangle inequality and drop the nonpositive term −1/(2⌊x⌋). At x = 1 there are no contributing prime powers, so all three tallies vanish."
+      ],
+      [
+        "math",
+        "\\psi(x)-x=(\\psi(x)-S(x))+(S(x)-G(x))+(G(x)-x)."
+      ],
+      [
+        "p",
+        "The identity identifies precisely where arithmetic cancellation must enter. The first term has an explicit polylogarithmic allowance and the second has a uniform absolute allowance. Whatever larger oscillation ψ(x) − x exhibits must therefore also be visible in G(x) − x, up to their sum. The argument applies between prime powers as well as at a jump because the three sums use the same inclusive inequality."
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.ordinary_mean_budget"
+      ]
+    ]
+  },
+  "43": {
+    "title": "What a square-root assertion quantifies",
+    "lead": "The exponent is allowed an arbitrarily small positive margin. The constants and the cutoff may depend on the chosen margin.",
+    "blocks": [
+      [
+        "h",
+        "Proposition 5.2 · Equality of the two centering criteria"
+      ],
+      [
+        "p",
+        "For a real-valued tally F on the positive reals, write P(F) for the following assertion. For every real ε > 0 there are B<sub>ε</sub> > 0 and X<sub>ε</sub> ≥ 1 such that the displayed estimate holds for every real x ≥ X<sub>ε</sub>."
+      ],
+      [
+        "math",
+        "|F(x)-x|\\leq B_\\varepsilon x^{1/2+\\varepsilon}."
+      ],
+      [
+        "p",
+        "Then P(ψ) and P(G) are equivalent. To prove this, fix ε > 0 first. Proposition 5.1 and the elementary limit (log x)³/x<super>a</super> → 0 for every a > 0 give a cutoff Y<sub>ε</sub> beyond which |ψ(x) − G(x)| ≤ x<super>1/2+ε</super>. If P(ψ) has constants B<sub>ε</sub> and X<sub>ε</sub>, then the triangle inequality proves P(G) with constants B<sub>ε</sub> + 1 and max(X<sub>ε</sub>,Y<sub>ε</sub>). Interchanging G and ψ proves the converse. The elementary limit follows on putting x = exp t and comparing t³ with exp(at)."
+      ],
+      [
+        "math",
+        "\\left|\\,|G(x)-x|-|\\psi(x)-x|\\,\\right|\\leq|\\psi(x)-G(x)|."
+      ],
+      [
+        "p",
+        "The same proof works if either bound is initially stated only from a larger fixed cutoff. It does not allow ε to vary with x. In particular, substituting ε = 1/log x into constants selected separately for each ε would require additional control on B<sub>ε</sub> and X<sub>ε</sub>. The assertion used in the rest of this chapter keeps ε fixed throughout each limiting argument."
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.centering_comparison"
+      ]
+    ]
+  },
+  "44": {
+    "title": "Two distinct square-root allowances",
+    "lead": "A logarithmic allowance gives an explicit scale for the classical forward implication. A family of small powers gives the natural domain for the reverse Mellin argument.",
+    "blocks": [
+      [
+        "h",
+        "Corollary 5.3 · A quantitative allowance for transfer"
+      ],
+      [
+        "p",
+        "Set E(x) = √x (log x)². For every x ≥ 2 the coarse budget in Proposition 5.1 implies the following bound with a constant independent of the cutoff."
+      ],
+      [
+        "math",
+        "|\\psi(x)-G(x)|\\leq\\frac{9}{2(\\log 2)^2}\\,E(x)."
+      ],
+      [
+        "p",
+        "Indeed log x = 2 log √x ≤ 2√x, giving (log x)³ ≤ 2E(x). Also E(x) ≥ (log 2)². Consequently the cubic term contributes at most 4E(x)/(log 2)² and the half unit contributes at most E(x)/(2(log 2)²). Adding proves the estimate. For every ε > 0, (log x)²/x<super>ε</super> → 0. A fixed multiple of E(x) is therefore admissible in every estimate P(F)."
+      ],
+      [
+        "h",
+        "Why the converse needs arithmetic"
+      ],
+      [
+        "p",
+        "Consider the explicit comparison function f(x) = √x (log x)³ for x ≥ 2. Its ratio to x<super>1/2+ε</super> tends to zero for each fixed ε > 0. Yet f(x)/E(x) = log x tends to infinity. Thus a family of small-power bounds alone cannot produce a fixed logarithmic allowance for an arbitrary function. Later, the route from P(G) back to a sharp logarithmic bound for this particular ensemble goes through zeta zero exclusion and a published arithmetic theorem."
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.ordinary_mean_log_scale"
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.logarithmic_implies_epsilon_family"
+      ]
+    ]
+  },
+  "45": {
+    "title": "The arithmetic Mellin identity",
+    "lead": "The reverse direction starts in the region where a sum over prime powers converges absolutely. Everything in the identity on this page is unconditional.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 5.4 · The logarithmic derivative on Re s > 1"
+      ],
+      [
+        "p",
+        "Write Λ(n) = log p when n = p<super>k</super> for k ≥ 1 and Λ(n) = 0 otherwise. Put u(t) = ψ(t) − t for t ≥ 1. For real t > 0 use t<super>−s</super> = exp(−s log t). If σ = Re s > 1, the Mellin integral below and the series for the logarithmic derivative converge absolutely."
+      ],
+      [
+        "math",
+        "M(s)=\\int_1^\\infty u(t)t^{-s-1}\\,dt,\\qquad -\\frac{\\zeta'(s)}{\\zeta(s)}=s\\left(\\frac{1}{s-1}+M(s)\\right)."
+      ],
+      [
+        "p",
+        "Proof. Logarithmically differentiate the absolutely convergent Euler product in that half-plane to obtain −ζ′(s)/ζ(s) = ∑ₙ Λ(n)n<super>−s</super>. The series of absolute values is bounded by ∑ₙ(log n)n<super>−σ</super>, which converges. Inserting n<super>−s</super> = s∫ₙ∞ t<super>−s−1</super> dt and interchanging sum and integral gives s∫₁∞ ψ(t)t<super>−s−1</super> dt. Indeed, the integral of the absolute-value majorant is (|s|/σ)∑ₙ Λ(n)n<super>−σ</super>. The endpoint convention for ψ changes no integral."
+      ],
+      [
+        "math",
+        "\\int_1^\\infty t^{-s}\\,dt=\\frac{1}{s-1}\\qquad(\\mathrm{Re}\\,s>1)."
+      ],
+      [
+        "p",
+        "Write ψ(t) = t + u(t) and evaluate the integral of t<super>−s</super> to conclude. This identity ties the specific arithmetic weights to ζ. The later field comparison is strong enough to give growth information about u, so the same Mellin integral becomes available farther to the left."
+      ],
+      [
+        "ref",
+        "WilsonParent.arithmeticMellinIdentity"
+      ]
+    ]
+  },
+  "46": {
+    "title": "Holomorphy from the centering family",
+    "lead": "The free choice of a positive exponent margin is what permits continuation right up to the open half-plane Re s > 1/2.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 5.5 · Analyticity of the centered Mellin integral"
+      ],
+      [
+        "p",
+        "Assume P(ψ). On Ω = {s ∈ ℂ ∣ Re s > 1/2}, the integral M(s) from Lemma 5.4 converges and defines a holomorphic function. Fix a nonempty compact K in Ω and let σ₀ be the minimum of Re s over K. Compactness and the strict inequality give the positive number δ = (σ₀ − 1/2)/2. Apply P(ψ) with ε = δ."
+      ],
+      [
+        "math",
+        "\\left|u(t)t^{-s-1}\\right|\\leq B_\\delta t^{1/2+\\delta-\\sigma_0-1}=B_\\delta t^{-1-\\delta}\\qquad(s\\in K,\\ t\\geq X_\\delta)."
+      ],
+      [
+        "p",
+        "The right side is integrable. Differentiation with respect to s introduces the factor −log t, and the k-th derivative introduces (−log t)<super>k</super>. Each resulting majorant is also integrable, as substitution t = exp v reduces its tail to a polynomial multiplied by exp(−δv). On the compact interval from 1 to max(1,X<sub>δ</sub>), ψ has only finitely many jumps and u is bounded. Local uniform domination thus justifies differentiating under the integral throughout Ω."
+      ],
+      [
+        "p",
+        "The Lean development expresses M(s) as the Mellin transform at −s of a total function that equals u(t) for t > 1 and vanishes for t ≤ 1. That convention removes any condition at the origin. The proof supplies the decay and local integrability to Mathlib’s theorem for differentiating Mellin transforms. No assertion about convergence on the line Re s = 1/2 is needed."
+      ],
+      [
+        "ref",
+        "WilsonParent.mellinErrorAnalytic"
+      ]
+    ]
+  },
+  "47": {
+    "title": "Removing the pole at one",
+    "lead": "A value at the former pole provides an especially clean anchor for proving zero exclusion. The anchor is fixed by the residue of zeta.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 5.6 · The regularized zeta function"
+      ],
+      [
+        "p",
+        "On ℂ define F(s) = (s − 1)ζ(s) for s ≠ 1 and set F(1) = 1. Then F is entire. Moreover, at s ≠ 1 its zeros coincide with those of ζ. The second assertion follows immediately because the multiplier is nonzero. For the first, holomorphy away from 1 is inherited by multiplication. At 1, the Laurent expansion has a simple pole of residue one, so the limit of the product is precisely its assigned value. The removable-singularity theorem gives holomorphy there."
+      ],
+      [
+        "math",
+        "\\lim_{s\\to1}(s-1)\\zeta(s)=1,\\qquad F(1)=1."
+      ],
+      [
+        "p",
+        "The definition in Lean uses a point update of the product. Functions in the formal library are total, including at points at which a meromorphic expression has a pole. Consequently a literal product evaluated at 1 does not encode the analytic limit. The point update makes both the continuity argument and the nonzero value at the anchor available to the kernel."
+      ],
+      [
+        "p",
+        "We work on the connected open half-plane Ω. A zero-free statement about F on Ω is meaningful at every point of that domain, including 1. In the next two steps the analytic continuation is performed on an equation involving F itself. The possible zeros of F therefore remain in the domain while their exclusion is being proved."
+      ],
+      [
+        "p",
+        "The definition WilsonParent.regularizedZeta appears immediately above regularizedEntire in E2b/Parent.lean."
+      ],
+      [
+        "ref",
+        "WilsonParent.regularizedEntire"
+      ]
+    ]
+  },
+  "48": {
+    "title": "Extending the differential equation",
+    "lead": "The centering assumption furnishes a holomorphic coefficient on Ω. Continuing a product identity lets the proof cross points where zero exclusion is still undecided.",
+    "blocks": [
+      [
+        "h",
+        "The analytic identity used in Theorem 5.8"
+      ],
+      [
+        "p",
+        "Assume P(ψ) and define H(s) = −1 − sM(s). By Lemma 5.5 this coefficient is holomorphic on Ω. First restrict to Re s > 1, where ζ is nonzero by its Euler product and F is also nonzero. Logarithmically differentiating F there and applying Lemma 5.4 gives the following cancellation."
+      ],
+      [
+        "math",
+        "\\frac{F'(s)}{F(s)}=\\frac{1}{s-1}-s\\left(\\frac{1}{s-1}+M(s)\\right)=-1-sM(s)."
+      ],
+      [
+        "p",
+        "Multiply by F(s). Both sides of F′ = HF now make sense as holomorphic functions on all of Ω. They agree on the nonempty open subset Re s > 1. Since Ω is connected, the identity theorem extends their equality to the full domain, including any points that might initially have been suspected zeros."
+      ],
+      [
+        "math",
+        "F'(s)=H(s)F(s)\\qquad(\\mathrm{Re}\\,s>1/2)."
+      ],
+      [
+        "p",
+        "This is where subtracting the main term t in the Mellin transform matters. The pole contribution s/(s − 1) from the uncentered series combines with the derivative of the factor s − 1 to leave the constant −1. The proof in Lean constructs the identity on a neighborhood of 2, applies analytic uniqueness on the convex half-plane, and passes its conclusion to the zero-exclusion lemma. The displayed extension is a step inside the declaration cited below."
+      ],
+      [
+        "ref",
+        "WilsonParent.squareRootPsiRequiresRH"
+      ]
+    ]
+  },
+  "49": {
+    "title": "Zero exclusion by an integrating factor",
+    "lead": "One nonzero value forces nonvanishing everywhere for this first-order analytic equation. A local primitive is sufficient.",
+    "blocks": [
+      [
+        "h",
+        "Lemma 5.7 · Nonvanishing of a nonzero solution"
+      ],
+      [
+        "p",
+        "Let U be an open connected subset of ℂ, and let F,H be holomorphic on U with F′ = HF. If F(b) ≠ 0 at one point b ∈ U, then F(s) ≠ 0 at every point of U. To prove the assertion, suppose F(a) = 0 and choose a disk D about a contained in U. The restriction of H to D has a primitive P. On D one has"
+      ],
+      [
+        "math",
+        "\\frac{d}{ds}\\left(e^{-P(s)}F(s)\\right)=e^{-P(s)}\\left(F'(s)-H(s)F(s)\\right)=0."
+      ],
+      [
+        "p",
+        "A holomorphic function with zero derivative on a disk is constant. Here its value at a is zero. The exponential factor never vanishes, so F vanishes on D. The identity theorem extends this vanishing to U, contradicting F(b) ≠ 0. This local argument needs neither a choice of global logarithm of F nor a primitive of H on the whole domain."
+      ],
+      [
+        "p",
+        "Apply the lemma to U = Ω, b = 1, and the functions of Lemma 5.6 and the preceding page. With P(ψ) the hypotheses have all been discharged, so F has no zero with real part greater than one half. This leaves zeros on the bounding line untouched, as required for the arithmetic criterion. For the field hypothesis P(G), Proposition 5.2 first supplies P(ψ)."
+      ],
+      [
+        "ref",
+        "WilsonParent.analyticODEExclusion"
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.mean_centering_excludes_zeros"
+      ]
+    ]
+  },
+  "50": {
+    "title": "From the half-plane to ordinary RH",
+    "lead": "Zero exclusion on one side of the critical line suffices. The functional equation moves a putative nontrivial zero on the other side into the forbidden half-plane.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 5.8 · Necessity of RH for mean centering"
+      ],
+      [
+        "p",
+        "If P(G) holds for this ensemble, ordinary RH holds. Proof. Proposition 5.2 gives P(ψ). Lemmas 5.4–5.7 exclude zeros of F on Ω. Take a nontrivial zero ρ of ζ. The point 0 is excluded by ζ(0) = −1/2. The point 1 is a pole, and the negative even integers are the trivial zeros. Away from these exceptions, a zeta zero gives a zero of the completed zeta function. Its functional equation relates ρ to 1 − ρ."
+      ],
+      [
+        "math",
+        "\\Lambda_\\zeta(s)=\\pi^{-s/2}\\Gamma(s/2)\\zeta(s),\\qquad \\Lambda_\\zeta(s)=\\Lambda_\\zeta(1-s)."
+      ],
+      [
+        "p",
+        "If Re ρ > 1/2 then F(ρ) = 0 directly contradicts zero exclusion. If Re ρ < 1/2, then Re(1 − ρ) > 1/2. At that reflected point the gamma factor is finite and nonzero. Also 1 − ρ ≠ 1, so the reflected zero yields F(1 − ρ) = 0, again a contradiction. The only remaining possibility is Re ρ = 1/2."
+      ],
+      [
+        "p",
+        "Conversely, under ordinary RH no nontrivial zeta zero can lie in Ω. The trivial zeros lie to its left and the regularized value at 1 is one. Thus regularized zero exclusion itself is precisely equivalent to Mathlib’s ordinary RiemannHypothesis predicate. The formal implication from field centering to this predicate takes the field bound as its only premise."
+      ],
+      [
+        "ref",
+        "WilsonParent.zeroExclusionIffRH"
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.mean_centering_requires_rh"
+      ]
+    ]
+  },
+  "51": {
+    "title": "A classical estimate with a usable constant",
+    "lead": "In the direction from RH to the field, a published explicit estimate supplies the arithmetic input. The field comparison adds a separately calculable allowance.",
+    "blocks": [
+      [
+        "h",
+        "Corollary 5.9 · A conditional logarithmic estimate"
+      ],
+      [
+        "p",
+        "Schoenfeld’s Theorem 10, equation (6.2), gives under RH the bound |ψ(x) − x| < E(x)/(8π) for x ≥ 74, using a slightly rounded-up starting point. Combine this estimate with the finite-cutoff budget of Proposition 5.1. It gives, for the same real cutoffs,"
+      ],
+      [
+        "math",
+        "|G(x)-x|\\leq \\frac{E(x)}{8\\pi}+\\frac{2(\\log x)^3}{(\\log 2)^2}+\\frac{1}{2}."
+      ],
+      [
+        "p",
+        "Dividing by E(x) shows that the two correction terms tend to zero. In particular the conditional upper limit of |G(x) − x|/E(x) is at most 1/(8π). For a bound with one constant valid from the stated starting point, Corollary 5.3 gives the following convenient version."
+      ],
+      [
+        "math",
+        "|G(x)-x|\\leq\\left(\\frac{1}{8\\pi}+\\frac{9}{2(\\log 2)^2}\\right)E(x)\\qquad(x\\geq74)."
+      ],
+      [
+        "p",
+        "Proof of the explicit transfer. Bound |G − x| by |ψ − x| + |ψ − G|. Substitute the published arithmetic estimate into the first term and the proved budget into the second. This calculation works with any supplied coefficient K in place of 1/(8π) and at every cutoff x ≥ 2 where the arithmetic premise holds. The formal transfer lemma has exactly this pointwise form. The historical numerical coefficient and starting point enter only through the cited theorem."
+      ],
+      [
+        "p",
+        "Arithmetic source [Schoenfeld, 1976, Theorem 10, (6.2)]."
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.transfer_log_constant"
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.ordinary_mean_budget"
+      ]
+    ]
+  },
+  "52": {
+    "title": "The square-root criterion for the mean",
+    "lead": "The arithmetic criterion and the ensemble comparison now give both directions of the title theorem.",
+    "blocks": [
+      [
+        "h",
+        "Theorem 5.10 · Equivalent centering statements"
+      ],
+      [
+        "p",
+        "For the precise prime-labelled SU(2) ensemble of this paper, the following are equivalent. Ordinary RH holds. The mean G satisfies P(G). The mean also satisfies |G(x) − x| = O(√x (log x)²) at infinity."
+      ],
+      [
+        "math",
+        "\\mathrm{RH}\\quad\\Longleftrightarrow\\quad \\forall\\varepsilon>0,\\quad |G(x)-x|=O_\\varepsilon(x^{1/2+\\varepsilon})."
+      ],
+      [
+        "p",
+        "Proof. Assume RH. Corollary 5.9 supplies the fixed logarithmic bound for G. Dividing (log x)² by x<super>ε</super> shows that this bound implies P(G) for each ε > 0. In the remaining direction, Theorem 5.8 proves P(G) implies ordinary RH. If only the small-power formulation is desired, one can instead begin with the classical RH-to-P(ψ) implication recorded in [NIST DLMF, §25.16(i), equation (25.16.4)] and transfer it directly by Proposition 5.2."
+      ],
+      [
+        "p",
+        "The Lean biconditional accepts only the published forward estimate as an explicit parameter. Its reverse implication is a proof in the project, beginning with the centering of G and ending with the ordinary zeta predicate. The script also checks separately that fixed logarithmic centering of this mean implies RH."
+      ],
+      [
+        "p",
+        "The conclusion is a criterion for this designed ensemble. Primes label the loops and enter the disorder law at construction. A derivation of P(G) from an arithmetic-independent gauge dynamics would be an additional theorem. Neither uniform half-unit tracking nor computation on a finite interval supplies that derivation."
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.square_root_criterion"
+      ],
+      [
+        "ref",
+        "WilsonAnalytic.logarithmic_criterion"
+      ]
+    ]
+  },
+  "53": {
+    "title": "An interval certificate for every real cutoff",
+    "lead": "A finite list of integers certifies a continuum of real inputs because only the center x moves inside a cell. The two tally functions themselves remain constant there.",
+    "blocks": [
+      [
+        "h",
+        "The domain and the three inequalities"
+      ],
+      [
+        "p",
+        "Write D(x)=ψ(x)−S(x) for the rational marked strip. The historical certificate covers 2 ≤ x ≤ 4096. It uses the half-open cells [n,n+1) for n=2,…,4095, followed by the singleton {4096}. The last prime power 4096=2¹² belongs to that singleton. A sieve gives 564 primes and 604 distinct prime powers. Every marked term enters once, including all repeated windings of each prime."
+      ],
+      [
+        "math",
+        "|S(x)-x|\\leq\\frac{11}{5}\\sqrt{x},\\qquad 0\\leq D(x)\\leq\\frac{7}{5}\\sqrt{x},\\qquad |\\psi(x)-x|\\leq\\frac{18}{5}\\sqrt{x}."
+      ],
+      [
+        "h",
+        "How a real cell is discharged"
+      ],
+      [
+        "p",
+        "Let Q=10¹². Suppose [L,U] encloses Q S(n) and V is the upper endpoint for Q D(n). Set r=min(n+1,4096) and A=max(|L−rQ|,|U−nQ|). For x in this cell the difference Q(S(x)−x) lies in [L−rQ,U−nQ]. Thus A bounds its magnitude. Since √n ≤ √x, each cell reduces to two comparisons between integers."
+      ],
+      [
+        "math",
+        "(5A)^2\\leq121nQ^2,\\qquad (5V)^2\\leq49nQ^2."
+      ],
+      [
+        "p",
+        "Nonnegativity of D follows term by term from 1−Re(z<sub>p</sub><super>k</super>) ≥ 0. Adding S−x to D gives ψ−x and the third inequality. The checker also encloses ψ independently and tests that third inequality directly. It writes every row to records/strip-cells.csv. The Lean declarations below give the cell argument and the finite transfer step used by the certificate."
+      ],
+      [
+        "ref",
+        "WilsonExample.integerCellTest"
+      ],
+      [
+        "ref",
+        "WilsonExample.finiteTransfer"
+      ]
+    ]
+  },
+  "54": {
+    "title": "How close the strip comes to its finite bounds",
+    "lead": "The narrowest margin for centering and the narrowest margin for arithmetic matching occur in different cells. Dividing the recorded cell budget by √n makes them comparable.",
+    "blocks": [
+      [
+        "p",
+        "For a bound C√x on a cell beginning at n, the replay stores an integer U which bounds the relevant numerator in units of Q. The audited ratio is U/(Q√n). It uses the smallest denominator on the cell and the largest permitted numerator. This convention is deliberately conservative. It allows us to compare all 4,095 cells without optimizing a nonlinear expression over x."
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Quantity audited",
+            "Largest audit ratio, enclosed",
+            "Cell starts",
+            "Budget"
+          ],
+          "rows": [
+            [
+              "|S−x|",
+              "[2.177787465, 2.177787466]",
+              "10",
+              "11/5"
+            ],
+            [
+              "ψ−S",
+              "[1.385197145, 1.385197146]",
+              "32",
+              "7/5"
+            ],
+            [
+              "|ψ−x|",
+              "[1.631191271, 1.631191272]",
+              "2",
+              "18/5"
+            ]
+          ]
+        }
+      ],
+      [
+        "p",
+        "The maximizing cell for each column is selected with exact rational comparisons of U²/n. The displayed decimal endpoints use an integer square root. The table describes the maximum of the audit budgets. For an interior x, its actual ratio may be smaller because the denominator and numerator need not take their worst values at the same endpoint."
+      ],
+      [
+        "h",
+        "The final row"
+      ],
+      [
+        "p",
+        "At x=4096 the enclosure for ψ begins at 4106.6333406232 and ends at 4106.6333406239. For S the endpoints are 4078.2996345824 and 4078.2996345837. The independent direct deficit calculation encloses ψ−S in [28.3337060402, 28.3337060409]. For each accumulated quantity, decimal displays round the lower endpoint down and the upper endpoint up. The full integer endpoints in the CSV retain the precision used for the tests."
+      ],
+      [
+        "p",
+        "The numerators and budgets here concern the marked rational configuration. The signed quantity S−G on page 56 uses the additional ensemble average. It has a different interpretation and different units after normalization."
+      ],
+      [
+        "figure",
+        {
+          "path": "figures/strip-budgets.png",
+          "caption": "Outward-rounded cell budgets across the certified strip range. Each dashed line is the uniform bound for its corresponding ratio. The CSV retains the exact integer comparisons."
+        }
+      ]
+    ]
+  },
+  "55": {
+    "title": "Reconstructing the record at four",
+    "lead": "The first repeated winding already tests orientation, phase normalization, and the convention for the right endpoint of a real-cutoff cell.",
+    "blocks": [
+      [
+        "p",
+        "At 4 the prime powers are 2, 3, and 4. Their cosines are 3/5, 4/5, and −7/25. The negative cosine is the second winding of the first phase: 2(3/5)²−1=−7/25. The two contributions with prime 2 both carry log 2. Their combined coefficient is 3/5−7/25=8/25. Consequently"
+      ],
+      [
+        "math",
+        "S(4)=\\frac{8}{25}\\log2+\\frac{4}{5}\\log3,\\qquad \\psi(4)=2\\log2+\\log3."
+      ],
+      [
+        "p",
+        "The CSV places Q S(4) in [1100696928712,1100696928716] and Q D(4) in [1384209721071,1384209721075]. Throughout [4,5), S retains its value at 4. The right-end estimate uses the limit as x approaches 5 from below, giving A=3899303071288 ticks. The new term with prime 5 appears only when the next cell starts."
+      ],
+      [
+        "h",
+        "Directed logarithms"
+      ],
+      [
+        "p",
+        "For 1 ≤ y ≤ 2 set v=(y−1)/(y+1). Integrating the finite geometric expansion for 2/(1−v²) yields a lower sum L consisting of the first J positive odd powers and an explicit remainder. Taking J=20, using p=2ʲy, and rounding outwards gives integer endpoints for each Q log p."
+      ],
+      [
+        "math",
+        "0\\leq\\log y-2\\sum_{j=0}^{J-1}\\frac{v^{2j+1}}{2j+1}\\leq\\frac{2v^{2J+1}}{(2J+1)(1-v^2)}."
+      ],
+      [
+        "p",
+        "Multiplication by a negative cosine reverses the endpoints before rounding. The script sums S and D by different coefficients. Their enclosures must overlap the independently computed subtraction ψ−S. Replaying the complete CSV produces the same SHA-256 digest as the released predecessor."
+      ],
+      [
+        "ref",
+        "WilsonExample.fourCycles"
+      ],
+      [
+        "ref",
+        "WilsonExample.fourInputs"
+      ]
+    ]
+  },
+  "56": {
+    "title": "The larger ensemble census",
+    "lead": "The second run evaluates S−G on the calibrated square ensemble. The analytic half-unit proof holds at every cutoff. This census checks the arithmetic and the matrix implementation on an independently reproducible finite domain.",
+    "blocks": [
+      [
+        "p",
+        "The arithmetic implementation uses a three-term cosine recurrence. The field implementation multiplies four rational quaternion links after applying distinct gauge frames at the vertices. It computes the product for each central sign, raises that product to the required winding, and averages its scalar component using δ=p<super>−4</super>. A third formula evaluates the signed odd-winding sum from its endpoint."
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Cutoff x",
+            "Lower endpoint of S−G",
+            "Upper endpoint"
+          ],
+          "rows": [
+            [
+              "2",
+              "0.051986038541",
+              "0.051986038542"
+            ],
+            [
+              "7",
+              "0.079997133762",
+              "0.079997133763"
+            ],
+            [
+              "8",
+              "−0.001101086364",
+              "−0.001101086363"
+            ],
+            [
+              "1,000",
+              "0.003279967104",
+              "0.003279967105"
+            ],
+            [
+              "65,536",
+              "0.053652026160",
+              "0.053652026161"
+            ]
+          ]
+        }
+      ],
+      [
+        "p",
+        "There are 6,542 primes and 6,635 prime powers through 65,536. The signed values on either side of 8 illustrate the effect of an odd winding of prime 2. The overall maximum of |S−G| is enclosed by the two positive endpoints displayed at 7. Its certified lower bound exceeds the upper bound at every other tested integer. Both tallies are constant until the next integer, so the maximizing real-cutoff interval is [7,8)."
+      ],
+      [
+        "p",
+        "This checker uses 24 logarithm terms and outward ticks of size 2<super>−72</super>. Its output is replayed against records/tracking.json. The entry for S(65,536) begins at 65429.2820991908; the one for G(65,536) begins at 65429.2284471647. Computing both values separately detects sign-law or weighting mistakes that a program written only for their difference could miss."
+      ],
+      [
+        "ref",
+        "WilsonTracking.matrix_mixture"
+      ],
+      [
+        "ref",
+        "WilsonTracking.uniform_tracking"
+      ]
+    ]
+  },
+  "57": {
+    "title": "Checking windows and their variances",
+    "lead": "Only powers in (a,b] enter a window. All windings from the same square use the same sign drawn for that field realization.",
+    "blocks": [
+      [
+        "p",
+        "Let L<sub>p</sub> be twice the sum of the odd winding cosines from square p in the window. Its field contribution is its arithmetic contribution minus I<sub>p</sub>L<sub>p</sub> log p, where I<sub>p</sub> records a negative sign. Independent signs at distinct primes therefore give the following mean discrepancy and variance. The variance is taken over one fixed field draw evaluated at both endpoints."
+      ],
+      [
+        "math",
+        "\\Delta S-\\Delta G=\\sum_p\\delta_p L_p\\log p,\\qquad \\mathrm{Var}(\\Delta F)=\\sum_p\\delta_p(1-\\delta_p)L_p^2(\\log p)^2."
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Window",
+            "Power events",
+            "ΔS−ΔG, rounded*",
+            "Var(ΔF), rounded*"
+          ],
+          "rows": [
+            [
+              "(1,2]",
+              "1",
+              "0.05198604",
+              "0.04053822"
+            ],
+            [
+              "(3,8]",
+              "4",
+              "−0.07478811",
+              "0.11856805"
+            ],
+            [
+              "(8,11]",
+              "2",
+              "0.00032219",
+              "0.00151972"
+            ],
+            [
+              "(256,320]",
+              "13",
+              "0.00000002",
+              "0.00000024"
+            ],
+            [
+              "(16384, 17408]",
+              "104",
+              "0.00024515",
+              "0.00014424"
+            ]
+          ]
+        }
+      ],
+      [
+        "p",
+        "*Each table entry is rounded to eight decimal places. The outward enclosures for all eleven windows are in records/strip-windows.json. On six small windows the checker also enumerates the entire sign law. Rational enumeration establishes the mean coefficient of each log p and every covariance coefficient before the logarithms are inserted. The first five enumerations have 2, 4, 8, 4, and 32 configurations. On (64,80] four prime squares give 16 configurations and a variance in [0.0000109144,0.0000109145]."
+      ],
+      [
+        "p",
+        "The window ending at 8 provides a dependence check. For prime 2 the first and third cosine values are 3/5 and −117/125. For the full cutoff at 8, their variance coefficient is 1323/50000 times (log 2)². Redrawing the sign at each winding would produce 28971/100000 times (log 2)². The cross term has a measurable effect even on this small square."
+      ]
+    ]
+  },
+  "58": {
+    "title": "Independent graph and angular controls",
+    "lead": "Two further checks address different parts of the strip construction. One computes a determinant over Laurent polynomials. The other approximates integrals over a continuous single-angle law.",
+    "blocks": [
+      [
+        "h",
+        "The directed-edge matrix"
+      ],
+      [
+        "p",
+        "The two-face strip has seven undirected edges and fourteen directed edges. In one colour block, each allowed transition takes the weight of the entered edge. Immediate reversal is forbidden. The validator enumerates rooted walks with Laurent weights in z and records tr(Bʲ) for j from 1 to 14. With c₀=1, Newton’s identities recover the coefficients of det(I−uB)."
+      ],
+      [
+        "math",
+        "j\\,c_j=-\\sum_{i=1}^{j} c_{j-i}\\,\\mathrm{tr}(B^i),\\qquad 1\\leq j\\leq 14."
+      ],
+      [
+        "p",
+        "All polynomial coefficients and divisions by j are exact. The complete coefficient dictionaries match the aligned and opposed formulas. In particular tr(B⁴)/4=2a(1+e), with a=(z+z<super>−1</super>)/2 and e the relative sign. At the identity in the aligned case the determinant factors as (1−u⁶)(1−u³−2u⁴)(1+u³−2u⁴). These checks examine the unreduced matrix, complementing the Lean calculation in the smaller branch coordinates."
+      ],
+      [
+        "h",
+        "The radial moments"
+      ],
+      [
+        "p",
+        "For s in {0,1,2,4,8,18,50} and k=1,…,8 the script integrates cos(kθ) with density proportional to sin²θ exp(s(cosθ−1)). Composite trapezoidal calculations on 128 and 256 equal subintervals agree within 10<super>−12</super>. The 56 moments, rounded to ten decimals, reproduce the earlier quadrature table. At s=0 the second moment is −1/2 and all other listed winding means vanish. At s=18 the first two are 0.9178935743 and 0.6940354752. Mesh agreement is a floating-point diagnostic. The zero-strength moment and the radial bound have separate analytical proofs."
+      ],
+      [
+        "ref",
+        "WilsonExample.stripDetBalanced"
+      ],
+      [
+        "ref",
+        "WilsonExample.balancedHarmonics"
+      ]
+    ]
+  },
+  "59": {
+    "title": "What the finite checks establish",
+    "lead": "The records answer three distinct questions. The strip test concerns arithmetic matching and centering on a bounded continuum. The ensemble test concerns tracking of marked cycles. The window test concerns observations of a single sampled field.",
+    "blocks": [
+      [
+        "h",
+        "A control with the same prime marks"
+      ],
+      [
+        "p",
+        "Keep the strip labels and choose the traceless phase i in every marked square. Its successive real winding traces are 0, −1, 0, 1, repeated periodically. Every first winding now has deficit log p, all other deficits are nonnegative, and the resulting signed mismatch dominates θ(x). At x=4096 the enclosure for this control’s deficit is [4155.5037680342,4155.5037680349]. On the rational positive example at that same input the deficit is below 28.3337060410. This control uses a fixed phase. Integrating the balanced Haar fibre produces a different exact observable, −θ(√x)/2."
+      ],
+      [
+        "h",
+        "Testing a future intrinsic model"
+      ],
+      [
+        "p",
+        "The calibrated field supplies both the ordinary prime label and the perimeter log p. A claim about an interacting lattice would require a rule for producing the labels from that lattice and identifying the law of its transports. One numerical discriminator would hold the proposed observation fixed across two retained fields and then compare their marked conditional means. Different means would refute any assignment that uses only that observation. The strip supplies explicit examples of which information can be lost."
+      ],
+      [
+        "p",
+        "The new window table measures the increment of G directly. The board’s asymptotic question concerns every sufficiently large x and all h in the specified range, with one bound uniform in h. Finite window values cannot supply that quantifier. The proof of window tracking uses the all-cutoff half-unit estimate. The centering prediction uses the Chebyshev criterion under its stated assumption."
+      ],
+      [
+        "p",
+        "Reproduction: run python3 validation/strip_windows.py from the extracted project. It recomputes both censuses, checks the eleven windows and compares regenerated bytes with the distributed records. The exact finite assertions can be replayed without a Lean process."
+      ]
+    ]
+  },
+  "89": {
+    "title": "References and mathematical sources",
+    "lead": "Earlier editions retain their published titles and identifiers. The repository and DOI for the present edition appear on the next page.",
+    "blocks": [
+      [
+        "h",
+        "Arithmetic and verified libraries"
+      ],
+      [
+        "p",
+        "L. Schoenfeld, “Sharper bounds for the Chebyshev functions θ(x) and ψ(x). II,” Mathematics of Computation 30 (1976), 337–360. Theorem 10, equation (6.2), supplies the explicit forward bound under RH."
+      ],
+      [
+        "url",
+        [
+          "Schoenfeld · journal record",
+          "https://doi.org/10.1090/S0025-5718-1976-0457374-X"
+        ]
+      ],
+      [
+        "p",
+        "NIST Digital Library of Mathematical Functions, §§25.16(i) and 25.4. Equation 25.16.4 records the Chebyshev criterion. The functional equation underlies the reflection of a nontrivial zero."
+      ],
+      [
+        "url",
+        [
+          "DLMF · Chebyshev criterion",
+          "https://dlmf.nist.gov/25.16.E4"
+        ]
+      ],
+      [
+        "url",
+        [
+          "DLMF · functional equation",
+          "https://dlmf.nist.gov/25.4.E2"
+        ]
+      ],
+      [
+        "p",
+        "The Lean mathematical library, release v4.36.0. The included Lake manifest pins the exact commits. Chebyshev.psi in Mathlib is the ordinary arithmetic function used in the converse."
+      ],
+      [
+        "url",
+        [
+          "Lean community · Chebyshev functions",
+          "https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Chebyshev.html"
+        ]
+      ],
+      [
+        "h",
+        "Weak-Coupling Series precursors"
+      ],
+      [
+        "p",
+        "R. Cooperman and A.E. Petrunina V.V., From Wilson Cycles to Chebyshev’s ψ(x) — Bounds on |ψ(x) − ψ̂<sub>W</sub>(x)| and |ψ̂<sub>W</sub>(x) − x| — and the Riemann Hypothesis, XISOSIS, Vienna, 2026. The current package preserves the 95 inherited statement-and-proof hashes."
+      ],
+      [
+        "url",
+        [
+          "Released strip paper · DOI 10.5281/zenodo.24723822",
+          "https://doi.org/10.5281/zenodo.24723822"
+        ]
+      ],
+      [
+        "p",
+        "R. Cooperman and A.E. Petrunina V.V., Wilson Cycles and the Riemann Hypothesis. Parent exercise and integrated source archive, 2026."
+      ],
+      [
+        "url",
+        [
+          "Parent dossier · DOI 10.5281/zenodo.24647933",
+          "https://doi.org/10.5281/zenodo.24647933"
+        ]
+      ]
+    ]
+  },
+  "90": {
+    "title": "References and repository",
+    "lead": "Citation for this edition, author identifiers and reproducibility instructions.",
+    "blocks": [
+      [
+        "h",
+        "Recommended citation"
+      ],
+      [
+        "p",
+        "Roger Cooperman and A.E. Petrunina V.V. (2026). Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis. XISOSIS Institutional Research Paper, Vienna, 5 December 2026."
+      ],
+      [
+        "p",
+        "GitHub [GITHUB PLACEHOLDER]     •     DOI [DOI PLACEHOLDER]"
+      ],
+      [
+        "url",
+        [
+          "Roger Cooperman · ORCID 0009-0009-5011-2135",
+          "https://orcid.org/0009-0009-5011-2135"
+        ]
+      ],
+      [
+        "url",
+        [
+          "A.E. Petrunina V.V. · ORCID 0009-0002-4595-736X",
+          "https://orcid.org/0009-0002-4595-736X"
+        ]
+      ],
+      [
+        "h",
+        "Reproduce the edition"
+      ],
+      [
+        "p",
+        "Extract the companion archive. From its top-level directory, install the Python dependencies from requirements.txt. Install the Lean release specified by lean-toolchain and use Lake to retrieve the locked mathematical library and its compiled cache."
+      ],
+      [
+        "code",
+        "python -m pip install -r requirements.txt\nlake exe cache get\npython validation/replay.py --lean"
+      ],
+      [
+        "p",
+        "The default replay checks the finite certificates, cross-references and archived kernel transcript. Adding --lean builds the project and runs fresh axiom queries. The project README describes the public theorem index, the records of the independent numerical controls and the paper build."
+      ],
+      [
+        "p",
+        "The complete edition includes a citation file, per-script licence notices, the ledger of exact proof ranges and the original source references. SHA256SUMS covers every distributed file except the manifest itself."
+      ]
+    ]
+  },
+  "91": {
+    "title": "MIT licence and attribution",
+    "lead": "Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis",
+    "blocks": [
+      [
+        "h",
+        "Licence for the paper, code and accompanying records"
+      ],
+      [
+        "p",
+        "Copyright (c) 2026 Roger Cooperman; A.E. Petrunina V.V."
+      ],
+      [
+        "p",
+        "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions."
+      ],
+      [
+        "p",
+        "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."
+      ],
+      [
+        "p",
+        "THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      ],
+      [
+        "h",
+        "Authors’ licence citation"
+      ],
+      [
+        "p",
+        "Licence. MIT License. Copyright (c) 2026 Roger Cooperman; A.E. Petrunina V.V. Permission is herebygranted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or sub‐tantial portions of the Software. THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE   SOFTWARE. Previously released W2 materials retain their own attribution."
+      ],
+      [
+        "p",
+        "The companion files LICENSE and AUTHORS-LICENCE-CITATION.txt give the distribution notice and the authors’ citation wording with the full title."
+      ]
+    ]
+  }
+}

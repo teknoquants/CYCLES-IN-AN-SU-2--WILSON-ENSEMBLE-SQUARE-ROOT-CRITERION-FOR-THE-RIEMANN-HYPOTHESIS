@@ -1,0 +1,1364 @@
+[
+  {
+    "label": "Proposition 1.1. One independent face variable per square",
+    "page": 6,
+    "formal": [
+      {
+        "name": "WilsonStrip.stripCounts",
+        "path": "Research/Strip.lean",
+        "start": 47,
+        "proof_start": 50,
+        "end": 52,
+        "sha256": "1645345111d64e635693f40ba85cebfbcea9655e3386fed8c340c2ea8aac9a9a",
+        "statement_sha256": "574c12049d6279c629dd9c4456773e612d5505394c164293ddda3f80e38c6c51",
+        "proof_sha256": "3faebd497a6a25fa0aa48f4ba354d73e53e02eeba996e93244c6c17ac3f23c7f"
+      },
+      {
+        "name": "WilsonExample.changeFrame",
+        "path": "E2b/Transport.lean",
+        "start": 60,
+        "proof_start": 61,
+        "end": 61,
+        "sha256": "7b1539abd7acda0a27d13c9abb166d65473039da371f33da532637691a229633",
+        "statement_sha256": "c43ef8cb613027da4ce97d1b8aa3c0a4f67ad2f29f661ce0c66873b08878eabc",
+        "proof_sha256": "5a20b64ce2a49c98a2ae8bc8f71a48426b41c10e99899c6773e51c9498b44cac"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 1.2. A global coordinate change",
+    "page": 7,
+    "formal": [
+      {
+        "name": "WilsonStrip.fibreRecovery",
+        "path": "Research/Strip.lean",
+        "start": 61,
+        "proof_start": 62,
+        "end": 63,
+        "sha256": "a63e8caf9fbb0744c8e41d53b01e911edf90c19a7458ba304b78d1accf8172f7",
+        "statement_sha256": "9fe5d5e865cee189db72b460f8308ce0ad408d5de1511cede7731cb8b568ac81",
+        "proof_sha256": "51c5740428a46ee29615099369bbb52845ba44fa51a8702f058ac52286c0803a"
+      },
+      {
+        "name": "WilsonExample.haarTest",
+        "path": "E2b/Coordinates.lean",
+        "start": 54,
+        "proof_start": 56,
+        "end": 57,
+        "sha256": "6d9170d158bdd40f6b7ebf5e411c0ae91e93e6f082be6f21176db17042501634",
+        "statement_sha256": "d7fad00c35bf14a681126345cfe55bd5448f278af6960d0d64d62d6da26e46b9",
+        "proof_sha256": "0f810d000e95519701d61150d993c43bd70596d19ddd5c5455bc65394ab3d5ec"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 1.3. A continuous version of the conditional law",
+    "page": 8,
+    "formal": [
+      {
+        "name": "WilsonExample.normalizedMixture",
+        "path": "E2b/Coordinates.lean",
+        "start": 59,
+        "proof_start": 64,
+        "end": 66,
+        "sha256": "381b31d3bc27a7ab32f2fc756d4eae4f3ef12f11c72ab8fb808c0e280041cda1",
+        "statement_sha256": "835b1431f02938663d43b612b8ccc910a4160bee955f3c987c1813a250f806a4",
+        "proof_sha256": "6832b08083715fe05dd5c3f765ed92680389051eb01f12424473b78015f54c52"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 1.4. Radial reduction",
+    "page": 9,
+    "formal": [
+      {
+        "name": "WilsonExample.groupedAction",
+        "path": "E2b/Coordinates.lean",
+        "start": 68,
+        "proof_start": 70,
+        "end": 70,
+        "sha256": "4e48bf1c9f74b6d53b2ec4510cb86e41725410353c9e57dfd9ddcfe730a2f8e0",
+        "statement_sha256": "88b01e7e6511ad79d51075c93798699725c7282fe7728297cf74d5dd9baafb91",
+        "proof_sha256": "f58917a5f3c1e6fe03b501d3d46fdfa775becf01ec6425de00e5680dea686551"
+      },
+      {
+        "name": "WilsonExample.wholeLoop",
+        "path": "E2b/Transport.lean",
+        "start": 65,
+        "proof_start": 67,
+        "end": 73,
+        "sha256": "b032d75fd6587339e6e3b80a9f3dd997e747f08e1898632d689d0aa2c3e650b5",
+        "statement_sha256": "5bcf5a00d5b0184a89ef3080f46a12a5061460a5f7395ca9092d12859ae6a6fd",
+        "proof_sha256": "6863ea6bd137c777d9abad0036af2d8deac8edd55ee9092d427acd31adad360b"
+      },
+      {
+        "name": "WilsonExample.circleCharacter",
+        "path": "E2b/Ensembles.lean",
+        "start": 60,
+        "proof_start": 60,
+        "end": 62,
+        "sha256": "e5d4d5dd5ca5130f9646516f7f691f59adb0426375688e68f1f259b07600ada9",
+        "statement_sha256": "e1cafa821185d9d1b0df1edeae8df96ed810717c1fd828ff742ef8f9d6556984",
+        "proof_sha256": "57020b0e739e96dcc9a3bd0cd3c3b70a2a1fb4f3b0bcffc2cdefa8098a790910"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 1.5. Character loss at positive radial parameter",
+    "page": 10,
+    "formal": [
+      {
+        "name": "WilsonExample.radialIdentity",
+        "path": "E2b/Fibre.lean",
+        "start": 76,
+        "proof_start": 76,
+        "end": 85,
+        "sha256": "00378c9d5ef00a0ebb3fc1cb59260309eccdc6cfe3a8cf5150cb485951094786",
+        "statement_sha256": "ab3ea86ac300a7f980d2168ad1abe367d204dbc6ef2a441cffb7297deddc030e",
+        "proof_sha256": "8bbb3a690ce60e90a14074a977afb7e8b060025ef54d142bbc3cbe364f6fb5ef"
+      },
+      {
+        "name": "WilsonExample.radialMeanBound",
+        "path": "E2b/Fibre.lean",
+        "start": 107,
+        "proof_start": 107,
+        "end": 112,
+        "sha256": "2c21f0ac2a8370337b5fd44b55380af793329225136030ef84aaab672266c336",
+        "statement_sha256": "28e34084bab60e53e2bb0c6afc820a7e77b319b5e7e3bf9734f5c4f38d392b94",
+        "proof_sha256": "f972175a60daa4a896a2044d0686e4a77768c62a085bca14eddfef6edda484c1"
+      },
+      {
+        "name": "WilsonExample.expectedPower",
+        "path": "E2b/Ensembles.lean",
+        "start": 82,
+        "proof_start": 83,
+        "end": 93,
+        "sha256": "7917ae6d108b9b8416c11de7805794131743858eb2557f91532db93abbb4b94c",
+        "statement_sha256": "c99151c085a8ebb2830887e24b7c68b7fa3bdc2146b8e7cd979962a6544381b7",
+        "proof_sha256": "951822923967b4ca5ac40f3ff496e65680a2f542dbb7db4e1baae74cd656a6c4"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 1.6. Logarithmic-cube matching on the aligned fibres",
+    "page": 11,
+    "formal": [
+      {
+        "name": "WilsonExample.alignedMatching",
+        "path": "E2b/Ensembles.lean",
+        "start": 95,
+        "proof_start": 98,
+        "end": 105,
+        "sha256": "026bdfa4e9c398b34558d11c85ece0591004d9a6a1a06657928add1d613958f7",
+        "statement_sha256": "faf129cd469cc0f9c57c972bd9a6b27640deb2768259319a0160e38e37682730",
+        "proof_sha256": "156583082c545890c4353fd88e798d1c5f30fc4d26ef3a98f8c8c808b68316cc"
+      },
+      {
+        "name": "WilsonExample.floorMatching",
+        "path": "E2b/Transfer.lean",
+        "start": 57,
+        "proof_start": 61,
+        "end": 69,
+        "sha256": "04ba49caf34d5fac6af6e9ba5658aade02d63a7bfffe1b7b5e78fce1c88176a6",
+        "statement_sha256": "f26555c8f0d07c9f00ab78fff669001d52a4aef7c1db0c4a57b4b8f8b843be19",
+        "proof_sha256": "bb51fbbcad72c91229c2650ca05b85185e9a07bc7e82a18faa22a3e30b0a00a9"
+      },
+      {
+        "name": "WilsonExample.primeBudget",
+        "path": "E2b/Arithmetic.lean",
+        "start": 138,
+        "proof_start": 139,
+        "end": 159,
+        "sha256": "acd62bb90370b95dfe5706303bb8c9d057f84c4cb9e06031cd3b49399aaa1976",
+        "statement_sha256": "93c00e32708cc279e67e880c53bd304c41b325fe8701557928191f2f292a3898",
+        "proof_sha256": "ccada5525273045424c395ca2b4edaf2043eb9a2c145feb46a4e956736839043"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 1.7. The balanced tally is supported on squares",
+    "page": 12,
+    "formal": [
+      {
+        "name": "WilsonExample.balancedHarmonics",
+        "path": "E2b/Haar.lean",
+        "start": 98,
+        "proof_start": 99,
+        "end": 115,
+        "sha256": "65261e5237a547cf238f0ce0e526389b142561bf0141f2b72c02d8f6507a71fa",
+        "statement_sha256": "8222e2e285912a335d0c2161edad24831fa41a2009cbc3d133b3689ae9f81391",
+        "proof_sha256": "5ba6a7052fcd20a61b3bfaead2130d7e1bcbd759bd58279c39d335177edecb49"
+      },
+      {
+        "name": "WilsonExample.balancedSquareProjection",
+        "path": "E2b/Haar.lean",
+        "start": 125,
+        "proof_start": 126,
+        "end": 143,
+        "sha256": "56ad11253eb4393d8a1a1bb02e0b7da5c469873e539edfe1e65b4b6568440e10",
+        "statement_sha256": "23b1d2a50ef4cf9ee0800ee8448cef41b01a2b4e8d043805bc87b0b85c853c3a",
+        "proof_sha256": "745022d1524749bb898c7f6f09367fca87b6aa0977d7666a5cfa083ccdb778f1"
+      },
+      {
+        "name": "WilsonExample.balancedFiniteLower",
+        "path": "E2b/Controls.lean",
+        "start": 65,
+        "proof_start": 67,
+        "end": 68,
+        "sha256": "320da8ece4cac2bc99ce828b76e97e7fa868ccac1134f941da34791aa688079e",
+        "statement_sha256": "2cc9a19087d1ca0cae380f2021ccefc9f7e80148bce33083534a40a8d786601e",
+        "proof_sha256": "8596c9e8ef7d57245851d105e579c16251eacafad1b471fbe94ac2d557217ebc"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 1.8. Equal gaps and different Wilson-test means",
+    "page": 13,
+    "formal": [
+      {
+        "name": "WilsonStrip.poissonCompatibility",
+        "path": "Research/Strip.lean",
+        "start": 89,
+        "proof_start": 90,
+        "end": 99,
+        "sha256": "b66f4f0a64edbd82362f96004540e3ade675febe3f6231abf1a4fd513a41204f",
+        "statement_sha256": "267dd4e50c6fbd8d58d710365fcc99872a52e0ae8e1aacea7c1827674951a101",
+        "proof_sha256": "fa28515805be765dd3fd230a1128d85ec555579f62c3de35889cc97e4aaea4f6"
+      },
+      {
+        "name": "WilsonStrip.centredInverse",
+        "path": "Research/Strip.lean",
+        "start": 76,
+        "proof_start": 77,
+        "end": 79,
+        "sha256": "cdf055b31be34bb3e62034f9b6995b3b0d4ed77fd7fd3e05ed1bdf7b18f1adda",
+        "statement_sha256": "319de165f3e29bc13a6aa45ad9223806d70ad5e525b883664a2cb703077dba94",
+        "proof_sha256": "f725f514629c9cdf8dc146d048fdab3c73606dbe5aca3969fee127e9eb525483"
+      },
+      {
+        "name": "WilsonStrip.distinctIndicatorMeans",
+        "path": "Research/Strip.lean",
+        "start": 84,
+        "proof_start": 85,
+        "end": 86,
+        "sha256": "95a7937f3558d846addca8541ff64dc0bc1d74556284eec649a2d5edfe4f7f8d",
+        "statement_sha256": "89b2864a73fa0d9cf9cc0f468b273a898bf2d2567a1f8c122dd15715c1beee87",
+        "proof_sha256": "a1bfc0414dcf53231e91186c4ee59d1bed2c09ccd783af6c8bfe65d503f3dd09"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 1.9. A finite-cutoff stability estimate",
+    "page": 14,
+    "formal": [
+      {
+        "name": "WilsonExample.normDirectionLoss",
+        "path": "E2b/Coordinates.lean",
+        "start": 76,
+        "proof_start": 77,
+        "end": 79,
+        "sha256": "38112ce957609bb0de4258f2585474480c8b098fe0937ff15ed784c82007e89f",
+        "statement_sha256": "84b57c1fd3fee8574c05b8707c6e2c1fd06f4bb6ae50207602aae6aeaa2c63e1",
+        "proof_sha256": "91ee2421267aa0e8d127ccb4219b9fec15cd30444ea02ba0d02a7ce4b8c694e7"
+      },
+      {
+        "name": "WilsonExample.perturbedNumerator",
+        "path": "E2b/Coordinates.lean",
+        "start": 81,
+        "proof_start": 82,
+        "end": 88,
+        "sha256": "7ea823962c50d0f99057874308f1f0ef72dadfae3d0b381c583a6e8243a2a62d",
+        "statement_sha256": "8190daff3b3c148ea3220e77e03ee6ccc3590a4b3e76cab2d54b0f80b967c608",
+        "proof_sha256": "25aec43ef97b0dcb1ab37dd90d90a667ccb13713f2d2f364e46b76b2c2ee8060"
+      },
+      {
+        "name": "WilsonExample.powerTraceDeficit",
+        "path": "E2b/Transport.lean",
+        "start": 119,
+        "proof_start": 120,
+        "end": 128,
+        "sha256": "1e349992044e624a9903cd1722e64e912e1b93b953ed9fbebd59ac7ce852da45",
+        "statement_sha256": "c348e031a25c0517409e61a8e59fab0b9441d1e00919d6d1fa68942f4250b88d",
+        "proof_sha256": "e8c5825cf392afef26d98ac4a1d3c0ae36006de8cb31b30b7eef70b497c72efb"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 1.10. Almost-sure logarithmic-cube control on the strip",
+    "page": 15,
+    "formal": [
+      {
+        "name": "WilsonExample.rowLogBudget",
+        "path": "E2b/Arithmetic.lean",
+        "start": 112,
+        "proof_start": 113,
+        "end": 121,
+        "sha256": "2493028d4a1268d791e5b612fee68ac0fa31b675b253861119e1fa6d7e4b4598",
+        "statement_sha256": "f0b8212d5338495ae4b9b06b9c345a7ed3934209a0b503a7243044b394eca56a",
+        "proof_sha256": "10d4e737a4222a8ba42c1c79813073885ff77ae6e6ad396ab8c722602ecfc974"
+      },
+      {
+        "name": "WilsonStrip.sameFieldFinite",
+        "path": "Research/Strip.lean",
+        "start": 105,
+        "proof_start": 108,
+        "end": 110,
+        "sha256": "d7abb9a7d797052d0e9ff50b4d5cee50a7617e6820354a89d19b1d0839af95b0",
+        "statement_sha256": "dbd2a0bdba2a8c34ec69051c1672228d17f46131cacfc649737c7ba0e27c7712",
+        "proof_sha256": "83358cb97172ab05738d5cfe0b19083bad3bff28dd627725a5cc97ccaa4237ff"
+      },
+      {
+        "name": "WilsonExample.primeBudget",
+        "path": "E2b/Arithmetic.lean",
+        "start": 138,
+        "proof_start": 139,
+        "end": 159,
+        "sha256": "acd62bb90370b95dfe5706303bb8c9d057f84c4cb9e06031cd3b49399aaa1976",
+        "statement_sha256": "93c00e32708cc279e67e880c53bd304c41b325fe8701557928191f2f292a3898",
+        "proof_sha256": "ccada5525273045424c395ca2b4edaf2043eb9a2c145feb46a4e956736839043"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 2.1. Gauge covariance and rooted loops",
+    "page": 16,
+    "formal": [
+      {
+        "name": "WilsonStrip.transitionGauge",
+        "path": "Research/Strip.lean",
+        "start": 116,
+        "proof_start": 121,
+        "end": 126,
+        "sha256": "b60765200d3fd402656a6cd4f97956b15799620d53ddb5032ffc5df02af5809b",
+        "statement_sha256": "dfb051e0162848c8e71e6b8ac9fde3da3c287e0aedb1ef357e6d39f93197dc3f",
+        "proof_sha256": "f614ce66ed16c37cbfe5c7bc75292e4ee0bf387d20a9c8563cd890b639ca35a4"
+      },
+      {
+        "name": "WilsonStrip.rootedTrace",
+        "path": "Research/Strip.lean",
+        "start": 177,
+        "proof_start": 179,
+        "end": 180,
+        "sha256": "997546ad95e3f423d02dba0d4b958e120d8604a41ae2f46c3984d2dab6572c07",
+        "statement_sha256": "82719da78871bc015439c148ca269a45bba48281316962399c7c00d7b0a6d492",
+        "proof_sha256": "93fd13b5b12b59e8ec79464d4838d5b3e5931437228ed27e87f830d3af8e5804"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 2.2. Spectral prediction from retained signs",
+    "page": 17,
+    "formal": [
+      {
+        "name": "WilsonStrip.exteriorMomentSplit",
+        "path": "Research/Strip.lean",
+        "start": 128,
+        "proof_start": 130,
+        "end": 136,
+        "sha256": "22e0d4455d63be1845c46234629201747d9820fcb5509c06e95ff866e291e39b",
+        "statement_sha256": "418e65ee1bbac113b3f9f875e208f33ccf9832b7fbb33ed6f8953430b2190738",
+        "proof_sha256": "bd99d6cb1448044d145b5d57f4f0863b1e110a7660209917d3dcacdf8834f2b3"
+      },
+      {
+        "name": "WilsonStrip.interiorNormBound",
+        "path": "Research/Strip.lean",
+        "start": 138,
+        "proof_start": 139,
+        "end": 148,
+        "sha256": "dc8cda274554b04ba1c437341fc4e06fc08c24a1b04797334ec0313f574db0a8",
+        "statement_sha256": "8499511630505a5d53d8760c60254d44dce3ee5bb15bf4cfbf1d43ef580e1475",
+        "proof_sha256": "bd0b8da77506dc87f70cda9fb7dbd01f0f63dea6119f58f1b4281e599f39a2a6"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 2.3. A finite-strip square-root estimate",
+    "page": 18,
+    "formal": [
+      {
+        "name": "WilsonExample.geometricCap",
+        "path": "E2b/Estimates.lean",
+        "start": 59,
+        "proof_start": 60,
+        "end": 69,
+        "sha256": "79cdffc38593d9d0ad94de0efb90c02114ab94be54dd43ced44dbfb69368352b",
+        "statement_sha256": "0143bbabdf1c3933318a8e326912304b0fbc3e6408e365000434809de7616adc",
+        "proof_sha256": "390bd5ff3069f47b509b1314d2d840c62295e0a7db70de98d4b365b0aa555380"
+      },
+      {
+        "name": "WilsonExample.splitBulkRepeats",
+        "path": "E2b/Estimates.lean",
+        "start": 54,
+        "proof_start": 55,
+        "end": 57,
+        "sha256": "6cdc8b210af96d4b5f6f8d743d1361416a130d3fc38fe15ccbedc46027373697",
+        "statement_sha256": "1ed3d83719469b7248b4d90931cac244eeeec4d20152f24466fa71c529208632",
+        "proof_sha256": "822bbd2842f794bff69c96b2f190f67d509ae9e5e47672a3ee1e1b4edd162534"
+      },
+      {
+        "name": "WilsonStrip.interiorNormBound",
+        "path": "Research/Strip.lean",
+        "start": 138,
+        "proof_start": 139,
+        "end": 148,
+        "sha256": "dc8cda274554b04ba1c437341fc4e06fc08c24a1b04797334ec0313f574db0a8",
+        "statement_sha256": "8499511630505a5d53d8760c60254d44dce3ee5bb15bf4cfbf1d43ef580e1475",
+        "proof_sha256": "bd0b8da77506dc87f70cda9fb7dbd01f0f63dea6119f58f1b4281e599f39a2a6"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 2.4. Exact aligned and balanced determinants",
+    "page": 19,
+    "formal": [
+      {
+        "name": "WilsonExample.stripDetAligned",
+        "path": "E2b/Strip.lean",
+        "start": 61,
+        "proof_start": 61,
+        "end": 64,
+        "sha256": "abdf6bae659fca823e7e5ecc4a1d075c61f482872c992f7937c39c0a9942ed12",
+        "statement_sha256": "3e3eafb496ef072903485eb02005356ffcd5826e7fd1b421c417adb4196a9c77",
+        "proof_sha256": "b7157384c4ba867fdf028e7d4f73586023d53dfc6281464742d8789f96fe17f1"
+      },
+      {
+        "name": "WilsonExample.stripDetBalanced",
+        "path": "E2b/Strip.lean",
+        "start": 66,
+        "proof_start": 66,
+        "end": 69,
+        "sha256": "b16c98bc0350a7210cad88ead3cc47c4959acd37c96bd2d59ead79c4cf94afcd",
+        "statement_sha256": "ce5cf70d2d660dfb042454fd0cf9096934349f04f711c008595068401eeaf419",
+        "proof_sha256": "81b7717f8613dfa59bee5010734f09ec99a35016e1d1befdf6200e575eff97b3"
+      }
+    ]
+  },
+  {
+    "label": "Corollary 2.5. A fourth moment and a scalar radius",
+    "page": 20,
+    "formal": [
+      {
+        "name": "WilsonExample.scalarFactorization",
+        "path": "E2b/Strip.lean",
+        "start": 71,
+        "proof_start": 72,
+        "end": 72,
+        "sha256": "f4d8b36250b534d93329bb27bb82d6ef5d74b72c5448d866a7d24fe708540be4",
+        "statement_sha256": "f672d39ca7e61714d9559d8531eff7a629d2893045667d09b9abf2eabf12728e",
+        "proof_sha256": "c0501c71a3a0a14ecc1641f35eb407a2327c4760962acf9e98a61c3478cf08cd"
+      },
+      {
+        "name": "WilsonExample.firstFourCoefficient",
+        "path": "E2b/Strip.lean",
+        "start": 74,
+        "proof_start": 74,
+        "end": 74,
+        "sha256": "350f2adfc1379428d77aa5543f5ad70440241490bc33fdcf45fc21320db6f3a6",
+        "statement_sha256": "aaf7dc6fe9886bf7917d69d1682ab72c6833dbe448ba61c3cac3fd59bec29656",
+        "proof_sha256": "0fbaa945b6c99934f0f4c915992e8a5fda066fb48a2e5a540859bf9c647a9ed7"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 2.6. Inversion of the phase code",
+    "page": 21,
+    "formal": [
+      {
+        "name": "WilsonExample.readInteger",
+        "path": "E2b/Decoder.lean",
+        "start": 61,
+        "proof_start": 61,
+        "end": 62,
+        "sha256": "2f25cb14ab240210bb3ea5ee3f39a76f48f2b21d1ee439a8097a98f44d1daf8f",
+        "statement_sha256": "2f0890831597b62acec9f74d09a77826f5e370f031dfbbb79c5975d458cd4c68",
+        "proof_sha256": "19c48b7987a26f6ce8b1adfa91b1d1dfd473765a05940b6937286c5e8fa26ad9"
+      },
+      {
+        "name": "WilsonExample.traceSpacing",
+        "path": "E2b/Decoder.lean",
+        "start": 64,
+        "proof_start": 65,
+        "end": 69,
+        "sha256": "32b891910c559ac2d613bb45e10ae8f8b3cd6062161c45231734953041241c5c",
+        "statement_sha256": "d0b7d0166b60d40735a4bc7f64472a4b538d95e14703f3fee3a89c097404a3dd",
+        "proof_sha256": "4a26d0a095a2498fc5b05e2bdba6c986a614c13b993de3e68a4e090f0d250c95"
+      },
+      {
+        "name": "WilsonExample.decodeSeparation",
+        "path": "E2b/Decoder.lean",
+        "start": 71,
+        "proof_start": 71,
+        "end": 74,
+        "sha256": "43df3c2be7410d4b4109f3020ae0f5f19c664a1b61a98bd46e3bd06838c4119e",
+        "statement_sha256": "ba38904cdf021709f630a5036efe747980b42f5839f3f4911b057a0f323b8875",
+        "proof_sha256": "131c632ed75d823ee659bf6466cdcddc4c793c28c20f815433546b004396895c"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 2.7. A one-scale observation cannot track the diagonal",
+    "page": 22,
+    "formal": [
+      {
+        "name": "WilsonStrip.cellWidthBound",
+        "path": "Research/Strip.lean",
+        "start": 151,
+        "proof_start": 152,
+        "end": 162,
+        "sha256": "d52a040cdb305687d0b595f934fbca5b2bfd6d604e901db192585db709601e51",
+        "statement_sha256": "8f95dd69ade7f9e5d8e7f20a1d60a39d198c42eeb407dfdcfafca0e3e364d7cf",
+        "proof_sha256": "8b15d564f5d1c705e5de416f3c7f7c291e77c935016cdbaf4d3536df34b81d25"
+      },
+      {
+        "name": "WilsonExample.twoEndpointControl",
+        "path": "E2b/Controls.lean",
+        "start": 97,
+        "proof_start": 97,
+        "end": 100,
+        "sha256": "f442a474a1a7fdde4d3a7214fbb6ae602fba5d99362a214143a14602c2204ad7",
+        "statement_sha256": "b7dc92a7555a2eb66c2a66a53f4042f44b2c5e808a89b5d4074ff5b1863c2a0a",
+        "proof_sha256": "131c632ed75d823ee659bf6466cdcddc4c793c28c20f815433546b004396895c"
+      }
+    ]
+  },
+  {
+    "label": "Definition 3.1 · Marked square ensemble",
+    "page": 23,
+    "formal": [
+      {
+        "name": "WilsonExample.integerLogBudget",
+        "path": "E2b/Arithmetic.lean",
+        "start": 106,
+        "proof_start": 107,
+        "end": 110,
+        "sha256": "2e4e0563169e06263ae31a0e553d314a4b07df3a2187708b2e7874e93f2d8ebd",
+        "statement_sha256": "e913c3b9f5484b7d366cd75ea2008c10136d95933afa2db7c94ffd9884b5485d",
+        "proof_sha256": "21a7322cecf735a23c471cec455ad127a58e6bd6c4b39445a9b222a8349161e8"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 3.2 · Special-unitary transport in every frame",
+    "page": 24,
+    "formal": [
+      {
+        "name": "WilsonTracking.holonomy_SU2",
+        "path": "Research/Tracking.lean",
+        "start": 383,
+        "proof_start": 384,
+        "end": 393,
+        "sha256": "a6427feef3e503fdb6f733c04585ce7d589a7ec7f65a8dc8da0befa65f79d3ea",
+        "statement_sha256": "774a529766bbfad695f41d2677b121aeeb268a1614f84615f2c3b88d7e361b22",
+        "proof_sha256": "1e30e25bd30c536f27226dfca50fbe9d2adcc6eba64238b529497e63649c2f8c"
+      },
+      {
+        "name": "WilsonTracking.trace_winding",
+        "path": "Research/Tracking.lean",
+        "start": 395,
+        "proof_start": 396,
+        "end": 399,
+        "sha256": "c37aec5989ee55f35cc4807d97a9db86142d0699165f45b55698d0c34a152887",
+        "statement_sha256": "74f8dc48e50ced8e57feda48e1b9a26069fd2f207b40c36802619d5239ac8cdf",
+        "proof_sha256": "3f905fbf29e7149fe4a7e9580a0b02489238ad14b44ed7f511cbc4a5e8aa56c3"
+      },
+      {
+        "name": "WilsonSquare.square_frame",
+        "path": "Research/Square.lean",
+        "start": 38,
+        "proof_start": 40,
+        "end": 41,
+        "sha256": "ad5ced032aeabc68b637e8a1a4f7c9e8ffb37f6c909ec5d01c8e255726aeea25",
+        "statement_sha256": "06879782be17bca64a6e6be92f4b7c9b62e7e3c19e14f39b3921b798be985b26",
+        "proof_sha256": "a859ade41fcb344bc6ac136c67e422442171fc13af7cbe59c603eac0a52bfe42"
+      },
+      {
+        "name": "WilsonSquare.frame_power",
+        "path": "Research/Square.lean",
+        "start": 44,
+        "proof_start": 45,
+        "end": 48,
+        "sha256": "37f4f6e8082717fd8e4b40d58ae4cd0de74fc99a8f3c58ab828e4b6465f53235",
+        "statement_sha256": "c17b325c63e1fea88bfed19a681369afc6594f422cac4501991d8f899e2124b8",
+        "proof_sha256": "4637f1bd692894cf43589ac2a8e31cb5718144d82bd94703e97b6b320bfa21ac"
+      },
+      {
+        "name": "WilsonSquare.trace_frame",
+        "path": "Research/Square.lean",
+        "start": 51,
+        "proof_start": 52,
+        "end": 53,
+        "sha256": "20b8cc146effe6f8afc55c1a7689e53462595bc9689730f8fe69d9d426129862",
+        "statement_sha256": "ef8e988d042a7d67c1323a6fbe4ef79a1c05949dcf6bff28491cf7a1352b5b0a",
+        "proof_sha256": "13e3e2ea9391d3ab5761ac0525602b91f9d18cdb050622957c5e7efdf3d1878d"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 3.3 · Gibbs calibration and expected trace",
+    "page": 25,
+    "formal": [
+      {
+        "name": "WilsonSquare.gibbs_calibration",
+        "path": "Research/Square.lean",
+        "start": 72,
+        "proof_start": 75,
+        "end": 84,
+        "sha256": "0c47372a755806bbb841cce6f3101d66266e5e3bbbe4c92f2c0b2f29d8d13cf8",
+        "statement_sha256": "d35fde3776bc6b46fc25b9633e2a21f60cfa99cd36d2f9ba280054e43d2521f6",
+        "proof_sha256": "967c9436a97ffa5a501de62d404aa7ff434eb5e4e14ab6400ddffe504f9fecb0"
+      },
+      {
+        "name": "WilsonTracking.matrix_mixture",
+        "path": "Research/Tracking.lean",
+        "start": 405,
+        "proof_start": 407,
+        "end": 409,
+        "sha256": "5282312a7461b16eade29e6fde1170aa767ba04af0271c3667ec4483b73c57dd",
+        "statement_sha256": "10ec9dfb271242504cb5370cdc58641aef315ee104f71baba36dbd2228909b36",
+        "proof_sha256": "9ba19e73b41e1ce202ec8eebb14982054954184cf5175af1524e2e3247dc7d72"
+      },
+      {
+        "name": "WilsonTracking.marginal_probability",
+        "path": "Research/Tracking.lean",
+        "start": 504,
+        "proof_start": 505,
+        "end": 520,
+        "sha256": "4b652bbb5cc68a26a642e45eba70f59a960ada172cecec34e1bfd76bc5da5ed9",
+        "statement_sha256": "4ca39045751a6ad7a889940daffa98953e6bcba8b70603572e8737f89a19a166",
+        "proof_sha256": "db30dd77d1cb4182981d67b92e108496cd54da3312558b51d5bbed8d53eb6b8e"
+      },
+      {
+        "name": "WilsonTracking.expected_tally",
+        "path": "Research/Tracking.lean",
+        "start": 522,
+        "proof_start": 522,
+        "end": 547,
+        "sha256": "6695095415249024bb4665b56403d3f73851bebab1788f518c7be56d79e0bae4",
+        "statement_sha256": "3298d9f1dd539375efc9263aa44eab28a0bfea59b9b687d1e79ba21b542dce4b",
+        "proof_sha256": "66869bfca47cd9437065464fd3f4e9419c0f4bfea3794a2933421cd9202d4603"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.4 · The odd-winding endpoint",
+    "page": 26,
+    "formal": [
+      {
+        "name": "WilsonTracking.mixture_difference",
+        "path": "Research/Tracking.lean",
+        "start": 81,
+        "proof_start": 82,
+        "end": 87,
+        "sha256": "a8d2125c6dda289cbaa24ef75dd3d1e4c86605fe5c5a97d3eb6a5191210a3519",
+        "statement_sha256": "fe5b5d229c96e3f46d6bc87b3ae1b8b9548718cbd2973508576f8988dfaaffe5",
+        "proof_sha256": "7d78a4ea09edb861cefc8c86a1613516871d823b511817a8c824a50055c10035"
+      },
+      {
+        "name": "WilsonTracking.imaginary_step",
+        "path": "Research/Tracking.lean",
+        "start": 96,
+        "proof_start": 97,
+        "end": 101,
+        "sha256": "1cc28793ca484f23b07910cf57995bf6b0a6b9b9a7e3af757d82297ec0bdac86",
+        "statement_sha256": "9a9c104fb0f1939949e9ea41223f8b91c07b61da59f4f38370bd36d0607887b2",
+        "proof_sha256": "ebaf064efaf39fd6d4f25e52d6753b32be87c3fad6c24b40c84e9912ce102826"
+      },
+      {
+        "name": "WilsonTracking.row_telescope",
+        "path": "Research/Tracking.lean",
+        "start": 117,
+        "proof_start": 118,
+        "end": 131,
+        "sha256": "ddef8b209207e2e4e980c1c2850474a57cf949f043907c7ef263464824b505fa",
+        "statement_sha256": "d6b7eb2f4fc9079252ea08c1b8869a63e8e7bf8e788dce9a22e38fd34dcb4962",
+        "proof_sha256": "6fb405f6b14f210875bfe5194bb42639a2a100c272d93868ee3f80170b66679a"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 3.5 · Uniform half-unit tracking",
+    "page": 27,
+    "formal": [
+      {
+        "name": "WilsonTracking.row_magnitude",
+        "path": "Research/Tracking.lean",
+        "start": 133,
+        "proof_start": 134,
+        "end": 137,
+        "sha256": "3fdd89b63f58ec4070cb4b2508f56e5adc5eb59e3a7bbf9a037cd3c2f7390f10",
+        "statement_sha256": "ba9aec39c0bba41c9593e142404d631ed7cae90f1415c4ef1ed2e7a83d63eb91",
+        "proof_sha256": "8c39d5a5307c7f14355e1621201b006c541ec59016313e3adeeee929daf57f65"
+      },
+      {
+        "name": "WilsonTracking.row_tracking",
+        "path": "Research/Tracking.lean",
+        "start": 139,
+        "proof_start": 140,
+        "end": 158,
+        "sha256": "bbb87d57628fce8e4765272727e955813ddd498b19a79972f80ab8b77b9f454d",
+        "statement_sha256": "0e60563db96e28def12574de06bde3aebe7c9c2ac9bd9de056a00bb14711b410",
+        "proof_sha256": "a35f26a94b9fa93a34809724cc75646e9cff927a7787cd4982c544d5f2f3b7e4"
+      },
+      {
+        "name": "WilsonTracking.uniform_tracking",
+        "path": "Research/Tracking.lean",
+        "start": 189,
+        "proof_start": 190,
+        "end": 211,
+        "sha256": "66f8413700cff1edb9d70aebc23e488ff85753ca997d6d228236b781a1812985",
+        "statement_sha256": "c1e6e0e27ce77f937baa49217774eb81c44c8c1d8130cc75c7ddb9f8bb713c9f",
+        "proof_sha256": "b43a905f50a10939152eecef2c8d0449690f9ac8e03e9bbf86ddf1ea75718b7a"
+      }
+    ]
+  },
+  {
+    "label": "Corollary 3.6 · A common constant for all positive exponents",
+    "page": 28,
+    "formal": [
+      {
+        "name": "WilsonTracking.explicit_tracking",
+        "path": "Research/Tracking.lean",
+        "start": 213,
+        "proof_start": 214,
+        "end": 218,
+        "sha256": "0b64b391fa822f6adc7ddf1120d6ba80008303360c35084519fd04e10cc7c396",
+        "statement_sha256": "32bedcb909ec58f47b20cfd5971d540d4180dbf53e42de6d767e14635602af01",
+        "proof_sha256": "3f217eb96beb52ba5a6acb516a0bb848cb6a1b7f6506f419af6ae8b657f7de83"
+      },
+      {
+        "name": "WilsonTracking.field_tracks",
+        "path": "Research/Tracking.lean",
+        "start": 344,
+        "proof_start": 344,
+        "end": 349,
+        "sha256": "b06a9a71e81639872cb5064bd31d152a195f34610a64329ec2da3ffe329e9381",
+        "statement_sha256": "53656616749861f8e171d3d8137c400efef28d44b4c344fa3d51fad666bbaeac",
+        "proof_sha256": "06b074717824041ab7a15f74f7170132da8c3be8e0defeb1230a8f297af6c171"
+      },
+      {
+        "name": "WilsonTracking.first_cutoff",
+        "path": "Research/Tracking.lean",
+        "start": 471,
+        "proof_start": 471,
+        "end": 475,
+        "sha256": "fa4371fa43ee12fa8b5fcfd7510536d6e5aefc1cc342e3f6af7697815e9d31f5",
+        "statement_sha256": "dbf0728042674f24b0df62411775733e3613b3367c81b5adc789b817dcb07723",
+        "proof_sha256": "2bf2c7b74f1e085d327fd02d31969e8f1d1d7b0f994899a88211ad655aec56db"
+      },
+      {
+        "name": "WilsonSquare.first_negative_sample",
+        "path": "Research/Square.lean",
+        "start": 103,
+        "proof_start": 104,
+        "end": 112,
+        "sha256": "11e634d7dafd20cac97de5a4009c001ffccb5b5962d14909f606e002389ea56b",
+        "statement_sha256": "ea4d99a78fafe16cf00dfc90947024c8f8e60cf052ecd000cb4ae6df22a6e631",
+        "proof_sha256": "8e87dab5f6a11f695e6324cb9d9f6b0ebaf5431fd06f0b372a2ce4dafe65a540"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 3.7 · A phase-independent logarithmic bound",
+    "page": 29,
+    "formal": [
+      {
+        "name": "WilsonTracking.prescribed_phases_tracking",
+        "path": "Research/Tracking.lean",
+        "start": 559,
+        "proof_start": 564,
+        "end": 620,
+        "sha256": "8d873f3c3d54c4106e23b7fdcdce908fd327d317ae7f9ea44243a733a30ce4a6",
+        "statement_sha256": "301e0129225682cd7d0fec0e841a25bf80a407a7df122fe5f1c4f0d1446211b4",
+        "proof_sha256": "cc3e38d02f800abf512fd3efc4c90296f223d2b0b8b4fcb8a014b2f67c7eb37e"
+      },
+      {
+        "name": "WilsonSquare.real_phase_pairs",
+        "path": "Research/Square.lean",
+        "start": 87,
+        "proof_start": 87,
+        "end": 100,
+        "sha256": "cd47ea336deac3bfb62257721df5d0826a9f8aaf17d06ae700ab7d6ae6ae9210",
+        "statement_sha256": "e179d608c70c3c144f51dbfef444f418425781b818786e3195f709566c97389e",
+        "proof_sha256": "fc824cd05c75b1c5f6846735e64e1aa8701d423e29dfe3b77a2b7aa9de9b0db9"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.8 · Cubic logarithmic arithmetic envelope",
+    "page": 30,
+    "formal": [
+      {
+        "name": "WilsonTracking.winding_loss",
+        "path": "Research/Tracking.lean",
+        "start": 239,
+        "proof_start": 241,
+        "end": 257,
+        "sha256": "120104231fff8b0496bff25e88e13205921d22d72aa39350faf9ad6973e15356",
+        "statement_sha256": "81bbe34d24d551c4ae575ac791ea75b98054dc6ab62bf3678f869d22c97932a5",
+        "proof_sha256": "ba304ab436dfbc48965758c4aa04af15007876286708f30863fbb422f34288db"
+      },
+      {
+        "name": "WilsonTracking.arithmetic_envelope",
+        "path": "Research/Tracking.lean",
+        "start": 312,
+        "proof_start": 314,
+        "end": 339,
+        "sha256": "e27c819939abf2a1194968bb77707b7b6ff41f912bca67a51996de772ccdbaee",
+        "statement_sha256": "b9cece8d400a25c82aac801e2434d66b7abe36481cfaca6a5ac66e9999f174a5",
+        "proof_sha256": "b377c8c1d7131bdc219c3efbceb8ed94d000a34a79ba0f00aac698bf5e2e3001"
+      },
+      {
+        "name": "WilsonTracking.arithmetic_tracks",
+        "path": "Research/Tracking.lean",
+        "start": 351,
+        "proof_start": 351,
+        "end": 361,
+        "sha256": "e46f65968630576070db5b4cc200aeae037e03897a2d78d3fdd97569d663acd8",
+        "statement_sha256": "96cdc9ae1672231ab0f6c3563e4389c589e569dec4f3bf0618f40eb5f44a4326",
+        "proof_sha256": "61ecc186bd51255dd90a9bc0244e2192b005de2967f61390da267f01cd6afda8"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 3.9 · A lower bound from one prime",
+    "page": 31,
+    "formal": [
+      {
+        "name": "WilsonWindows.prime_two_row",
+        "path": "Research/Windows.lean",
+        "start": 131,
+        "proof_start": 131,
+        "end": 152,
+        "sha256": "df66a9bd79ec4d4cc071bb05be48612c05b53caa523a3406bd6fbdac4b58b47e",
+        "statement_sha256": "ae27e165fd3ad75df3feaf5052eebb53dd9654fbde0cc309fa3e4bc20cc8c8f2",
+        "proof_sha256": "17bc6716716248b96908b8accc715a8417d321f33585d216ba9984f89230706e"
+      },
+      {
+        "name": "WilsonWindows.rational_prime_two_lower",
+        "path": "Research/Windows.lean",
+        "start": 155,
+        "proof_start": 156,
+        "end": 184,
+        "sha256": "4e48699463169f4cf572532504d0adcb002f225bf4f860d6dcdbf1d42a61eb13",
+        "statement_sha256": "a7ae388a15665852a8e3a9010b70732b74bb6f05c0744c751b677a1050e72aa5",
+        "proof_sha256": "e82a3029c7801ea2654d0a8579c9cd846a9c37f56a79e077bf8dd5d0fd61b911"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 3.10 · A bounded tracking discrepancy and an unbounded arithmetic discrepancy",
+    "page": 32,
+    "formal": [
+      {
+        "name": "WilsonWindows.reconciliation_band",
+        "path": "Research/Windows.lean",
+        "start": 187,
+        "proof_start": 189,
+        "end": 197,
+        "sha256": "4b1e00727bfdf9f4a231af1cf73ac92f7a5c0e450493841a49a78731bdfd5f47",
+        "statement_sha256": "613baf65ed1833e8b0d5e8a9033968958c859cd9d88d18b763f2cd0f861913bf",
+        "proof_sha256": "203d1db2f9f661f590c1b6fb570652e873e660c0deef7bcd6ddabe3824beab2a"
+      },
+      {
+        "name": "WilsonWindows.field_deficit_tends_to_infinity",
+        "path": "Research/Windows.lean",
+        "start": 199,
+        "proof_start": 200,
+        "end": 216,
+        "sha256": "28e5b458d16de372ac38117c60c33b13b4171c2d68142e55022a4bcd76ccc556",
+        "statement_sha256": "44b69c56bfde521412735430946a2840eb7c5484da4641ee039f55885c2b3fd1",
+        "proof_sha256": "0b4340e0bc823f0c38710655461b76864911d4022d9d75b8a1c21b068fa14226"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 4.1. Variance of a two-state trace",
+    "page": 33,
+    "formal": [
+      {
+        "name": "WilsonBoard.two_state_variance",
+        "path": "Research/Fluctuations.lean",
+        "start": 73,
+        "proof_start": 75,
+        "end": 78,
+        "sha256": "69070ba4469f0e1008bb8be7ff515a578c0d12467f44ff067835fd1621de7b6c",
+        "statement_sha256": "3cf06389f76ac84863d4e53ab682c63fd739d5dde6b71a1bd79982915685f0e9",
+        "proof_sha256": "7765124d580613872bb198dce5e0a808ec7cc7d64a2ea85ed45e9c63147c7f7b"
+      },
+      {
+        "name": "WilsonBoard.variance_at_two",
+        "path": "Research/Fluctuations.lean",
+        "start": 215,
+        "proof_start": 215,
+        "end": 220,
+        "sha256": "0842e7cace408d2844cd5d69d26fe5ecfe187128c0f85a951b4e54936642f3a4",
+        "statement_sha256": "96b6ba6d1891c5e09a4cd269d561ae6e8b7eb5277a77aeed5d99b78abaf55e2a",
+        "proof_sha256": "b0dc748d6358522c970de0a40476bfa85587ab960a99f8a65f00f03785491366"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 4.2. Exact variance at each cutoff",
+    "page": 34,
+    "formal": [
+      {
+        "name": "WilsonBoard.sample_L2",
+        "path": "Research/Fluctuations.lean",
+        "start": 66,
+        "proof_start": 66,
+        "end": 70,
+        "sha256": "a05f5175b701a6e610954ab0eafa0f58b3244e5643fb1e4d5c135539097d517b",
+        "statement_sha256": "43808b28ad411c580d9af4484a96de474c0669bd48fc3db0a4f9e9ffde1cd64f",
+        "proof_sha256": "c3d97d09dbe2f5b41515db4611ce43abc620e46f92e6c335224cf1c153ffdf04"
+      },
+      {
+        "name": "WilsonBoard.sample_variance",
+        "path": "Research/Fluctuations.lean",
+        "start": 81,
+        "proof_start": 83,
+        "end": 104,
+        "sha256": "5d93ded74fac27921269758543112ebde4604de433a95d085b8916c73c37a5e0",
+        "statement_sha256": "a5f7a375da489f39ed01b09c5e173499b54e677f736df8682d715dffeeb73e0e",
+        "proof_sha256": "29be26b36ae593451447114def9a16862cdb7d7dc0e698f0762d61cad0dc48b0"
+      },
+      {
+        "name": "WilsonTracking.expected_tally",
+        "path": "Research/Tracking.lean",
+        "start": 522,
+        "proof_start": 522,
+        "end": 547,
+        "sha256": "6695095415249024bb4665b56403d3f73851bebab1788f518c7be56d79e0bae4",
+        "statement_sha256": "3298d9f1dd539375efc9263aa44eab28a0bfea59b9b687d1e79ba21b542dce4b",
+        "proof_sha256": "66869bfca47cd9437065464fd3f4e9419c0f4bfea3794a2933421cd9202d4603"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 4.3. Uniform second moments about the ensemble mean",
+    "page": 35,
+    "formal": [
+      {
+        "name": "WilsonBoard.amplitude_bound",
+        "path": "Research/Fluctuations.lean",
+        "start": 107,
+        "proof_start": 108,
+        "end": 121,
+        "sha256": "0572538c2bc733f9a890ce4bd732677e109876e820370c588abe0239bb9b0c85",
+        "statement_sha256": "e0a27e08ffa4c9e9dc5e484faa189367657f8303a5db11f435d22b02486be493",
+        "proof_sha256": "3bdda141663421b2a7ad1bad4790537e4f34ac3dd4acba02c4d2c1d34e40a311"
+      },
+      {
+        "name": "WilsonBoard.log_majorant",
+        "path": "Research/Fluctuations.lean",
+        "start": 137,
+        "proof_start": 138,
+        "end": 152,
+        "sha256": "e5aa3fb39287436a87a302d0447f7b3a6a62891c4944215d742819daf91e7a68",
+        "statement_sha256": "e56fc9190c5b4f09201eb5500b4641a205319e64916a20972767b08754dd3604",
+        "proof_sha256": "66806fb9d7f9da0051a3cc7a04c3b617804924061848730d8631354774ebf846"
+      },
+      {
+        "name": "WilsonBoard.varianceBudget_summable",
+        "path": "Research/Fluctuations.lean",
+        "start": 156,
+        "proof_start": 156,
+        "end": 157,
+        "sha256": "5f15ebf3fa349e532796f2030092c884f6a15d63cf043188c86bc0a14acb91b3",
+        "statement_sha256": "2c63e31ca715c5453fa8c40394eb3636f1cea21fc4d783694fd2b0bb6565b293",
+        "proof_sha256": "6651d590d428d7213044e5589ed2087ffe07e90aa659a2b850383b62b9310395"
+      },
+      {
+        "name": "WilsonBoard.variance_uniform",
+        "path": "Research/Fluctuations.lean",
+        "start": 160,
+        "proof_start": 160,
+        "end": 168,
+        "sha256": "9b2558c77cfcfa00268d4ace5e86c031ba2eb3b14647f7673e069431e1d4095d",
+        "statement_sha256": "e34b8f6024de70ed408205a78965011c7e3496e5289bd90a1552f7e2e256a98b",
+        "proof_sha256": "d94dd0af2ddd682faa4efe6b35cd067cc8d8f99bda0f1141a53622d4202f364f"
+      },
+      {
+        "name": "WilsonBoard.mean_square_centered",
+        "path": "Research/Fluctuations.lean",
+        "start": 171,
+        "proof_start": 172,
+        "end": 175,
+        "sha256": "046cd1bf47b769211dd84b1b39e796f19564c5dc5c938ed0cfb3fa9ab68adfe0",
+        "statement_sha256": "69168dca059b7c1786cb9b8d3bf7a39945e2e5d97328127329f3fc94271d308d",
+        "proof_sha256": "3912de7a201ac4070117a5ac24f6dffb5d4e4e121462020fa4da0deb20ac1f8a"
+      }
+    ]
+  },
+  {
+    "label": "Corollary 4.4. Mean-square tracking and a probability bound",
+    "page": 36,
+    "formal": [
+      {
+        "name": "WilsonBoard.bias_variance",
+        "path": "Research/Fluctuations.lean",
+        "start": 187,
+        "proof_start": 189,
+        "end": 202,
+        "sha256": "6efbe3bf5b681257c36ac104a8f36a42be5380da89f040b7246ea7d66e7f113e",
+        "statement_sha256": "c78e39a13c5c1366d25f2ca3b3da6dddde968eae9b3f1488ea04b678f5b76e3f",
+        "proof_sha256": "df8cb9d6fa7fcf8e1ec2db827be950bf92c44b30b69f312232fb852b3cf6138b"
+      },
+      {
+        "name": "WilsonBoard.mean_square_tracking",
+        "path": "Research/Fluctuations.lean",
+        "start": 204,
+        "proof_start": 205,
+        "end": 213,
+        "sha256": "000c7111ec932926cae0e564bc5a399ea828cd22105ea682c29d5f6507bed312",
+        "statement_sha256": "ed3bafc5638835f1d9ec3bc0e13e97eace5beba46b578830377c0fc4937fd77c",
+        "proof_sha256": "3a929142e4f947b2f3fec91442fb39d4532c4d3408052f7f7494e62677912ce9"
+      },
+      {
+        "name": "WilsonBoard.fluctuation_probability",
+        "path": "Research/Fluctuations.lean",
+        "start": 178,
+        "proof_start": 179,
+        "end": 182,
+        "sha256": "f3cec94ac4f99981712a8dde750b1cc66e0a659d593cbdbcd50d2ec7452f8aa5",
+        "statement_sha256": "0c4f2383fd99ff39d681d895ba30d3bb7b25cdff84fdd78c03b5c2592374c997",
+        "proof_sha256": "15e3cc53190908142c23301f7fe037012ddbc16b8bd2ec811f77244277174b38"
+      }
+    ]
+  },
+  {
+    "label": "Corollary 4.4a · Almost-sure tracking of one sampled field",
+    "page": 36,
+    "formal": [
+      {
+        "name": "WilsonTracking.finite_flips_track",
+        "path": "Research/Tracking.lean",
+        "start": 423,
+        "proof_start": 424,
+        "end": 459,
+        "sha256": "76d4597fdeb24dfcdf2ebc7d0e0b19f4216e1b0e474e5e9838883577ab25a6c5",
+        "statement_sha256": "f1bf3c0c4922e305d4e441418790bebf3917b5238b6840995b75e481111a6b2c",
+        "proof_sha256": "d53d94a1b0cda3bcf6ade2defab63d0f75c72265da15f78c52cc975eaa815e1c"
+      },
+      {
+        "name": "WilsonTracking.realized_tracking",
+        "path": "Research/Tracking.lean",
+        "start": 549,
+        "proof_start": 550,
+        "end": 551,
+        "sha256": "49e9a7de6af1827b8f9dc32e3a8a3a8a2927e26527646af963ac9f9f58f8624a",
+        "statement_sha256": "45a774d0c6ecc33c033feea44e920d72fbc8a6d43f99a9aaf5fbbdaf86bc1c85",
+        "proof_sha256": "6066f5319edea22d31fecebc2ae35314c50b6379d16cf4ee0e6cfa8e384bd18a"
+      },
+      {
+        "name": "WilsonTracking.realized_rh_iff",
+        "path": "Research/Tracking.lean",
+        "start": 553,
+        "proof_start": 554,
+        "end": 555,
+        "sha256": "a1b4dc662a38e37ab704753e6716f055a3452f9fd90c63c2395d8c19d591460a",
+        "statement_sha256": "b68a53c323cdd867fa9ad78889eeb0101de99540629b5625daf8c96bc6cbd4ac",
+        "proof_sha256": "1aba41d482e2c1c443c3cf31f5c53d972a738bd947d9881a38baf4e117e90b36"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 4.5 · A discrepancy below one unit per window",
+    "page": 37,
+    "formal": [
+      {
+        "name": "WilsonWindows.window_tracking",
+        "path": "Research/Windows.lean",
+        "start": 38,
+        "proof_start": 40,
+        "end": 44,
+        "sha256": "884a4675f5c32d8b33837fa3c0be2232f0c4b8a980884905fe86aad7a4654b08",
+        "statement_sha256": "8f20d8c54808d1fb97a098df9c4b05139d9cab139ec4a2769f105a20a9ee0ca2",
+        "proof_sha256": "12a974bf7c4733793bfcdef0d081c296ead97aa1f86f92f84751e780c8e6dd2b"
+      },
+      {
+        "name": "WilsonWindows.window_tracking_lt_one",
+        "path": "Research/Windows.lean",
+        "start": 46,
+        "proof_start": 47,
+        "end": 50,
+        "sha256": "1f467439dca42dad35df4250cc3a1ca4716f83b07ec31149d2686bb7e128e721",
+        "statement_sha256": "3afc1df347da367db6efb233e14aa0f8a4fbfb6372e4b2661ce09cd0ed6ba208",
+        "proof_sha256": "e75277907e75cb34723b2ba43f4f79acd71e28612cab5b67364495c87484707f"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 4.6 · An explicit relative window bound",
+    "page": 38,
+    "formal": [
+      {
+        "name": "WilsonWindows.window_relative_bound",
+        "path": "Research/Windows.lean",
+        "start": 53,
+        "proof_start": 57,
+        "end": 86,
+        "sha256": "cd2a183bad3f300029f440ab86b94abaa78c16b027b82e50f630a2aeb352140f",
+        "statement_sha256": "9a7cabaae36e45195762a6cf907ab26fd5ed4c2c64f8c39e967880889720d7d0",
+        "proof_sha256": "d1a868d03c9782848ea3e05464b248d8efb7deca3417adfcabd118a8e4099036"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 4.7 · Uniform rate inherited from centering",
+    "page": 39,
+    "formal": [
+      {
+        "name": "WilsonWindows.centered_window_rate",
+        "path": "Research/Windows.lean",
+        "start": 89,
+        "proof_start": 92,
+        "end": 105,
+        "sha256": "63a3958e2bc9b0fe7bec4ba2bdb302f408213572e74ce18dfd777076ecd2d78e",
+        "statement_sha256": "814e4e7df3661955c62e621d09421e3e18a7792059262efe1a3f6db28cc16a3c",
+        "proof_sha256": "5ff87769f9a5dd4ff9baeb6da069117e5f0961734ebd552d28fdfdd9b65d6c75"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 4.8 · The conditional window law",
+    "page": 40,
+    "formal": [
+      {
+        "name": "WilsonWindows.rh_window_law",
+        "path": "Research/Windows.lean",
+        "start": 108,
+        "proof_start": 111,
+        "end": 121,
+        "sha256": "52f2c1cc637d92f04588d158e101c818df5e38baf35475b72c55815b4f304664",
+        "statement_sha256": "a823f3f1266e605bdf9fdb7c77c5ad9bf23e1d1c020c59b76d11a5f7c22dc37f",
+        "proof_sha256": "4da8b378fa0e2767902e987bda11f088c9166e4f52ffdbcbd6b44cc6eee10b36"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 4.9 · Exact reduction on (64,80]",
+    "page": 41,
+    "formal": [
+      {
+        "name": "WilsonWindows.worked_window",
+        "path": "Research/Windows.lean",
+        "start": 238,
+        "proof_start": 241,
+        "end": 251,
+        "sha256": "ae67cf86d04fe2ff2ddd0de45e0085dbd9d6a76a62f514d16a2dd463a166af99",
+        "statement_sha256": "1143a9ceab51cf6d415546622a78a18375593658acb9e40905065b0df8be57ed",
+        "proof_sha256": "17d9fe8e9e716f0b402a80f8978a1d431f6093ca6b596b7b3ea3fc5142106b31"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 5.1 · The ordinary comparison at a real cutoff",
+    "page": 42,
+    "formal": [
+      {
+        "name": "WilsonAnalytic.ordinary_mean_budget",
+        "path": "Research/Analytic.lean",
+        "start": 45,
+        "proof_start": 46,
+        "end": 52,
+        "sha256": "c6334f5146de24126c6aeb435a90d500fc00111faf774b92985362e3e9b8bafa",
+        "statement_sha256": "10196f5f3089c6a84355bc93dbf973bd8883c80f0784a6a610c820a62bb409e0",
+        "proof_sha256": "9fb734fb7064942eb0c9fcad26e7241fa88a65fc9d921cfa158d9aec04b7fa96"
+      }
+    ]
+  },
+  {
+    "label": "Proposition 5.2 · Equality of the two centering criteria",
+    "page": 43,
+    "formal": [
+      {
+        "name": "WilsonAnalytic.centering_comparison",
+        "path": "Research/Analytic.lean",
+        "start": 79,
+        "proof_start": 79,
+        "end": 83,
+        "sha256": "b9dcbff1c3b24b615f2649bf7ecf9608579cc18782d2fbc22bfb00a9ff5f477d",
+        "statement_sha256": "1626f1db3c2d0d38c1d006589a43c88ab7dcc6ec5d0e559d96a3c80086082fa8",
+        "proof_sha256": "aa99958b3a6470b1aaa56875bb2532593a1c8b5cdd207812e8a3594df311d659"
+      }
+    ]
+  },
+  {
+    "label": "Corollary 5.3 · A quantitative allowance for transfer",
+    "page": 44,
+    "formal": [
+      {
+        "name": "WilsonAnalytic.ordinary_mean_log_scale",
+        "path": "Research/Analytic.lean",
+        "start": 55,
+        "proof_start": 56,
+        "end": 76,
+        "sha256": "0f714db60c5f412b25c8509a56f4a6d0a4eab206a837293a05b6d82a38eb4511",
+        "statement_sha256": "55c056b58e549b4ca761234f9f90c6c6ccb4e9d9f206bd490f9875b2a7cd17ae",
+        "proof_sha256": "d63aa4f374b377f039c8d213d566ed3c2d72d1d00640184075d85a5283d5632f"
+      },
+      {
+        "name": "WilsonAnalytic.logarithmic_implies_epsilon_family",
+        "path": "Research/Analytic.lean",
+        "start": 101,
+        "proof_start": 103,
+        "end": 110,
+        "sha256": "3acf3fcc657776bc2a485de360d89b82cf16386dcff411f590863b62035af578",
+        "statement_sha256": "2b7639e84c38c4c86214bdce651e5954002400149786236cbae924bb847fa361",
+        "proof_sha256": "6d7b1edb24fbc0fbdf0144c43d5c8fa28b1f4fbeb0b020ec65cf98e038adfaea"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 5.4 · The logarithmic derivative on Re s > 1",
+    "page": 45,
+    "formal": [
+      {
+        "name": "WilsonParent.arithmeticMellinIdentity",
+        "path": "E2b/Parent.lean",
+        "start": 147,
+        "proof_start": 149,
+        "end": 202,
+        "sha256": "a65fd15c6093577787257a2eb6023c00eac55db4c4f4ab76374b04dabccc7f82",
+        "statement_sha256": "cfff3b678f288475c517135bf8b0934f0f3127acf7385c879222428161da30a4",
+        "proof_sha256": "424d0037006d7ebd6204a187d5e51cf41c701576b64d992c723435d715cd4342"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 5.5 · Analyticity of the centered Mellin integral",
+    "page": 46,
+    "formal": [
+      {
+        "name": "WilsonParent.mellinErrorAnalytic",
+        "path": "E2b/Parent.lean",
+        "start": 121,
+        "proof_start": 122,
+        "end": 145,
+        "sha256": "457aa55ba6ada67b8c983f5c30c2f9406cc6b3d63bf72da0057ae24ff5afa438",
+        "statement_sha256": "c5f3a4358102c87e15720629f8b9542e3588596cf2f6cf2aeeae3f33dea5f297",
+        "proof_sha256": "f37913fb870f621bfff1c0909a72d4dad63338f6fafab0ea46d28b464c8e0f88"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 5.6 · The regularized zeta function",
+    "page": 47,
+    "formal": [
+      {
+        "name": "WilsonParent.regularizedEntire",
+        "path": "E2b/Parent.lean",
+        "start": 62,
+        "proof_start": 62,
+        "end": 76,
+        "sha256": "f05de856e412688fdd7316f451b8d32e5b37b17152813c0295d757a92a1541bb",
+        "statement_sha256": "bd5a4ef4ba8a42051ece051ed0ed1fa4327e662f9d60faef6aed8fc7dbed952a",
+        "proof_sha256": "5c89ea175f33e90e01f237d3ef86f0bd0c311f9656364e72cc620917b267c2e0"
+      }
+    ]
+  },
+  {
+    "label": "Lemma 5.7 · Nonvanishing of a nonzero solution",
+    "page": 49,
+    "formal": [
+      {
+        "name": "WilsonParent.analyticODEExclusion",
+        "path": "E2b/Parent.lean",
+        "start": 204,
+        "proof_start": 207,
+        "end": 226,
+        "sha256": "522df5262d9a3b68d49eb8028160130f98edefc1364afed2d94a3ff80dde078e",
+        "statement_sha256": "d757acbc66f54077610d6a50161cbe7cf4c4b6150fd5d486f6355fb5be2da2f3",
+        "proof_sha256": "f123fd941c26d1586c5631da5854a6cc4aad7411dfdacabab1e2579b19e9d13c"
+      },
+      {
+        "name": "WilsonAnalytic.mean_centering_excludes_zeros",
+        "path": "Research/Analytic.lean",
+        "start": 90,
+        "proof_start": 91,
+        "end": 92,
+        "sha256": "d9e94d45660b047f750343b01c627383b155791acda5770dd4a9ede74fa76307",
+        "statement_sha256": "ae2cc3e8b70074d0cd7e1d9fe393927b48b3da9f436b45ce129474ccc941cec5",
+        "proof_sha256": "c43106e6e222f6a5491c0d6062c011574df916f87717c41fb368518857047a11"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 5.8 · Necessity of RH for mean centering",
+    "page": 50,
+    "formal": [
+      {
+        "name": "WilsonParent.zeroExclusionIffRH",
+        "path": "E2b/Parent.lean",
+        "start": 78,
+        "proof_start": 79,
+        "end": 119,
+        "sha256": "1573aa73bcf09fba37fd2e251be72cd3fe0eb886f39338ab3d1b9bd19513214b",
+        "statement_sha256": "d0c24b1d070400914690ecc77a3205f18450b8c99488304158e9524b2d6e1747",
+        "proof_sha256": "cfce8867179f4a60f8998518e9442fa12d6db345755721aa2123cc4dadda19c5"
+      },
+      {
+        "name": "WilsonAnalytic.mean_centering_requires_rh",
+        "path": "Research/Analytic.lean",
+        "start": 87,
+        "proof_start": 87,
+        "end": 88,
+        "sha256": "d591cb429b492ffae553b32b89ee833358a86e89205a4cadaa554815ecc113e2",
+        "statement_sha256": "462b86fd368ed518c8d6bd3d3a28367f9e6cb187ca442201d20fe90dafc3d986",
+        "proof_sha256": "2ac3b5bbd7e35e976d60df88d396aab038d281c9d83b55ebdff14accefad51eb"
+      }
+    ]
+  },
+  {
+    "label": "Corollary 5.9 · A conditional logarithmic estimate",
+    "page": 51,
+    "formal": [
+      {
+        "name": "WilsonAnalytic.transfer_log_constant",
+        "path": "Research/Analytic.lean",
+        "start": 119,
+        "proof_start": 121,
+        "end": 125,
+        "sha256": "4fd0f7c96c2c35729477900c49068240da8fd8a246307e67626319fe9059030c",
+        "statement_sha256": "62902db0fd3083fd69e482aa798de7cb4438cfab62bdfb957600a2364c5a86e7",
+        "proof_sha256": "ae31d8dd9420869871b4aacfb77cf73ee7191413e685019f87622409647b5d60"
+      },
+      {
+        "name": "WilsonAnalytic.ordinary_mean_budget",
+        "path": "Research/Analytic.lean",
+        "start": 45,
+        "proof_start": 46,
+        "end": 52,
+        "sha256": "c6334f5146de24126c6aeb435a90d500fc00111faf774b92985362e3e9b8bafa",
+        "statement_sha256": "10196f5f3089c6a84355bc93dbf973bd8883c80f0784a6a610c820a62bb409e0",
+        "proof_sha256": "9fb734fb7064942eb0c9fcad26e7241fa88a65fc9d921cfa158d9aec04b7fa96"
+      }
+    ]
+  },
+  {
+    "label": "Theorem 5.10 · Equivalent centering statements",
+    "page": 52,
+    "formal": [
+      {
+        "name": "WilsonAnalytic.square_root_criterion",
+        "path": "Research/Analytic.lean",
+        "start": 95,
+        "proof_start": 97,
+        "end": 98,
+        "sha256": "9a6ccdc6943c42ea4219985742b3e1456f23c253baa8ac96751499794e39f736",
+        "statement_sha256": "3f7b5cb22525a6c747cbfe0ac3066d49c21aef473ac327c16e9271ebfa4e31e4",
+        "proof_sha256": "dc31be172926530100ebe16380739296d191bf28c20af90088d1735f22ae4e3f"
+      },
+      {
+        "name": "WilsonAnalytic.logarithmic_criterion",
+        "path": "Research/Analytic.lean",
+        "start": 129,
+        "proof_start": 133,
+        "end": 140,
+        "sha256": "c55ee70452109d162dd6b57e70e7bab52e179a6cd11b97db779815a473db2e95",
+        "statement_sha256": "322998edfc8c3e1e982404f6b1d0d602dcc8d8c25a404f3c0f28a1f9d311f831",
+        "proof_sha256": "97394890663c047bc09259f7b0537bac66cbba1dfd676392db3eeaa15cdf0a89"
+      }
+    ]
+  }
+]

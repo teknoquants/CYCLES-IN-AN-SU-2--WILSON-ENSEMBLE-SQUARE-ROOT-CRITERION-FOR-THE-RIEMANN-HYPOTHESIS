@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this edition using its complete title."
+title: "Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis"
+type: software
+authors:
+  - family-names: Cooperman
+    given-names: Roger
+    orcid: "https://orcid.org/0009-0009-5011-2135"
+  - family-names: "Petrunina V.V."
+    given-names: "A.E."
+    orcid: "https://orcid.org/0009-0002-4595-736X"
+date-released: 2026-12-05
+version: "1.0.0"
+license: MIT
+abstract: "An explicit, all-cutoff half-unit tracking theorem in a calibrated prime-labelled SU(2) ensemble and a square-root criterion equivalent to ordinary RH. GitHub [GITHUB PLACEHOLDER]. DOI [DOI PLACEHOLDER]."
+preferred-citation:
+  type: report
+  title: "Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis"
+  authors:
+    - family-names: Cooperman
+      given-names: Roger
+      orcid: "https://orcid.org/0009-0009-5011-2135"
+    - family-names: "Petrunina V.V."
+      given-names: "A.E."
+      orcid: "https://orcid.org/0009-0002-4595-736X"
+  year: 2026
+  month: 12
+  institution:
+    name: XISOSIS
+    city: Vienna

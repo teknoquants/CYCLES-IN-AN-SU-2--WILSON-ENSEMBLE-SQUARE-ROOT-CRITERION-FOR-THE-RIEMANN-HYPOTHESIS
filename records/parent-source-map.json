@@ -1,0 +1,418 @@
+[
+  {
+    "label": "A.1a",
+    "kind": "Lemma",
+    "dossier_page": 35,
+    "parent_page": 7,
+    "declaration": "WilsonPaper.haarBlocking",
+    "file": "WilsonPaper/A.lean",
+    "statement": [
+      34,
+      36
+    ],
+    "proof": [
+      37,
+      37
+    ]
+  },
+  {
+    "label": "A.1b",
+    "kind": "Proposition",
+    "dossier_page": 35,
+    "parent_page": 7,
+    "declaration": "WilsonPaper.conditionalDisintegration",
+    "file": "WilsonPaper/A.lean",
+    "statement": [
+      41,
+      46
+    ],
+    "proof": [
+      46,
+      48
+    ]
+  },
+  {
+    "label": "B.1a",
+    "kind": "Lemma",
+    "dossier_page": 35,
+    "parent_page": 11,
+    "declaration": "WilsonPaper.hashimotoWalks",
+    "file": "WilsonPaper/B.lean",
+    "statement": [
+      39,
+      41
+    ],
+    "proof": [
+      41,
+      48
+    ]
+  },
+  {
+    "label": "B.1b",
+    "kind": "Lemma",
+    "dossier_page": 35,
+    "parent_page": 11,
+    "declaration": "WilsonPaper.primitiveRootMultiplicity",
+    "file": "WilsonPaper/B.lean",
+    "statement": [
+      52,
+      54
+    ],
+    "proof": [
+      54,
+      57
+    ]
+  },
+  {
+    "label": "B.1c",
+    "kind": "Proposition",
+    "dossier_page": 35,
+    "parent_page": 12,
+    "declaration": "WilsonPaper.gaugeCovariance",
+    "file": "WilsonPaper/Bridge.lean",
+    "statement": [
+      38,
+      42
+    ],
+    "proof": [
+      42,
+      46
+    ]
+  },
+  {
+    "label": "C.1b",
+    "kind": "Theorem",
+    "dossier_page": 36,
+    "parent_page": 17,
+    "declaration": "WilsonPaper.exteriorCycleEstimate",
+    "file": "WilsonPaper/C.lean",
+    "statement": [
+      49,
+      55
+    ],
+    "proof": [
+      55,
+      67
+    ]
+  },
+  {
+    "label": "C.1c",
+    "kind": "Proposition",
+    "dossier_page": 36,
+    "parent_page": 18,
+    "declaration": "WilsonPaper.conditionalExteriorLaw",
+    "file": "WilsonPaper/Bridge.lean",
+    "statement": [
+      57,
+      62
+    ],
+    "proof": [
+      62,
+      67
+    ]
+  },
+  {
+    "label": "C.1d",
+    "kind": "Corollary",
+    "dossier_page": 36,
+    "parent_page": 18,
+    "declaration": "WilsonPaper.conditionalCycleAverage",
+    "file": "WilsonPaper/Bridge.lean",
+    "statement": [
+      71,
+      74
+    ],
+    "proof": [
+      74,
+      79
+    ]
+  },
+  {
+    "label": "C.6b",
+    "kind": "Proposition",
+    "dossier_page": 36,
+    "parent_page": 21,
+    "declaration": "WilsonPaper.sameGapDifferentMeans",
+    "file": "WilsonPaper/Bridge.lean",
+    "statement": [
+      96,
+      103
+    ],
+    "proof": [
+      103,
+      109
+    ]
+  },
+  {
+    "label": "D.5",
+    "kind": "Lemma",
+    "dossier_page": 37,
+    "parent_page": 23,
+    "declaration": "WilsonPaper.separatePrimeGrids",
+    "file": "WilsonPaper/D.lean",
+    "statement": [
+      99,
+      100
+    ],
+    "proof": [
+      100,
+      104
+    ]
+  },
+  {
+    "label": "D.5b",
+    "kind": "Proposition",
+    "dossier_page": 37,
+    "parent_page": 24,
+    "declaration": "WilsonPaper.geometricGridPeriod",
+    "file": "WilsonPaper/D.lean",
+    "statement": [
+      107,
+      109
+    ],
+    "proof": [
+      109,
+      113
+    ]
+  },
+  {
+    "label": "E.1",
+    "kind": "Theorem",
+    "dossier_page": 37,
+    "parent_page": 25,
+    "declaration": "WilsonPaper.arithmeticPlateau",
+    "file": "WilsonPaper/E.lean",
+    "statement": [
+      34,
+      37
+    ],
+    "proof": [
+      37,
+      55
+    ]
+  },
+  {
+    "label": "E.2",
+    "kind": "Proposition",
+    "dossier_page": 37,
+    "parent_page": 25,
+    "declaration": "WilsonPaper.arithmeticCorrection",
+    "file": "WilsonPaper/E.lean",
+    "statement": [
+      59,
+      62
+    ],
+    "proof": [
+      62,
+      72
+    ]
+  },
+  {
+    "label": "E.2b",
+    "kind": "Theorem",
+    "dossier_page": 37,
+    "parent_page": 26,
+    "declaration": "WilsonPaper.weightedTransferToPsi",
+    "file": "WilsonPaper/Bridge.lean",
+    "statement": [
+      83,
+      86
+    ],
+    "proof": [
+      86,
+      91
+    ]
+  },
+  {
+    "label": "E.4",
+    "kind": "Lemma",
+    "dossier_page": 38,
+    "parent_page": 27,
+    "declaration": "WilsonPaper.arbitrarySquareTransport",
+    "file": "WilsonPaper/E.lean",
+    "statement": [
+      87,
+      88
+    ],
+    "proof": [
+      88,
+      93
+    ]
+  },
+  {
+    "label": "E.6",
+    "kind": "Proposition",
+    "dossier_page": 38,
+    "parent_page": 27,
+    "declaration": "WilsonPaper.characterSeparation",
+    "file": "WilsonPaper/E.lean",
+    "statement": [
+      108,
+      114
+    ],
+    "proof": [
+      114,
+      122
+    ]
+  },
+  {
+    "label": "E.7",
+    "kind": "Proposition",
+    "dossier_page": 38,
+    "parent_page": 28,
+    "declaration": "WilsonPaper.decoderLowerBound",
+    "file": "WilsonPaper/E.lean",
+    "statement": [
+      126,
+      129
+    ],
+    "proof": [
+      129,
+      134
+    ]
+  },
+  {
+    "label": "F.1b",
+    "kind": "Proposition",
+    "dossier_page": 38,
+    "parent_page": 29,
+    "declaration": "WilsonPaper.exactChebyshevCheck",
+    "file": "WilsonPaper/F.lean",
+    "statement": [
+      52,
+      54
+    ],
+    "proof": [
+      54,
+      58
+    ]
+  },
+  {
+    "label": "G.6a",
+    "kind": "Lemma",
+    "dossier_page": 39,
+    "parent_page": 34,
+    "declaration": "WilsonPaper.regularizedEntire",
+    "file": "WilsonPaper/Transfer.lean",
+    "statement": [
+      38,
+      38
+    ],
+    "proof": [
+      38,
+      52
+    ]
+  },
+  {
+    "label": "G.8a",
+    "kind": "Theorem",
+    "dossier_page": 39,
+    "parent_page": 36,
+    "declaration": "WilsonPaper.zeroExclusionIffRH",
+    "file": "WilsonPaper/Transfer.lean",
+    "statement": [
+      75,
+      76
+    ],
+    "proof": [
+      76,
+      116
+    ]
+  },
+  {
+    "label": "G.8c",
+    "kind": "Lemma",
+    "dossier_page": 39,
+    "parent_page": 37,
+    "declaration": "WilsonPaper.mellinErrorAnalytic",
+    "file": "WilsonPaper/Arithmetic.lean",
+    "statement": [
+      42,
+      43
+    ],
+    "proof": [
+      43,
+      66
+    ]
+  },
+  {
+    "label": "G.8d",
+    "kind": "Theorem",
+    "dossier_page": 39,
+    "parent_page": 38,
+    "declaration": "WilsonPaper.arithmeticMellinIdentity",
+    "file": "WilsonPaper/Arithmetic.lean",
+    "statement": [
+      70,
+      72
+    ],
+    "proof": [
+      72,
+      125
+    ]
+  },
+  {
+    "label": "G.8e",
+    "kind": "Lemma",
+    "dossier_page": 39,
+    "parent_page": 39,
+    "declaration": "WilsonPaper.analyticODEExclusion",
+    "file": "WilsonPaper/Arithmetic.lean",
+    "statement": [
+      129,
+      132
+    ],
+    "proof": [
+      132,
+      151
+    ]
+  },
+  {
+    "label": "G.8f",
+    "kind": "Theorem",
+    "dossier_page": 40,
+    "parent_page": 39,
+    "declaration": "WilsonPaper.squareRootPsiRequiresRH",
+    "file": "WilsonPaper/Arithmetic.lean",
+    "statement": [
+      155,
+      155
+    ],
+    "proof": [
+      155,
+      183
+    ]
+  },
+  {
+    "label": "G.8g",
+    "kind": "Corollary",
+    "dossier_page": 40,
+    "parent_page": 40,
+    "declaration": "WilsonPaper.logarithmicSquareRootRequiresRH",
+    "file": "WilsonPaper/Arithmetic.lean",
+    "statement": [
+      186,
+      188
+    ],
+    "proof": [
+      188,
+      196
+    ]
+  },
+  {
+    "label": "G.8h",
+    "kind": "Theorem",
+    "dossier_page": 40,
+    "parent_page": 41,
+    "declaration": "WilsonPaper.wilsonTransferNecessity",
+    "file": "WilsonPaper/Arithmetic.lean",
+    "statement": [
+      200,
+      205
+    ],
+    "proof": [
+      205,
+      212
+    ]
+  }
+]

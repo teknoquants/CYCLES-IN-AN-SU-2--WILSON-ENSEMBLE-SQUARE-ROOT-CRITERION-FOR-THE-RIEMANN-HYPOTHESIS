@@ -1,0 +1,60 @@
+{
+  "work": "Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis",
+  "licence": "MIT License",
+  "copyright": "Copyright (c) 2026 Roger Cooperman; A.E. Petrunina V.V.",
+  "verification": "One Lean 4.36.0 invocation over the exact code payloads from the 12 inherited modules in dependency order, locally scoped per module, followed by all 95 axiom commands. Source mathematical lines matched commit 2ebd754de9b8317166da12872caf5af3811f93e3; the 95 axiom lines matched its release record.",
+  "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "public_declarations": 95,
+  "archive_commit": "2ebd754de9b8317166da12872caf5af3811f93e3",
+  "combined_input_sha256": "dc7eb064dfaace3ff0e574dee0bd40ee66b3f1eeba22d2f74714914c64eb6a3b",
+  "modules": {
+    "E2b/Transport.lean": {
+      "mathematical_source_sha256": "5efa8d77d01c6629506e2d206086a9eddc1bbf37f32eaed99d36d0cacb8b75be",
+      "release_payload_sha256": "60a8a8f321ac8894b7a13aeabeec782fcd45c987cf95a7011ea107e19dbd7834"
+    },
+    "E2b/Fibre.lean": {
+      "mathematical_source_sha256": "71d1f9bebc9481791a24b65fd08654a824780ba7b7e71b3d33525d3129685509",
+      "release_payload_sha256": "a9127bf143dc396bafe9ca38c696d1a6f86a0ca35cc6e481bc10b74cf8d786bf"
+    },
+    "E2b/Coordinates.lean": {
+      "mathematical_source_sha256": "1b2cdf38cf4a2dff9ef8c133308287e49b017d60192009e3f4227c85d233c2a4",
+      "release_payload_sha256": "6227959414a710c8a7748c52645daeb351b541b0ffef79501bfd63134b78aa73"
+    },
+    "E2b/Estimates.lean": {
+      "mathematical_source_sha256": "cbe8b38df22259248118e4798713cea0b0d0c18c1f7e74f06d0beec24e7f6485",
+      "release_payload_sha256": "9c2557d1596c44bd158a23ba7c37c7d4ce533a0d899787355fc351b77e9ee431"
+    },
+    "E2b/Decoder.lean": {
+      "mathematical_source_sha256": "1c5712be7fe8e9891c7394ec16bffe656028932ad86620692a2717baa84bbdb8",
+      "release_payload_sha256": "19c835169f7224dc1336bb72526f1fed16eaf08636f25a72cc4aa8e562dc28a0"
+    },
+    "E2b/Strip.lean": {
+      "mathematical_source_sha256": "eece65c08cd0cc9d78d383e74195506b6b20e3405c1f5a5f9b843ee82bbd0d86",
+      "release_payload_sha256": "370b548a17b4655d0cd69bfe1ec8f188974f281d373f91b167e564b2b9fc73f3"
+    },
+    "E2b/Parent.lean": {
+      "mathematical_source_sha256": "a62c5348900f5b7c3964a656da90323b7ded4e5c8c004c513bded6aa0beeaca1",
+      "release_payload_sha256": "a27b8d0716e13a32c610abc0b66f5c178a29c97769b70546f52969186cebaf1b"
+    },
+    "E2b/Arithmetic.lean": {
+      "mathematical_source_sha256": "fd36dc1f094fef6b68696152c3b1234c8c08f6595f053e4c28ea17f7d78da014",
+      "release_payload_sha256": "e7460808e09b1530018991b8bf582b8b53a46a2156403f9771f4237993d7a312"
+    },
+    "E2b/Ensembles.lean": {
+      "mathematical_source_sha256": "d51808c1a8dc2b47e058e4145813cdad1560e62e85b238260a86ba5d0197576f",
+      "release_payload_sha256": "848578d8ffd57038b6829ddf7271698fa304aad1f8b7d90d36b1484900b1630c"
+    },
+    "E2b/Haar.lean": {
+      "mathematical_source_sha256": "6058985d2dc1308f58b46b97044fac3ee474ef22ce34e6a9c74cdaf9cd2bd971",
+      "release_payload_sha256": "bbcb6ff3c1b45514f03bb5a0fd5e6d4ae3ea255741efdc1c9a0d246a7423bb6e"
+    },
+    "E2b/Controls.lean": {
+      "mathematical_source_sha256": "1e2e000a5d4eb337c8e54c6d05e1f61434dad77136718ecaaa2243ff81fd8407",
+      "release_payload_sha256": "bf8a5da96e1bc895827c216d369704dc77bef43001d08c2022d04d29f927afdf"
+    },
+    "E2b/Transfer.lean": {
+      "mathematical_source_sha256": "4b0e86f83c61d3cb4734ccef3431ac2de51fe14ac7bb0f0bbad48c98486c25d3",
+      "release_payload_sha256": "e4de56b3793c8793bbf954c58e562d570efa0bf7b1cd4f6391b125a0c6f1585e"
+    }
+  }
+}

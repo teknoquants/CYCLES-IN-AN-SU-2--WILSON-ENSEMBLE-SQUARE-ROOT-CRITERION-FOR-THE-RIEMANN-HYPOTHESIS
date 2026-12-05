@@ -1,0 +1,1604 @@
+{
+  "WilsonAnalytic.centering_comparison": {
+    "path": "Research/Analytic.lean",
+    "start": 79,
+    "proof_start": 79,
+    "end": 83,
+    "sha256": "b9dcbff1c3b24b615f2649bf7ecf9608579cc18782d2fbc22bfb00a9ff5f477d",
+    "statement_sha256": "1626f1db3c2d0d38c1d006589a43c88ab7dcc6ec5d0e559d96a3c80086082fa8",
+    "proof_sha256": "aa99958b3a6470b1aaa56875bb2532593a1c8b5cdd207812e8a3594df311d659"
+  },
+  "WilsonAnalytic.logarithmic_criterion": {
+    "path": "Research/Analytic.lean",
+    "start": 129,
+    "proof_start": 133,
+    "end": 140,
+    "sha256": "c55ee70452109d162dd6b57e70e7bab52e179a6cd11b97db779815a473db2e95",
+    "statement_sha256": "322998edfc8c3e1e982404f6b1d0d602dcc8d8c25a404f3c0f28a1f9d311f831",
+    "proof_sha256": "97394890663c047bc09259f7b0537bac66cbba1dfd676392db3eeaa15cdf0a89"
+  },
+  "WilsonAnalytic.logarithmic_implies_epsilon_family": {
+    "path": "Research/Analytic.lean",
+    "start": 101,
+    "proof_start": 103,
+    "end": 110,
+    "sha256": "3acf3fcc657776bc2a485de360d89b82cf16386dcff411f590863b62035af578",
+    "statement_sha256": "2b7639e84c38c4c86214bdce651e5954002400149786236cbae924bb847fa361",
+    "proof_sha256": "6d7b1edb24fbc0fbdf0144c43d5c8fa28b1f4fbeb0b020ec65cf98e038adfaea"
+  },
+  "WilsonAnalytic.mean_centering_excludes_zeros": {
+    "path": "Research/Analytic.lean",
+    "start": 90,
+    "proof_start": 91,
+    "end": 92,
+    "sha256": "d9e94d45660b047f750343b01c627383b155791acda5770dd4a9ede74fa76307",
+    "statement_sha256": "ae2cc3e8b70074d0cd7e1d9fe393927b48b3da9f436b45ce129474ccc941cec5",
+    "proof_sha256": "c43106e6e222f6a5491c0d6062c011574df916f87717c41fb368518857047a11"
+  },
+  "WilsonAnalytic.mean_centering_requires_rh": {
+    "path": "Research/Analytic.lean",
+    "start": 87,
+    "proof_start": 87,
+    "end": 88,
+    "sha256": "d591cb429b492ffae553b32b89ee833358a86e89205a4cadaa554815ecc113e2",
+    "statement_sha256": "462b86fd368ed518c8d6bd3d3a28367f9e6cb187ca442201d20fe90dafc3d986",
+    "proof_sha256": "2ac3b5bbd7e35e976d60df88d396aab038d281c9d83b55ebdff14accefad51eb"
+  },
+  "WilsonAnalytic.mean_logarithmic_centering_requires_rh": {
+    "path": "Research/Analytic.lean",
+    "start": 112,
+    "proof_start": 114,
+    "end": 115,
+    "sha256": "f6bda7c9c6ecf03f600e9ff874f81796b9bec823a82f8f665807d69252a3f85f",
+    "statement_sha256": "8c4e1e0f722ff2800d409a39873e3f569b60c19575ff3413a02511da7089f03a",
+    "proof_sha256": "421ec7cd5f43fde0b3e2287d0f87fd175cdad730794e653f4a300d776f6f6257"
+  },
+  "WilsonAnalytic.ordinary_mean_budget": {
+    "path": "Research/Analytic.lean",
+    "start": 45,
+    "proof_start": 46,
+    "end": 52,
+    "sha256": "c6334f5146de24126c6aeb435a90d500fc00111faf774b92985362e3e9b8bafa",
+    "statement_sha256": "10196f5f3089c6a84355bc93dbf973bd8883c80f0784a6a610c820a62bb409e0",
+    "proof_sha256": "9fb734fb7064942eb0c9fcad26e7241fa88a65fc9d921cfa158d9aec04b7fa96"
+  },
+  "WilsonAnalytic.ordinary_mean_log_scale": {
+    "path": "Research/Analytic.lean",
+    "start": 55,
+    "proof_start": 56,
+    "end": 76,
+    "sha256": "0f714db60c5f412b25c8509a56f4a6d0a4eab206a837293a05b6d82a38eb4511",
+    "statement_sha256": "55c056b58e549b4ca761234f9f90c6c6ccb4e9d9f206bd490f9875b2a7cd17ae",
+    "proof_sha256": "d63aa4f374b377f039c8d213d566ed3c2d72d1d00640184075d85a5283d5632f"
+  },
+  "WilsonAnalytic.square_root_criterion": {
+    "path": "Research/Analytic.lean",
+    "start": 95,
+    "proof_start": 97,
+    "end": 98,
+    "sha256": "9a6ccdc6943c42ea4219985742b3e1456f23c253baa8ac96751499794e39f736",
+    "statement_sha256": "3f7b5cb22525a6c747cbfe0ac3066d49c21aef473ac327c16e9271ebfa4e31e4",
+    "proof_sha256": "dc31be172926530100ebe16380739296d191bf28c20af90088d1735f22ae4e3f"
+  },
+  "WilsonAnalytic.transfer_log_constant": {
+    "path": "Research/Analytic.lean",
+    "start": 119,
+    "proof_start": 121,
+    "end": 125,
+    "sha256": "4fd0f7c96c2c35729477900c49068240da8fd8a246307e67626319fe9059030c",
+    "statement_sha256": "62902db0fd3083fd69e482aa798de7cb4438cfab62bdfb957600a2364c5a86e7",
+    "proof_sha256": "ae31d8dd9420869871b4aacfb77cf73ee7191413e685019f87622409647b5d60"
+  },
+  "WilsonBoard.amplitude_bound": {
+    "path": "Research/Fluctuations.lean",
+    "start": 107,
+    "proof_start": 108,
+    "end": 121,
+    "sha256": "0572538c2bc733f9a890ce4bd732677e109876e820370c588abe0239bb9b0c85",
+    "statement_sha256": "e0a27e08ffa4c9e9dc5e484faa189367657f8303a5db11f435d22b02486be493",
+    "proof_sha256": "3bdda141663421b2a7ad1bad4790537e4f34ac3dd4acba02c4d2c1d34e40a311"
+  },
+  "WilsonBoard.bias_variance": {
+    "path": "Research/Fluctuations.lean",
+    "start": 187,
+    "proof_start": 189,
+    "end": 202,
+    "sha256": "6efbe3bf5b681257c36ac104a8f36a42be5380da89f040b7246ea7d66e7f113e",
+    "statement_sha256": "c78e39a13c5c1366d25f2ca3b3da6dddde968eae9b3f1488ea04b678f5b76e3f",
+    "proof_sha256": "df8cb9d6fa7fcf8e1ec2db827be950bf92c44b30b69f312232fb852b3cf6138b"
+  },
+  "WilsonBoard.fluctuation_probability": {
+    "path": "Research/Fluctuations.lean",
+    "start": 178,
+    "proof_start": 179,
+    "end": 182,
+    "sha256": "f3cec94ac4f99981712a8dde750b1cc66e0a659d593cbdbcd50d2ec7452f8aa5",
+    "statement_sha256": "0c4f2383fd99ff39d681d895ba30d3bb7b25cdff84fdd78c03b5c2592374c997",
+    "proof_sha256": "15e3cc53190908142c23301f7fe037012ddbc16b8bd2ec811f77244277174b38"
+  },
+  "WilsonBoard.log_majorant": {
+    "path": "Research/Fluctuations.lean",
+    "start": 137,
+    "proof_start": 138,
+    "end": 152,
+    "sha256": "e5aa3fb39287436a87a302d0447f7b3a6a62891c4944215d742819daf91e7a68",
+    "statement_sha256": "e56fc9190c5b4f09201eb5500b4641a205319e64916a20972767b08754dd3604",
+    "proof_sha256": "66806fb9d7f9da0051a3cc7a04c3b617804924061848730d8631354774ebf846"
+  },
+  "WilsonBoard.mean_square_centered": {
+    "path": "Research/Fluctuations.lean",
+    "start": 171,
+    "proof_start": 172,
+    "end": 175,
+    "sha256": "046cd1bf47b769211dd84b1b39e796f19564c5dc5c938ed0cfb3fa9ab68adfe0",
+    "statement_sha256": "69168dca059b7c1786cb9b8d3bf7a39945e2e5d97328127329f3fc94271d308d",
+    "proof_sha256": "3912de7a201ac4070117a5ac24f6dffb5d4e4e121462020fa4da0deb20ac1f8a"
+  },
+  "WilsonBoard.mean_square_tracking": {
+    "path": "Research/Fluctuations.lean",
+    "start": 204,
+    "proof_start": 205,
+    "end": 213,
+    "sha256": "000c7111ec932926cae0e564bc5a399ea828cd22105ea682c29d5f6507bed312",
+    "statement_sha256": "ed3bafc5638835f1d9ec3bc0e13e97eace5beba46b578830377c0fc4937fd77c",
+    "proof_sha256": "3a929142e4f947b2f3fec91442fb39d4532c4d3408052f7f7494e62677912ce9"
+  },
+  "WilsonBoard.sample_L2": {
+    "path": "Research/Fluctuations.lean",
+    "start": 66,
+    "proof_start": 66,
+    "end": 70,
+    "sha256": "a05f5175b701a6e610954ab0eafa0f58b3244e5643fb1e4d5c135539097d517b",
+    "statement_sha256": "43808b28ad411c580d9af4484a96de474c0669bd48fc3db0a4f9e9ffde1cd64f",
+    "proof_sha256": "c3d97d09dbe2f5b41515db4611ce43abc620e46f92e6c335224cf1c153ffdf04"
+  },
+  "WilsonBoard.sample_variance": {
+    "path": "Research/Fluctuations.lean",
+    "start": 81,
+    "proof_start": 83,
+    "end": 104,
+    "sha256": "5d93ded74fac27921269758543112ebde4604de433a95d085b8916c73c37a5e0",
+    "statement_sha256": "a5f7a375da489f39ed01b09c5e173499b54e677f736df8682d715dffeeb73e0e",
+    "proof_sha256": "29be26b36ae593451447114def9a16862cdb7d7dc0e698f0762d61cad0dc48b0"
+  },
+  "WilsonBoard.two_state_variance": {
+    "path": "Research/Fluctuations.lean",
+    "start": 73,
+    "proof_start": 75,
+    "end": 78,
+    "sha256": "69070ba4469f0e1008bb8be7ff515a578c0d12467f44ff067835fd1621de7b6c",
+    "statement_sha256": "3cf06389f76ac84863d4e53ab682c63fd739d5dde6b71a1bd79982915685f0e9",
+    "proof_sha256": "7765124d580613872bb198dce5e0a808ec7cc7d64a2ea85ed45e9c63147c7f7b"
+  },
+  "WilsonBoard.varianceBudget_summable": {
+    "path": "Research/Fluctuations.lean",
+    "start": 156,
+    "proof_start": 156,
+    "end": 157,
+    "sha256": "5f15ebf3fa349e532796f2030092c884f6a15d63cf043188c86bc0a14acb91b3",
+    "statement_sha256": "2c63e31ca715c5453fa8c40394eb3636f1cea21fc4d783694fd2b0bb6565b293",
+    "proof_sha256": "6651d590d428d7213044e5589ed2087ffe07e90aa659a2b850383b62b9310395"
+  },
+  "WilsonBoard.variance_at_two": {
+    "path": "Research/Fluctuations.lean",
+    "start": 215,
+    "proof_start": 215,
+    "end": 220,
+    "sha256": "0842e7cace408d2844cd5d69d26fe5ecfe187128c0f85a951b4e54936642f3a4",
+    "statement_sha256": "96b6ba6d1891c5e09a4cd269d561ae6e8b7eb5277a77aeed5d99b78abaf55e2a",
+    "proof_sha256": "b0dc748d6358522c970de0a40476bfa85587ab960a99f8a65f00f03785491366"
+  },
+  "WilsonBoard.variance_uniform": {
+    "path": "Research/Fluctuations.lean",
+    "start": 160,
+    "proof_start": 160,
+    "end": 168,
+    "sha256": "9b2558c77cfcfa00268d4ace5e86c031ba2eb3b14647f7673e069431e1d4095d",
+    "statement_sha256": "e34b8f6024de70ed408205a78965011c7e3496e5289bd90a1552f7e2e256a98b",
+    "proof_sha256": "d94dd0af2ddd682faa4efe6b35cd067cc8d8f99bda0f1141a53622d4202f364f"
+  },
+  "WilsonExample.alignedConstant": {
+    "path": "E2b/Fibre.lean",
+    "start": 114,
+    "proof_start": 115,
+    "end": 115,
+    "sha256": "51c77e5fcc90dabd93d1e8b2f3ba4514186b45523021b0f2759d7a2972841363",
+    "statement_sha256": "1f3ebcc76527f2e693d6bee6a0608befc91e28098b5a0eeb22c44dd56d78fb82",
+    "proof_sha256": "b418713704153fa91fcca183268b597405ac4b52b0116ca25e919dab16e1968f"
+  },
+  "WilsonExample.alignedMatching": {
+    "path": "E2b/Ensembles.lean",
+    "start": 95,
+    "proof_start": 98,
+    "end": 105,
+    "sha256": "026bdfa4e9c398b34558d11c85ece0591004d9a6a1a06657928add1d613958f7",
+    "statement_sha256": "faf129cd469cc0f9c57c972bd9a6b27640deb2768259319a0160e38e37682730",
+    "proof_sha256": "156583082c545890c4353fd88e798d1c5f30fc4d26ef3a98f8c8c808b68316cc"
+  },
+  "WilsonExample.balancedFiniteLower": {
+    "path": "E2b/Controls.lean",
+    "start": 65,
+    "proof_start": 67,
+    "end": 68,
+    "sha256": "320da8ece4cac2bc99ce828b76e97e7fa868ccac1134f941da34791aa688079e",
+    "statement_sha256": "2cc9a19087d1ca0cae380f2021ccefc9f7e80148bce33083534a40a8d786601e",
+    "proof_sha256": "8596c9e8ef7d57245851d105e579c16251eacafad1b471fbe94ac2d557217ebc"
+  },
+  "WilsonExample.balancedFrequency": {
+    "path": "E2b/Haar.lean",
+    "start": 85,
+    "proof_start": 87,
+    "end": 96,
+    "sha256": "47cbb3696640a57b745d4a31354b39fa42c4c3cdddff44a3467de613fae58afc",
+    "statement_sha256": "3dce1759bae1f4dd2b6deb8096b8bd28c73701aaff9145ef3689a33a6f946552",
+    "proof_sha256": "5fb90fb7ba308fbd8fe83738f307b2d48adb55e82833ca85f17e41a568eaaff1"
+  },
+  "WilsonExample.balancedHarmonics": {
+    "path": "E2b/Haar.lean",
+    "start": 98,
+    "proof_start": 99,
+    "end": 115,
+    "sha256": "65261e5237a547cf238f0ce0e526389b142561bf0141f2b72c02d8f6507a71fa",
+    "statement_sha256": "8222e2e285912a335d0c2161edad24831fa41a2009cbc3d133b3689ae9f81391",
+    "proof_sha256": "5ba6a7052fcd20a61b3bfaead2130d7e1bcbd759bd58279c39d335177edecb49"
+  },
+  "WilsonExample.balancedLower": {
+    "path": "E2b/Ensembles.lean",
+    "start": 137,
+    "proof_start": 138,
+    "end": 143,
+    "sha256": "1970c7d4f9a4c2e0cf4a29397cc4486ee230461b0dd7fcadeb0be73845c38d03",
+    "statement_sha256": "ab714cd19f5740c15e30a4487565655f276c3aa316e91d1427c474f9f650eb80",
+    "proof_sha256": "50a2ef109b22f7b23b3aa1c6789088a495ffc356242a00e611f524ae3d9c164f"
+  },
+  "WilsonExample.balancedMass": {
+    "path": "E2b/Haar.lean",
+    "start": 63,
+    "proof_start": 63,
+    "end": 63,
+    "sha256": "57930bd457264ed4c8df8f536fc5a63570305c5932bbe37d30e3c946be6d549c",
+    "statement_sha256": "cb37fe32433c3d317439ad26a390dc02318e76e2efc26328008dea81bda8f6f9",
+    "proof_sha256": "603d23a1b1fb658ce3157dc35b1ea0cb01d489761cf36676b7f2484bf6e6d6d9"
+  },
+  "WilsonExample.balancedRow": {
+    "path": "E2b/Haar.lean",
+    "start": 117,
+    "proof_start": 118,
+    "end": 123,
+    "sha256": "f769dc0290c9accb5f5d52792ba5a83823bfc58d1c3b066bafcff5c6453286be",
+    "statement_sha256": "12bfa56b39361204d66411aca83cac725a3ffb75ed4eca82532d3ab910c79ed0",
+    "proof_sha256": "a072791fbdde2ab37f53bf2f85c8c707c2f710f66eaba8377f74daffc1b9054e"
+  },
+  "WilsonExample.balancedSquareProjection": {
+    "path": "E2b/Haar.lean",
+    "start": 125,
+    "proof_start": 126,
+    "end": 143,
+    "sha256": "56ad11253eb4393d8a1a1bb02e0b7da5c469873e539edfe1e65b4b6568440e10",
+    "statement_sha256": "23b1d2a50ef4cf9ee0800ee8448cef41b01a2b4e8d043805bc87b0b85c853c3a",
+    "proof_sha256": "745022d1524749bb898c7f6f09367fca87b6aa0977d7666a5cfa083ccdb778f1"
+  },
+  "WilsonExample.binomialControl": {
+    "path": "E2b/Controls.lean",
+    "start": 61,
+    "proof_start": 62,
+    "end": 63,
+    "sha256": "21992c550f4cfc5f1752460b83baa68251cbf8076c57475edac782588987934f",
+    "statement_sha256": "d7b737190254b6deaac5ba0355cfd815784a99b099a1ea544f38d454835fbad7",
+    "proof_sha256": "4eef091bb060afeadaf65d7bbda1e9bbac08d1f2dc0b1265d85357e2a5cd1c28"
+  },
+  "WilsonExample.budgetScale": {
+    "path": "E2b/Transfer.lean",
+    "start": 84,
+    "proof_start": 85,
+    "end": 91,
+    "sha256": "3ecb4772275820d3a9311b3de4a4f9bfb6826ac0f2bc7425c220dac76264b9fb",
+    "statement_sha256": "c202a8d0bb1a9e1949327351549533c3b48d0b70118296a1819956193c7d697a",
+    "proof_sha256": "df5168d24bf321d9985305988565a08a5ef9ecc022e32d545e16225693e9dfc3"
+  },
+  "WilsonExample.changeFrame": {
+    "path": "E2b/Transport.lean",
+    "start": 60,
+    "proof_start": 61,
+    "end": 61,
+    "sha256": "7b1539abd7acda0a27d13c9abb166d65473039da371f33da532637691a229633",
+    "statement_sha256": "c43ef8cb613027da4ce97d1b8aa3c0a4f67ad2f29f661ce0c66873b08878eabc",
+    "proof_sha256": "5a20b64ce2a49c98a2ae8bc8f71a48426b41c10e99899c6773e51c9498b44cac"
+  },
+  "WilsonExample.chordSquare": {
+    "path": "E2b/Transport.lean",
+    "start": 103,
+    "proof_start": 103,
+    "end": 108,
+    "sha256": "988389eeac7e6b04d95073942348d30137366107b705054c53c13e74555fdf83",
+    "statement_sha256": "3ce89639f640f42a31294366079301d031885c8d15fa1f49d19736be34c48683",
+    "proof_sha256": "1d9c625b959b6f655b420c141a7f2c66345fe5d421263cc0ee9eeae83bf327ed"
+  },
+  "WilsonExample.circleCharacter": {
+    "path": "E2b/Ensembles.lean",
+    "start": 60,
+    "proof_start": 60,
+    "end": 62,
+    "sha256": "e5d4d5dd5ca5130f9646516f7f691f59adb0426375688e68f1f259b07600ada9",
+    "statement_sha256": "e1cafa821185d9d1b0df1edeae8df96ed810717c1fd828ff742ef8f9d6556984",
+    "proof_sha256": "57020b0e739e96dcc9a3bd0cd3c3b70a2a1fb4f3b0bcffc2cdefa8098a790910"
+  },
+  "WilsonExample.coefficientSum": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 60,
+    "proof_start": 61,
+    "end": 70,
+    "sha256": "ecdac17ca1d5e7f624fd8f9bb3a9a0a013f5dcabb73d63e9a01f6f98f0350d93",
+    "statement_sha256": "be6c93fc0c734edab13a85cdbd5b7ec89da3132f101ded436ea1251320dceae4",
+    "proof_sha256": "259ffdab46118b71089cc7a5fb65584614b0a0c140b9e7b40bc92bb7224f2b60"
+  },
+  "WilsonExample.conditionalRH": {
+    "path": "E2b/Transfer.lean",
+    "start": 108,
+    "proof_start": 109,
+    "end": 117,
+    "sha256": "1b3d028bffef13881fae56e02bce4bd1e5165e696be7d2be222d398f7e11720b",
+    "statement_sha256": "94b6f336995bd18c4f13cbf0e93926e7ccacd6a7d7843134f2c09c0801e8b480",
+    "proof_sha256": "a440c93b994b84b79d7c1d16281e1273c2a688a51b4613b175d54832ee391352"
+  },
+  "WilsonExample.cosineIntegral": {
+    "path": "E2b/Haar.lean",
+    "start": 54,
+    "proof_start": 54,
+    "end": 61,
+    "sha256": "d9374c96815840e32804c7b6afa86d8a19047bb549383179cc058196e3093202",
+    "statement_sha256": "55f00badcb9cb6d742702e5c704ac14f43c8811882c7382a377862088b15c5d1",
+    "proof_sha256": "2e6de881c6f8063361443e85209ddccaa453fc60a8ad995ca3b005df21dd85cf"
+  },
+  "WilsonExample.cycleZero": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 58,
+    "proof_start": 58,
+    "end": 58,
+    "sha256": "8719702df522a585d1969415f7cec4a9f61c3522aa04ee3fdee97e5acbdac370",
+    "statement_sha256": "d9d749869a3b4bce027ce05426778fefa537f1e2468c1e09b9de16ab5daedf2e",
+    "proof_sha256": "548f5a38080ff0b1fca6a7a46c20bec9e6247a3da5288a7af0f520169cad57e5"
+  },
+  "WilsonExample.decodeSeparation": {
+    "path": "E2b/Decoder.lean",
+    "start": 71,
+    "proof_start": 71,
+    "end": 74,
+    "sha256": "43df3c2be7410d4b4109f3020ae0f5f19c664a1b61a98bd46e3bd06838c4119e",
+    "statement_sha256": "ba38904cdf021709f630a5036efe747980b42f5839f3f4911b057a0f323b8875",
+    "proof_sha256": "131c632ed75d823ee659bf6466cdcddc4c793c28c20f815433546b004396895c"
+  },
+  "WilsonExample.defectIntegralBounds": {
+    "path": "E2b/Ensembles.lean",
+    "start": 64,
+    "proof_start": 65,
+    "end": 80,
+    "sha256": "cd05bb29da8549926cd697be5d06e8aac948aaf328f358f2a208aea73cc360cb",
+    "statement_sha256": "4397a8b2444f9cc46ee4ca046ea518d82cccc415bed9b174a128071731676a54",
+    "proof_sha256": "1b65761b82a5dbd69ab2a8c3a86c355b8082f9440fb617441feb9e6431584a82"
+  },
+  "WilsonExample.diagonalSpecialUnitary": {
+    "path": "E2b/Transport.lean",
+    "start": 94,
+    "proof_start": 95,
+    "end": 101,
+    "sha256": "c6cfb6dadad121c0effc890a78253645e2d7599d48bb25e16d0a18aa0da9f53f",
+    "statement_sha256": "6f42fb6851d28a9331f937a57e0c59c2c73c266ad4cf2e026823309daabd8a01",
+    "proof_sha256": "6b6e96f6bbc83f63e9c47d448803a7fdea490fe1258c4c686f6ff3d0816af454"
+  },
+  "WilsonExample.expectedPower": {
+    "path": "E2b/Ensembles.lean",
+    "start": 82,
+    "proof_start": 83,
+    "end": 93,
+    "sha256": "7917ae6d108b9b8416c11de7805794131743858eb2557f91532db93abbb4b94c",
+    "statement_sha256": "c99151c085a8ebb2830887e24b7c68b7fa3bdc2146b8e7cd979962a6544381b7",
+    "proof_sha256": "951822923967b4ca5ac40f3ff496e65680a2f542dbb7db4e1baae74cd656a6c4"
+  },
+  "WilsonExample.explicitMatching": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 203,
+    "proof_start": 205,
+    "end": 206,
+    "sha256": "7800684fb9915eb860a33f683d4eb300a995702a3b09762e662661736fd5e4fe",
+    "statement_sha256": "bd12896c635f1cf2231bf72336ab6e257190886f17b0a4a23282e86a75e686e8",
+    "proof_sha256": "b7d4d1477dfb27d1ce2971d431c27975e4e8dee29c471d387857961db9bce0d3"
+  },
+  "WilsonExample.explicitPower": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 195,
+    "proof_start": 196,
+    "end": 201,
+    "sha256": "dc795b474ab2db30f186fc4bfa1c940b75908961fe204c4fae8b2ffc1531792b",
+    "statement_sha256": "481c36b34e58e36426a40042f9fda8310738142fa623b762fe23a34cfe7f9ce7",
+    "proof_sha256": "47ddb44fea7b3ba63f14c9ef9f9071589ba5eada4b15941244b713557580fad3"
+  },
+  "WilsonExample.explicitRealBudget": {
+    "path": "E2b/Transfer.lean",
+    "start": 79,
+    "proof_start": 81,
+    "end": 82,
+    "sha256": "16584d41b98f6b6a7b437e2f55c571b2f3a3f5fe80a2c06b917f4c071bbcbd53",
+    "statement_sha256": "8c15830bb96d6f501422f69bbb3b1bfe87ac179df3ba67ff48a304e69c5a1008",
+    "proof_sha256": "e7174ed1d995623cb58feb19b1c27f756799072664125fbee2f124442268d442"
+  },
+  "WilsonExample.explicitWindowTransfer": {
+    "path": "E2b/Transfer.lean",
+    "start": 93,
+    "proof_start": 95,
+    "end": 98,
+    "sha256": "1e853379610f3681d511168f140829dc3f871ee228ddcf782a043e8867e83738",
+    "statement_sha256": "97d14bbf74677591d737dac801657445e264640ac29a5f303ec66befc74f51b0",
+    "proof_sha256": "c22dded86c2e5534e6527b971d40ba692226a448a920afcc927c8c680539e63a"
+  },
+  "WilsonExample.finiteTransfer": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 86,
+    "proof_start": 89,
+    "end": 93,
+    "sha256": "e3469e411934762dc1727e3f341e9511510c77741881807ce081a4e287425457",
+    "statement_sha256": "e037fec776b5df0423b8e8f7cacefa349a4934744eaa07db3af7b40d1e636309",
+    "proof_sha256": "e1aa0e64c078f6a16822d1222bacf19eddf5565b9bdb03f2518fa5315c0b2ac0"
+  },
+  "WilsonExample.firstFourCoefficient": {
+    "path": "E2b/Strip.lean",
+    "start": 74,
+    "proof_start": 74,
+    "end": 74,
+    "sha256": "350f2adfc1379428d77aa5543f5ad70440241490bc33fdcf45fc21320db6f3a6",
+    "statement_sha256": "aaf7dc6fe9886bf7917d69d1682ab72c6833dbe448ba61c3cac3fd59bec29656",
+    "proof_sha256": "0fbaa945b6c99934f0f4c915992e8a5fda066fb48a2e5a540859bf9c647a9ed7"
+  },
+  "WilsonExample.firstMomentBalanced": {
+    "path": "E2b/Ensembles.lean",
+    "start": 107,
+    "proof_start": 107,
+    "end": 119,
+    "sha256": "6a679e36abd5987a47dcab9f73d0640a0148b53de64ab1903fa7b8777f9c6b4f",
+    "statement_sha256": "f22df8f1a48030da91967f2ee63ab86339f62a608c8388b1be45b6ba7e378c46",
+    "proof_sha256": "9362cd846d6da2f16866fe5b4429f306a0bd1e2fd019925f4905ce9b47156787"
+  },
+  "WilsonExample.floorMatching": {
+    "path": "E2b/Transfer.lean",
+    "start": 57,
+    "proof_start": 61,
+    "end": 69,
+    "sha256": "04ba49caf34d5fac6af6e9ba5658aade02d63a7bfffe1b7b5e78fce1c88176a6",
+    "statement_sha256": "f26555c8f0d07c9f00ab78fff669001d52a4aef7c1db0c4a57b4b8f8b843be19",
+    "proof_sha256": "bb51fbbcad72c91229c2650ca05b85185e9a07bc7e82a18faa22a3e30b0a00a9"
+  },
+  "WilsonExample.fluxDerivative": {
+    "path": "E2b/Fibre.lean",
+    "start": 64,
+    "proof_start": 66,
+    "end": 74,
+    "sha256": "03b9e15fbb3bda8b2a096fa1b95e03ee311922698cc53d32f6cb1044b21a4732",
+    "statement_sha256": "21976a2b8e0a56568d85265894ca255ba88eef9ddf6c9968be1272757989144e",
+    "proof_sha256": "d5294ff608cb2533971553b8de5e2ea84f12c4c10eb0a9082a5b3b3dc0dea109"
+  },
+  "WilsonExample.fluxEndpoints": {
+    "path": "E2b/Fibre.lean",
+    "start": 62,
+    "proof_start": 62,
+    "end": 62,
+    "sha256": "a961400d67d98ed322deb79a8a412a1ba189e346baf7342e18e7d47ddb4f38fd",
+    "statement_sha256": "d3a20f387a71d0fe955235a7d93baa38eeeb4de1481fb49a5a45a0ceea854ec3",
+    "proof_sha256": "747ef8b4ec2147cd457ce4d0400075cc8647bf806d70d0a553b2b7a1355588f6"
+  },
+  "WilsonExample.fourCycles": {
+    "path": "E2b/Controls.lean",
+    "start": 70,
+    "proof_start": 70,
+    "end": 77,
+    "sha256": "6bf3e2cdcbcdc85cbb5d4636ae5fb80630e79960ae4738c822c2a9c842c35be4",
+    "statement_sha256": "6868ef15460e9f3e15950998d26a64787e4e246966dbb074716a97264c274bf3",
+    "proof_sha256": "ede76ae10c6a950dfbd3db402c3519588f8f56f094dfb936d71013789ae0ea8f"
+  },
+  "WilsonExample.fourInputs": {
+    "path": "E2b/Controls.lean",
+    "start": 88,
+    "proof_start": 89,
+    "end": 95,
+    "sha256": "1945321136362c609e5c4b588787f4263d4d193d59688089870c7059cad54aac",
+    "statement_sha256": "4c8f87d6218f2dec8d8963150e2e54a9e4c343cdd34d3694887c195aa9703418",
+    "proof_sha256": "668974ff417f6a7e86100db320b7aaebfeb211055893605104c20a8ffb3efe77"
+  },
+  "WilsonExample.fourMismatch": {
+    "path": "E2b/Controls.lean",
+    "start": 79,
+    "proof_start": 80,
+    "end": 86,
+    "sha256": "d9263f0db044e82ea12dfd330d1904a83fbb60f24e0a864bd6b42c2e7ef9e89a",
+    "statement_sha256": "baf620190329d870c1a46b282182d0805e0430e4323c2821f6c3ed955585e4dd",
+    "proof_sha256": "78ecd43ae844e86bc4e757fbb2144d83ce8b0653ad52f070b21ba26461e1221b"
+  },
+  "WilsonExample.geometricCap": {
+    "path": "E2b/Estimates.lean",
+    "start": 59,
+    "proof_start": 60,
+    "end": 69,
+    "sha256": "79cdffc38593d9d0ad94de0efb90c02114ab94be54dd43ced44dbfb69368352b",
+    "statement_sha256": "0143bbabdf1c3933318a8e326912304b0fbc3e6408e365000434809de7616adc",
+    "proof_sha256": "390bd5ff3069f47b509b1314d2d840c62295e0a7db70de98d4b365b0aa555380"
+  },
+  "WilsonExample.groupedAction": {
+    "path": "E2b/Coordinates.lean",
+    "start": 68,
+    "proof_start": 70,
+    "end": 70,
+    "sha256": "4e48bf1c9f74b6d53b2ec4510cb86e41725410353c9e57dfd9ddcfe730a2f8e0",
+    "statement_sha256": "88b01e7e6511ad79d51075c93798699725c7282fe7728297cf74d5dd9baafb91",
+    "proof_sha256": "f58917a5f3c1e6fe03b501d3d46fdfa775becf01ec6425de00e5680dea686551"
+  },
+  "WilsonExample.haarTest": {
+    "path": "E2b/Coordinates.lean",
+    "start": 54,
+    "proof_start": 56,
+    "end": 57,
+    "sha256": "6d9170d158bdd40f6b7ebf5e411c0ae91e93e6f082be6f21176db17042501634",
+    "statement_sha256": "d7fad00c35bf14a681126345cfe55bd5448f278af6960d0d64d62d6da26e46b9",
+    "proof_sha256": "0f810d000e95519701d61150d993c43bd70596d19ddd5c5455bc65394ab3d5ec"
+  },
+  "WilsonExample.integerBudget": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 128,
+    "proof_start": 129,
+    "end": 136,
+    "sha256": "2027b49a68661b970e941af8d50ad5e81d5ee6b9bb263ec960cbca517eecb599",
+    "statement_sha256": "61d46d1ae5c63423b55dc75578c580cb2d95bfc8df75a13edd17cdb73f194e9a",
+    "proof_sha256": "38db99ef7fd27705371d31fd8c73f0c77b03230e58a79ab12497e32b8527c2e1"
+  },
+  "WilsonExample.integerCellTest": {
+    "path": "E2b/Estimates.lean",
+    "start": 78,
+    "proof_start": 79,
+    "end": 81,
+    "sha256": "bbc44a413722f4eccc7d9318db854a8420013255c9fb13b3083c52c1cab43737",
+    "statement_sha256": "aefe2152bb1e76946b113d2675a40ac89176e3905991209043ddd6215e2859fd",
+    "proof_sha256": "47a8d86296c1f61c1b2835f6d9cb106e074f74e1c96e913a37766c7742288c3e"
+  },
+  "WilsonExample.integerLogBudget": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 106,
+    "proof_start": 107,
+    "end": 110,
+    "sha256": "2e4e0563169e06263ae31a0e553d314a4b07df3a2187708b2e7874e93f2d8ebd",
+    "statement_sha256": "e913c3b9f5484b7d366cd75ea2008c10136d95933afa2db7c94ffd9884b5485d",
+    "proof_sha256": "21a7322cecf735a23c471cec455ad127a58e6bd6c4b39445a9b222a8349161e8"
+  },
+  "WilsonExample.intervalTailBudget": {
+    "path": "E2b/Estimates.lean",
+    "start": 71,
+    "proof_start": 72,
+    "end": 76,
+    "sha256": "19a6336984acb11cd31a2e121c60d6ee47ccc49c8b94fdef3bbac91afe994793",
+    "statement_sha256": "1cb5f744e744917f349cb5e43fba7dd9baab0ef46345e36bd47c5d548b1e3a74",
+    "proof_sha256": "ab6d2037145b5bf153e1f5b4d3a255ea524ecd11b9bc59f21c16987764850a8c"
+  },
+  "WilsonExample.logCubeToScale": {
+    "path": "E2b/Transfer.lean",
+    "start": 71,
+    "proof_start": 71,
+    "end": 77,
+    "sha256": "b2283cb66300db95c13164dfdaea52ec3e7368ca7cc91a3e2ebb7c928c1c8430",
+    "statement_sha256": "b0d01f89354f8da7af3ff56d3da960788abc785df73e1db17b2fc815518d1ef2",
+    "proof_sha256": "413e2b6329c79e73a8af496901dfabc640820e73d8d54a75e4f4335a97063ab5"
+  },
+  "WilsonExample.logarithmicMatching": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 162,
+    "proof_start": 165,
+    "end": 191,
+    "sha256": "94ce2d6dedd9d76ab123696dfab29af31ab5256078b97aa1ee9b6c7220c61465",
+    "statement_sha256": "017cb18705ee808fc29a442f3cec5b4d6d31acdcff53854ebc76b94708dd8598",
+    "proof_sha256": "ce3086f95673b920f71a5bdff5d70fe27c82c42dab1ee73ac5daf3d2453d14d5"
+  },
+  "WilsonExample.massPositive": {
+    "path": "E2b/Fibre.lean",
+    "start": 92,
+    "proof_start": 92,
+    "end": 105,
+    "sha256": "60409aa89a6db8a2a40672770fd39c4542f7776448a1c1d975928251e1206dff",
+    "statement_sha256": "a3c6ce82016ad1a5d734a21557c151d8d6bc63281dc9dc63a6cb87a04a028747",
+    "proof_sha256": "055de57b67839981edef70af3e0665e494d372133d55336a964dc685a8b61596"
+  },
+  "WilsonExample.matchingIdentity": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 82,
+    "proof_start": 84,
+    "end": 84,
+    "sha256": "7671a0501ee27c19f3d0eb6aec6f0a97adf11afd5cf0c98f23e1556699c14cae",
+    "statement_sha256": "95a6808225083192fbc85be7cf5bcf15a19a7e33714ee63d0b619719f6182463",
+    "proof_sha256": "0aa0759a350501e626e4d4c3b419daefb31eb1dc81b5b439df8c55c8dd94db46"
+  },
+  "WilsonExample.normDirectionLoss": {
+    "path": "E2b/Coordinates.lean",
+    "start": 76,
+    "proof_start": 77,
+    "end": 79,
+    "sha256": "38112ce957609bb0de4258f2585474480c8b098fe0937ff15ed784c82007e89f",
+    "statement_sha256": "84b57c1fd3fee8574c05b8707c6e2c1fd06f4bb6ae50207602aae6aeaa2c63e1",
+    "proof_sha256": "91ee2421267aa0e8d127ccb4219b9fec15cd30444ea02ba0d02a7ce4b8c694e7"
+  },
+  "WilsonExample.normalizedCharacter": {
+    "path": "E2b/Haar.lean",
+    "start": 65,
+    "proof_start": 66,
+    "end": 73,
+    "sha256": "32f1c70f95cc42a78ae63549985235dff1a55aa4f227e1a28a542978748ef761",
+    "statement_sha256": "9dbac23821746b930f412dc489c12bd0eca10773c2210ba7275605515737e386",
+    "proof_sha256": "d27604a38e45e01449e7dd001128357e0abbcca90d051385f2f19006c0d88ac1"
+  },
+  "WilsonExample.normalizedMixture": {
+    "path": "E2b/Coordinates.lean",
+    "start": 59,
+    "proof_start": 64,
+    "end": 66,
+    "sha256": "381b31d3bc27a7ab32f2fc756d4eae4f3ef12f11c72ab8fb808c0e280041cda1",
+    "statement_sha256": "835b1431f02938663d43b612b8ccc910a4160bee955f3c987c1813a250f806a4",
+    "proof_sha256": "6832b08083715fe05dd5c3f765ed92680389051eb01f12424473b78015f54c52"
+  },
+  "WilsonExample.opposedLower": {
+    "path": "E2b/Ensembles.lean",
+    "start": 121,
+    "proof_start": 124,
+    "end": 135,
+    "sha256": "0324d18c295b48899ab9cba16f34124e4f22f024e30e14de99aca878e23151df",
+    "statement_sha256": "001c377ec9c670db063e57a0d2d4c07d3f721033671d4b8e3f967d17d0fe8b2e",
+    "proof_sha256": "ed46c0388d3331ec203b3f267043b93ff4b0155ffa0418428b15e924055e986e"
+  },
+  "WilsonExample.opposedPoint": {
+    "path": "E2b/Controls.lean",
+    "start": 55,
+    "proof_start": 56,
+    "end": 59,
+    "sha256": "6695855d7bfaf4b62371dda649dcd8a5c9daf74ae3959493808435d8e72f23fe",
+    "statement_sha256": "77fe8ddfa9964d391e33f9e1771eff89647f1a2c724bd7c9f7a1670ecb779f83",
+    "proof_sha256": "f4bbdebfb8e7c2db7d5a51e9c859c080ee3d5746e7f72707bcb65803c106e92e"
+  },
+  "WilsonExample.perturbedNumerator": {
+    "path": "E2b/Coordinates.lean",
+    "start": 81,
+    "proof_start": 82,
+    "end": 88,
+    "sha256": "7ea823962c50d0f99057874308f1f0ef72dadfae3d0b381c583a6e8243a2a62d",
+    "statement_sha256": "8190daff3b3c148ea3220e77e03ee6ccc3590a4b3e76cab2d54b0f80b967c608",
+    "proof_sha256": "25aec43ef97b0dcb1ab37dd90d90a667ccb13713f2d2f364e46b76b2c2ee8060"
+  },
+  "WilsonExample.phaseAtThree": {
+    "path": "E2b/Transport.lean",
+    "start": 133,
+    "proof_start": 133,
+    "end": 133,
+    "sha256": "98232701061b499b2aa98aa430e5dabd44602f9a57ba3d2c002efcb60182f7a6",
+    "statement_sha256": "c491a2e443d4a7327e94dcc4de49f61e329b32df436ac2e3b53152f9b0207c8c",
+    "proof_sha256": "7f84a59e925250c65fc65a3adfce955c90aca1bd491f08231df49a2a59a9b2e2"
+  },
+  "WilsonExample.phaseAtTwo": {
+    "path": "E2b/Transport.lean",
+    "start": 130,
+    "proof_start": 130,
+    "end": 131,
+    "sha256": "22bf4f486308916c2985a418dee5c48364cf36516d4a87a20c0d583714b07f36",
+    "statement_sha256": "e6d917a494a6be0d973c861c6fb5a0379f9f344fed01b6d6220623829af29c89",
+    "proof_sha256": "a23998de9039f6ec1c574fdb8708cbaffd610750c0350b4cde554695ef21cd1c"
+  },
+  "WilsonExample.phaseLoss": {
+    "path": "E2b/Transport.lean",
+    "start": 86,
+    "proof_start": 86,
+    "end": 89,
+    "sha256": "e2aeb049fffdfa1f43c8edfbe89f7a8ab47bd5c85e4b6a5258f09d813931d2c1",
+    "statement_sha256": "ada683fd1b1d00488894e01b1e01a19eea212c243e9a77535f7cc18ca645b1f8",
+    "proof_sha256": "e01271fd4efcc61ea4862d0382529830da769f5f49e6b75c0567a4399fc377fa"
+  },
+  "WilsonExample.phaseNorm": {
+    "path": "E2b/Transport.lean",
+    "start": 78,
+    "proof_start": 78,
+    "end": 84,
+    "sha256": "2949b8c1a12777b45b265781cef39630393a0e286f721786b25085cb59651031",
+    "statement_sha256": "969d21b2c72ef112ae1f96ad162cd1864f5e4d7cafa0ba783bd96a6fe068697a",
+    "proof_sha256": "75f59aab6e3cf41ea2563fd919134937a648020d796dcc5e9053a925515222f9"
+  },
+  "WilsonExample.powerChord": {
+    "path": "E2b/Transport.lean",
+    "start": 110,
+    "proof_start": 110,
+    "end": 117,
+    "sha256": "679faf8829a28322883aaa0127329887f7847c743dbf99814458b6c742daa8e1",
+    "statement_sha256": "61ee95e640410ca11404836cf84d87ea227c801354a3f311f062fda01e834f63",
+    "proof_sha256": "7632b45c82c69f7615c367b44180873d41d9bffe5ee0b98c696b7e44074d8f41"
+  },
+  "WilsonExample.powerTraceDeficit": {
+    "path": "E2b/Transport.lean",
+    "start": 119,
+    "proof_start": 120,
+    "end": 128,
+    "sha256": "1e349992044e624a9903cd1722e64e912e1b93b953ed9fbebd59ac7ce852da45",
+    "statement_sha256": "c348e031a25c0517409e61a8e59fab0b9441d1e00919d6d1fa68942f4250b88d",
+    "proof_sha256": "e8c5825cf392afef26d98ac4a1d3c0ae36006de8cb31b30b7eef70b497c72efb"
+  },
+  "WilsonExample.primeBudget": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 138,
+    "proof_start": 139,
+    "end": 159,
+    "sha256": "acd62bb90370b95dfe5706303bb8c9d057f84c4cb9e06031cd3b49399aaa1976",
+    "statement_sha256": "93c00e32708cc279e67e880c53bd304c41b325fe8701557928191f2f292a3898",
+    "proof_sha256": "ccada5525273045424c395ca2b4edaf2043eb9a2c145feb46a4e956736839043"
+  },
+  "WilsonExample.psiRows": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 72,
+    "proof_start": 74,
+    "end": 80,
+    "sha256": "3335ba904c249f8780fcf65f1340638817a5ee15b22523a7b5bdbd4b15475b14",
+    "statement_sha256": "a057b42a7dd24c2802f2d04707f1531d38ca60add892c1321f97fb15e84aa401",
+    "proof_sha256": "0fdf18e5f12362eee94c6b036a420512cfde647ca00163527554480ec42292e5"
+  },
+  "WilsonExample.radialIdentity": {
+    "path": "E2b/Fibre.lean",
+    "start": 76,
+    "proof_start": 76,
+    "end": 85,
+    "sha256": "00378c9d5ef00a0ebb3fc1cb59260309eccdc6cfe3a8cf5150cb485951094786",
+    "statement_sha256": "ab3ea86ac300a7f980d2168ad1abe367d204dbc6ef2a441cffb7297deddc030e",
+    "proof_sha256": "8bbb3a690ce60e90a14074a977afb7e8b060025ef54d142bbc3cbe364f6fb5ef"
+  },
+  "WilsonExample.radialMeanBound": {
+    "path": "E2b/Fibre.lean",
+    "start": 107,
+    "proof_start": 107,
+    "end": 112,
+    "sha256": "2c21f0ac2a8370337b5fd44b55380af793329225136030ef84aaab672266c336",
+    "statement_sha256": "28e34084bab60e53e2bb0c6afc820a7e77b319b5e7e3bf9734f5c4f38d392b94",
+    "proof_sha256": "f972175a60daa4a896a2044d0686e4a77768c62a085bca14eddfef6edda484c1"
+  },
+  "WilsonExample.readInteger": {
+    "path": "E2b/Decoder.lean",
+    "start": 61,
+    "proof_start": 61,
+    "end": 62,
+    "sha256": "2f25cb14ab240210bb3ea5ee3f39a76f48f2b21d1ee439a8097a98f44d1daf8f",
+    "statement_sha256": "2f0890831597b62acec9f74d09a77826f5e370f031dfbbb79c5975d458cd4c68",
+    "proof_sha256": "19c48b7987a26f6ce8b1adfa91b1d1dfd473765a05940b6937286c5e8fa26ad9"
+  },
+  "WilsonExample.readTrace": {
+    "path": "E2b/Decoder.lean",
+    "start": 56,
+    "proof_start": 56,
+    "end": 59,
+    "sha256": "7207a581a92680892d099e5f7cfdfb426b8b8e62d268ee1305e5d53ab3e08145",
+    "statement_sha256": "9aefa92ff910185ee4d94206c3210c97d073a35ec5325e0f2ae27a583f191c10",
+    "proof_sha256": "c6cba8cd838d537cb8018f1c2566bf9a123864aabb890cc243eb747e1a700fa8"
+  },
+  "WilsonExample.reciprocalStep": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 123,
+    "proof_start": 124,
+    "end": 126,
+    "sha256": "0dda02bf4f2535b2b7a1a99f05b6dec889dc48ee61f0e15cbc4563dc419c1047",
+    "statement_sha256": "1851684df6c0f35ebae12bdb052cddcd504cbd1171e3210f7d01e19697c221c6",
+    "proof_sha256": "caeb2abbffa78f497ed4637b9e57a4f2b1330b4dc2e8a4df420e00dddf02c567"
+  },
+  "WilsonExample.reconstruct": {
+    "path": "E2b/Transport.lean",
+    "start": 58,
+    "proof_start": 58,
+    "end": 58,
+    "sha256": "cd4ffa689d0f4b1710853659c63cbea30d18e31a2793a78b5baaa63cc09f4126",
+    "statement_sha256": "00a32f48414b9c799d318f6d0d3303c9f2a20992f51bd083baf723543b35a909",
+    "proof_sha256": "9f02e70ef35aeff854b4bdf78f23bc88956c66970846f249cafed10edc547bd2"
+  },
+  "WilsonExample.recoverRelative": {
+    "path": "E2b/Transport.lean",
+    "start": 56,
+    "proof_start": 56,
+    "end": 56,
+    "sha256": "31e90513055546be9580a2e83ba78eb1a8e4685f70879aec770ec6d3709ff935",
+    "statement_sha256": "ccb8aa521736144842399b5e0a1b28e7bbc6db3fe37551c6f41bfbf8b04e4e90",
+    "proof_sha256": "9f02e70ef35aeff854b4bdf78f23bc88956c66970846f249cafed10edc547bd2"
+  },
+  "WilsonExample.remainderNonnegative": {
+    "path": "E2b/Fibre.lean",
+    "start": 87,
+    "proof_start": 87,
+    "end": 90,
+    "sha256": "36f63cc2506ec2e4b72f168a0a900d497189a318da16a51024f13d5158636a62",
+    "statement_sha256": "b7e6ffb770545dc8281532426394540631e70d3ff6a282beaa0c7fe6f9f35dcc",
+    "proof_sha256": "1cb50ba361dd529c972a9d44a3abf6ffb9c016133ea16f71e724d438c96920ad"
+  },
+  "WilsonExample.reverseWindowTransfer": {
+    "path": "E2b/Transfer.lean",
+    "start": 100,
+    "proof_start": 101,
+    "end": 106,
+    "sha256": "85f4133f459ac649b3abc2653bdc8a5a1604cd047bcc3478b3a337e25a23f6f4",
+    "statement_sha256": "0e7b8e652621a4a770e6ce9148dca20dcbb3bc342d880643b9ff5f660f692566",
+    "proof_sha256": "ec7553652d8298f97a5182c941e5ab18c6bc41ccc47c7c23f45557b39fe763f5"
+  },
+  "WilsonExample.rowLogBudget": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 112,
+    "proof_start": 113,
+    "end": 121,
+    "sha256": "2493028d4a1268d791e5b612fee68ac0fa31b675b253861119e1fa6d7e4b4598",
+    "statement_sha256": "f0b8212d5338495ae4b9b06b9c345a7ed3934209a0b503a7243044b394eca56a",
+    "proof_sha256": "10d4e737a4222a8ba42c1c79813073885ff77ae6e6ad396ab8c722602ecfc974"
+  },
+  "WilsonExample.rowSquareBound": {
+    "path": "E2b/Arithmetic.lean",
+    "start": 95,
+    "proof_start": 97,
+    "end": 104,
+    "sha256": "648425e4c8712fe0cccc1b06e9cb2f5d3137767c2f382101728799623746d5e1",
+    "statement_sha256": "c70132c55faf57dd10458d2bdd12853cac2ba68209290017ba47d904ca9e2d7b",
+    "proof_sha256": "becc9b92ca46d7d7f63ac32671f693f4ee968359d17aef05b119953a330dcabe"
+  },
+  "WilsonExample.sameFieldCost": {
+    "path": "E2b/Estimates.lean",
+    "start": 83,
+    "proof_start": 83,
+    "end": 83,
+    "sha256": "4d7e209f21d897a68595d898e501a1f84727941bf48ed5fe62c7188c7f959192",
+    "statement_sha256": "a90a3dfa316f640350e039793b80585fc8b8dab03958d9ca4e73ec333b9649fd",
+    "proof_sha256": "f2b868ac551e85233225e004f6ccdbf0d5ce2c2043032d352733ae5c14fa84cb"
+  },
+  "WilsonExample.sameObservationRisk": {
+    "path": "E2b/Controls.lean",
+    "start": 102,
+    "proof_start": 102,
+    "end": 105,
+    "sha256": "d6326c7716fcef61c9723ef9e826e5df8a7c5e09e16e0071ca07cf56c39c9e27",
+    "statement_sha256": "c0d83b5ee68315c6c81040cbeead4398574193194588d593780274fcbebb10cd",
+    "proof_sha256": "0f612c0faff011cc4b61c9c2c0c75e03579ecb1a1d07ea3c1044e6c5eb131a49"
+  },
+  "WilsonExample.scalarFactorization": {
+    "path": "E2b/Strip.lean",
+    "start": 71,
+    "proof_start": 72,
+    "end": 72,
+    "sha256": "f4d8b36250b534d93329bb27bb82d6ef5d74b72c5448d866a7d24fe708540be4",
+    "statement_sha256": "f672d39ca7e61714d9559d8531eff7a629d2893045667d09b9abf2eabf12728e",
+    "proof_sha256": "c0501c71a3a0a14ecc1641f35eb407a2327c4760962acf9e98a61c3478cf08cd"
+  },
+  "WilsonExample.signedLoop": {
+    "path": "E2b/Transport.lean",
+    "start": 63,
+    "proof_start": 63,
+    "end": 63,
+    "sha256": "64f73dcf2bde2ff1464d2072e288a768f7fecf3f09740f95561f08e369187229",
+    "statement_sha256": "4acb8134cb5ae139598e5fec4888e572d540f8ef94ce12d92bf97f95dc64efbd",
+    "proof_sha256": "1077d61564d9ee645bf523bd1511c6220a2b38323bd2583eb9eb7d0a400f9fe3"
+  },
+  "WilsonExample.sineSquareFrequency": {
+    "path": "E2b/Haar.lean",
+    "start": 75,
+    "proof_start": 77,
+    "end": 83,
+    "sha256": "e1222f1142bd06b57c7680081b8fb81c1d64a2c4de1a9a40b108b8a61f4c9479",
+    "statement_sha256": "c39c30e4f1835d3781be5f1b61411030d4f3b1ffcfbf094433340750eae6db48",
+    "proof_sha256": "fbac6f57b026bcd4b3b3b995aca5db047ebdb2e852c3068cdd81452a23402530"
+  },
+  "WilsonExample.splitBulkRepeats": {
+    "path": "E2b/Estimates.lean",
+    "start": 54,
+    "proof_start": 55,
+    "end": 57,
+    "sha256": "6cdc8b210af96d4b5f6f8d743d1361416a130d3fc38fe15ccbedc46027373697",
+    "statement_sha256": "1ed3d83719469b7248b4d90931cac244eeeec4d20152f24466fa71c529208632",
+    "proof_sha256": "822bbd2842f794bff69c96b2f190f67d509ae9e5e47672a3ee1e1b4edd162534"
+  },
+  "WilsonExample.stripDetAligned": {
+    "path": "E2b/Strip.lean",
+    "start": 61,
+    "proof_start": 61,
+    "end": 64,
+    "sha256": "abdf6bae659fca823e7e5ecc4a1d075c61f482872c992f7937c39c0a9942ed12",
+    "statement_sha256": "3e3eafb496ef072903485eb02005356ffcd5826e7fd1b421c417adb4196a9c77",
+    "proof_sha256": "b7157384c4ba867fdf028e7d4f73586023d53dfc6281464742d8789f96fe17f1"
+  },
+  "WilsonExample.stripDetBalanced": {
+    "path": "E2b/Strip.lean",
+    "start": 66,
+    "proof_start": 66,
+    "end": 69,
+    "sha256": "b16c98bc0350a7210cad88ead3cc47c4959acd37c96bd2d59ead79c4cf94afcd",
+    "statement_sha256": "ce5cf70d2d660dfb042454fd0cf9096934349f04f711c008595068401eeaf419",
+    "proof_sha256": "81b7717f8613dfa59bee5010734f09ec99a35016e1d1befdf6200e575eff97b3"
+  },
+  "WilsonExample.traceSpacing": {
+    "path": "E2b/Decoder.lean",
+    "start": 64,
+    "proof_start": 65,
+    "end": 69,
+    "sha256": "32b891910c559ac2d613bb45e10ae8f8b3cd6062161c45231734953041241c5c",
+    "statement_sha256": "d0b7d0166b60d40735a4bc7f64472a4b538d95e14703f3fee3a89c097404a3dd",
+    "proof_sha256": "4a26d0a095a2498fc5b05e2bdba6c986a614c13b993de3e68a4e090f0d250c95"
+  },
+  "WilsonExample.twoEndpointControl": {
+    "path": "E2b/Controls.lean",
+    "start": 97,
+    "proof_start": 97,
+    "end": 100,
+    "sha256": "f442a474a1a7fdde4d3a7214fbb6ae602fba5d99362a214143a14602c2204ad7",
+    "statement_sha256": "b7dc92a7555a2eb66c2a66a53f4042f44b2c5e808a89b5d4074ff5b1863c2a0a",
+    "proof_sha256": "131c632ed75d823ee659bf6466cdcddc4c793c28c20f815433546b004396895c"
+  },
+  "WilsonExample.weightNonnegative": {
+    "path": "E2b/Fibre.lean",
+    "start": 60,
+    "proof_start": 60,
+    "end": 60,
+    "sha256": "4d7fa827034f7f284eb95fa8abeae3520e5ad028fdaf8357f1dee9c7fff9a598",
+    "statement_sha256": "d857b8892aa0f826628a046d2d3990d06bdd10ef9a56039cbdbec5a7c61ee064",
+    "proof_sha256": "f4b293a536640fdc47921be9b342eaae8ca1a6e249ca40b2499f787bcbf684f8"
+  },
+  "WilsonExample.wholeLoop": {
+    "path": "E2b/Transport.lean",
+    "start": 65,
+    "proof_start": 67,
+    "end": 73,
+    "sha256": "b032d75fd6587339e6e3b80a9f3dd997e747f08e1898632d689d0aa2c3e650b5",
+    "statement_sha256": "5bcf5a00d5b0184a89ef3080f46a12a5061460a5f7395ca9092d12859ae6a6fd",
+    "proof_sha256": "6863ea6bd137c777d9abad0036af2d8deac8edd55ee9092d427acd31adad360b"
+  },
+  "WilsonExample.windSum": {
+    "path": "E2b/Decoder.lean",
+    "start": 76,
+    "proof_start": 76,
+    "end": 81,
+    "sha256": "d9c57ca6ffa4a346d813499cb25ef96d2eaf3c3f331313e07460d0407c886b4c",
+    "statement_sha256": "aeb956348c64ce46b5f80f6324700ec4c993e6605da51f73da9a6c40f72aeb80",
+    "proof_sha256": "1e5cb78aab79394ffd9c2f696c5e07a977b6e529d190f68ae2d99310f1a3fc26"
+  },
+  "WilsonExample.windSumBound": {
+    "path": "E2b/Decoder.lean",
+    "start": 83,
+    "proof_start": 84,
+    "end": 88,
+    "sha256": "ed8733898fc94a77edfbc6e208825d4bb0f3a265275b29f53d159cb64ff1b2e7",
+    "statement_sha256": "fc75631f29a91cee1243f31fa26086b499f5a1d2c1603c643058a738f56e4586",
+    "proof_sha256": "00fc14cdef7911e17c06dfc4b7ea21005960816adfdf82f84077d0f0ec3e7bfb"
+  },
+  "WilsonExample.zeroAction": {
+    "path": "E2b/Coordinates.lean",
+    "start": 72,
+    "proof_start": 74,
+    "end": 74,
+    "sha256": "1b123e3d5b2d4c1de0921df9fef18dd4ed16cedfe033238d8373ceaecc815f8b",
+    "statement_sha256": "a984307094623a1a3ca7945c195d04acd83de70eb69b68fa8bd239b134c2e460",
+    "proof_sha256": "150a28e434b4f731132dc68a490e8ccbefbb0c1c68460db551fd76e4db6a92b8"
+  },
+  "WilsonParent.analyticODEExclusion": {
+    "path": "E2b/Parent.lean",
+    "start": 204,
+    "proof_start": 207,
+    "end": 226,
+    "sha256": "522df5262d9a3b68d49eb8028160130f98edefc1364afed2d94a3ff80dde078e",
+    "statement_sha256": "d757acbc66f54077610d6a50161cbe7cf4c4b6150fd5d486f6355fb5be2da2f3",
+    "proof_sha256": "f123fd941c26d1586c5631da5854a6cc4aad7411dfdacabab1e2579b19e9d13c"
+  },
+  "WilsonParent.arithmeticMellinIdentity": {
+    "path": "E2b/Parent.lean",
+    "start": 147,
+    "proof_start": 149,
+    "end": 202,
+    "sha256": "a65fd15c6093577787257a2eb6023c00eac55db4c4f4ab76374b04dabccc7f82",
+    "statement_sha256": "cfff3b678f288475c517135bf8b0934f0f3127acf7385c879222428161da30a4",
+    "proof_sha256": "424d0037006d7ebd6204a187d5e51cf41c701576b64d992c723435d715cd4342"
+  },
+  "WilsonParent.logarithmicSquareRootRequiresRH": {
+    "path": "E2b/Parent.lean",
+    "start": 258,
+    "proof_start": 260,
+    "end": 268,
+    "sha256": "f16fd8dc729d7763b0ff80e017dfa457191ad861fb24f35366372c55354e3b69",
+    "statement_sha256": "769b62374404813203e6d5ab3d693efae0d368b2aade3bece90d46a603285f61",
+    "proof_sha256": "cb9389fd7da462cd819ed9f87d428db84fd253da1b892e057339b8639528472b"
+  },
+  "WilsonParent.mellinErrorAnalytic": {
+    "path": "E2b/Parent.lean",
+    "start": 121,
+    "proof_start": 122,
+    "end": 145,
+    "sha256": "457aa55ba6ada67b8c983f5c30c2f9406cc6b3d63bf72da0057ae24ff5afa438",
+    "statement_sha256": "c5f3a4358102c87e15720629f8b9542e3588596cf2f6cf2aeeae3f33dea5f297",
+    "proof_sha256": "f37913fb870f621bfff1c0909a72d4dad63338f6fafab0ea46d28b464c8e0f88"
+  },
+  "WilsonParent.regularizedEntire": {
+    "path": "E2b/Parent.lean",
+    "start": 62,
+    "proof_start": 62,
+    "end": 76,
+    "sha256": "f05de856e412688fdd7316f451b8d32e5b37b17152813c0295d757a92a1541bb",
+    "statement_sha256": "bd5a4ef4ba8a42051ece051ed0ed1fa4327e662f9d60faef6aed8fc7dbed952a",
+    "proof_sha256": "5c89ea175f33e90e01f237d3ef86f0bd0c311f9656364e72cc620917b267c2e0"
+  },
+  "WilsonParent.squareRootPsiRequiresRH": {
+    "path": "E2b/Parent.lean",
+    "start": 228,
+    "proof_start": 228,
+    "end": 256,
+    "sha256": "ffedcf247c9dcce9608a1747aa16783e3bee6d41038e0862787ede8d3f659acf",
+    "statement_sha256": "6c325899ac19d9f3aa0c95a208c157ec1d81d5ac20fa43ec32f7d0f44081504f",
+    "proof_sha256": "99b26aae773a6a269e7158860f95eba525d4aeb9df13f65de03f441beb5c7b30"
+  },
+  "WilsonParent.weightedTransferToPsi": {
+    "path": "E2b/Parent.lean",
+    "start": 270,
+    "proof_start": 273,
+    "end": 278,
+    "sha256": "128e44cbea08006f2e752e3aeeeb41ef7e4b36d28571dd2778bd76815c10d8ca",
+    "statement_sha256": "178bba4be4b7b61d68f7ff396daebe49801aef2343f43896f988dd4ecf0a4ab2",
+    "proof_sha256": "d4a0a0d38c34eb686008c4ba79328cacfda006749b575ad1241d366b64b79d26"
+  },
+  "WilsonParent.wilsonTransferNecessity": {
+    "path": "E2b/Parent.lean",
+    "start": 280,
+    "proof_start": 285,
+    "end": 292,
+    "sha256": "b1251ac94b2a248cedc29caa3cacfdc6679c2623a4f5f0499262662e3cdc3ded",
+    "statement_sha256": "c6c9026d2c428749eeec08d996b24e84412dd56bb510bd763143104aa7986016",
+    "proof_sha256": "426e37d613960a693cf8b0ade38075149cdb6f7b4cbe242c82a7cb014c4925b7"
+  },
+  "WilsonParent.zeroExclusionIffRH": {
+    "path": "E2b/Parent.lean",
+    "start": 78,
+    "proof_start": 79,
+    "end": 119,
+    "sha256": "1573aa73bcf09fba37fd2e251be72cd3fe0eb886f39338ab3d1b9bd19513214b",
+    "statement_sha256": "d0c24b1d070400914690ecc77a3205f18450b8c99488304158e9524b2d6e1747",
+    "proof_sha256": "cfce8867179f4a60f8998518e9442fa12d6db345755721aa2123cc4dadda19c5"
+  },
+  "WilsonSquare.first_negative_sample": {
+    "path": "Research/Square.lean",
+    "start": 103,
+    "proof_start": 104,
+    "end": 112,
+    "sha256": "11e634d7dafd20cac97de5a4009c001ffccb5b5962d14909f606e002389ea56b",
+    "statement_sha256": "ea4d99a78fafe16cf00dfc90947024c8f8e60cf052ecd000cb4ae6df22a6e631",
+    "proof_sha256": "8e87dab5f6a11f695e6324cb9d9f6b0ebaf5431fd06f0b372a2ce4dafe65a540"
+  },
+  "WilsonSquare.frame_power": {
+    "path": "Research/Square.lean",
+    "start": 44,
+    "proof_start": 45,
+    "end": 48,
+    "sha256": "37f4f6e8082717fd8e4b40d58ae4cd0de74fc99a8f3c58ab828e4b6465f53235",
+    "statement_sha256": "c17b325c63e1fea88bfed19a681369afc6594f422cac4501991d8f899e2124b8",
+    "proof_sha256": "4637f1bd692894cf43589ac2a8e31cb5718144d82bd94703e97b6b320bfa21ac"
+  },
+  "WilsonSquare.gibbs_calibration": {
+    "path": "Research/Square.lean",
+    "start": 72,
+    "proof_start": 75,
+    "end": 84,
+    "sha256": "0c47372a755806bbb841cce6f3101d66266e5e3bbbe4c92f2c0b2f29d8d13cf8",
+    "statement_sha256": "d35fde3776bc6b46fc25b9633e2a21f60cfa99cd36d2f9ba280054e43d2521f6",
+    "proof_sha256": "967c9436a97ffa5a501de62d404aa7ff434eb5e4e14ab6400ddffe504f9fecb0"
+  },
+  "WilsonSquare.gibbs_weights": {
+    "path": "Research/Square.lean",
+    "start": 56,
+    "proof_start": 57,
+    "end": 61,
+    "sha256": "23b7e8d9d2fa06618ee0261fe83ae47b42fe76fa0244509dab155159771849ec",
+    "statement_sha256": "88ee80b197d920a578d191832edc7e5493c86d1de6dd21eee373c5de1ccc77da",
+    "proof_sha256": "d4141dd76e938e1f91e08a8573e782799087fbe6893ac467171411fda9ef5f3b"
+  },
+  "WilsonSquare.phase_re_positive": {
+    "path": "Research/Square.lean",
+    "start": 63,
+    "proof_start": 63,
+    "end": 67,
+    "sha256": "13285eb89e7a91418c2b6b48dd471b5900e2bc94b1940fadd246ce0a1430839c",
+    "statement_sha256": "b0e69b8137124db6cc990c4976235827545645090293f1f8e7929fc4b1ea6a9c",
+    "proof_sha256": "e2397f55edb33bd36552eb8281c1e45623453394a4f4e11219ac2877e92bb771"
+  },
+  "WilsonSquare.real_phase_pairs": {
+    "path": "Research/Square.lean",
+    "start": 87,
+    "proof_start": 87,
+    "end": 100,
+    "sha256": "cd47ea336deac3bfb62257721df5d0826a9f8aaf17d06ae700ab7d6ae6ae9210",
+    "statement_sha256": "e179d608c70c3c144f51dbfef444f418425781b818786e3195f709566c97389e",
+    "proof_sha256": "fc824cd05c75b1c5f6846735e64e1aa8701d423e29dfe3b77a2b7aa9de9b0db9"
+  },
+  "WilsonSquare.square_frame": {
+    "path": "Research/Square.lean",
+    "start": 38,
+    "proof_start": 40,
+    "end": 41,
+    "sha256": "ad5ced032aeabc68b637e8a1a4f7c9e8ffb37f6c909ec5d01c8e255726aeea25",
+    "statement_sha256": "06879782be17bca64a6e6be92f4b7c9b62e7e3c19e14f39b3921b798be985b26",
+    "proof_sha256": "a859ade41fcb344bc6ac136c67e422442171fc13af7cbe59c603eac0a52bfe42"
+  },
+  "WilsonSquare.trace_frame": {
+    "path": "Research/Square.lean",
+    "start": 51,
+    "proof_start": 52,
+    "end": 53,
+    "sha256": "20b8cc146effe6f8afc55c1a7689e53462595bc9689730f8fe69d9d426129862",
+    "statement_sha256": "ef8e988d042a7d67c1323a6fbe4ef79a1c05949dcf6bff28491cf7a1352b5b0a",
+    "proof_sha256": "13e3e2ea9391d3ab5761ac0525602b91f9d18cdb050622957c5e7efdf3d1878d"
+  },
+  "WilsonStrip.cellWidthBound": {
+    "path": "Research/Strip.lean",
+    "start": 151,
+    "proof_start": 152,
+    "end": 162,
+    "sha256": "d52a040cdb305687d0b595f934fbca5b2bfd6d604e901db192585db709601e51",
+    "statement_sha256": "8f95dd69ade7f9e5d8e7f20a1d60a39d198c42eeb407dfdcfafca0e3e364d7cf",
+    "proof_sha256": "8b15d564f5d1c705e5de416f3c7f7c291e77c935016cdbaf4d3536df34b81d25"
+  },
+  "WilsonStrip.centredImage": {
+    "path": "Research/Strip.lean",
+    "start": 72,
+    "proof_start": 72,
+    "end": 74,
+    "sha256": "710a248ffbd89e640dd5875056494df90670cf9a8cd760b3e721af459e45989c",
+    "statement_sha256": "3ca07af984d51b13dd27b261217f146584c5b7be309482a3c1a0a298e60ce5ef",
+    "proof_sha256": "f95b0a15a68c69f056385e1a33e49dd1c1797c13c074698e6d1b9c9f3692afb0"
+  },
+  "WilsonStrip.centredInverse": {
+    "path": "Research/Strip.lean",
+    "start": 76,
+    "proof_start": 77,
+    "end": 79,
+    "sha256": "cdf055b31be34bb3e62034f9b6995b3b0d4ed77fd7fd3e05ed1bdf7b18f1adda",
+    "statement_sha256": "319de165f3e29bc13a6aa45ad9223806d70ad5e525b883664a2cb703077dba94",
+    "proof_sha256": "f725f514629c9cdf8dc146d048fdab3c73606dbe5aca3969fee127e9eb525483"
+  },
+  "WilsonStrip.constantKernel": {
+    "path": "Research/Strip.lean",
+    "start": 81,
+    "proof_start": 81,
+    "end": 82,
+    "sha256": "0c43aeaa507c5f4002e9af9b9cd733183745647b3e9f8d29b22fbc486c0b26da",
+    "statement_sha256": "ea50cc2c67d94bd35bccad5a4e62330258987ee91da9486b9342b985b4baa006",
+    "proof_sha256": "fd1a61cf861fbc4f0beb75232672f58cf1652c3d70f955de953e933b6c763dd4"
+  },
+  "WilsonStrip.distinctIndicatorMeans": {
+    "path": "Research/Strip.lean",
+    "start": 84,
+    "proof_start": 85,
+    "end": 86,
+    "sha256": "95a7937f3558d846addca8541ff64dc0bc1d74556284eec649a2d5edfe4f7f8d",
+    "statement_sha256": "89b2864a73fa0d9cf9cc0f468b273a898bf2d2567a1f8c122dd15715c1beee87",
+    "proof_sha256": "a1bfc0414dcf53231e91186c4ee59d1bed2c09ccd783af6c8bfe65d503f3dd09"
+  },
+  "WilsonStrip.exteriorMomentSplit": {
+    "path": "Research/Strip.lean",
+    "start": 128,
+    "proof_start": 130,
+    "end": 136,
+    "sha256": "22e0d4455d63be1845c46234629201747d9820fcb5509c06e95ff866e291e39b",
+    "statement_sha256": "418e65ee1bbac113b3f9f875e208f33ccf9832b7fbb33ed6f8953430b2190738",
+    "proof_sha256": "bd99d6cb1448044d145b5d57f4f0863b1e110a7660209917d3dcacdf8834f2b3"
+  },
+  "WilsonStrip.fibreRecovery": {
+    "path": "Research/Strip.lean",
+    "start": 61,
+    "proof_start": 62,
+    "end": 63,
+    "sha256": "a63e8caf9fbb0744c8e41d53b01e911edf90c19a7458ba304b78d1accf8172f7",
+    "statement_sha256": "9fe5d5e865cee189db72b460f8308ce0ad408d5de1511cede7731cb8b568ac81",
+    "proof_sha256": "51c5740428a46ee29615099369bbb52845ba44fa51a8702f058ac52286c0803a"
+  },
+  "WilsonStrip.interiorNormBound": {
+    "path": "Research/Strip.lean",
+    "start": 138,
+    "proof_start": 139,
+    "end": 148,
+    "sha256": "dc8cda274554b04ba1c437341fc4e06fc08c24a1b04797334ec0313f574db0a8",
+    "statement_sha256": "8499511630505a5d53d8760c60254d44dce3ee5bb15bf4cfbf1d43ef580e1475",
+    "proof_sha256": "bd0b8da77506dc87f70cda9fb7dbd01f0f63dea6119f58f1b4281e599f39a2a6"
+  },
+  "WilsonStrip.poissonCompatibility": {
+    "path": "Research/Strip.lean",
+    "start": 89,
+    "proof_start": 90,
+    "end": 99,
+    "sha256": "b66f4f0a64edbd82362f96004540e3ade675febe3f6231abf1a4fd513a41204f",
+    "statement_sha256": "267dd4e50c6fbd8d58d710365fcc99872a52e0ae8e1aacea7c1827674951a101",
+    "proof_sha256": "fa28515805be765dd3fd230a1128d85ec555579f62c3de35889cc97e4aaea4f6"
+  },
+  "WilsonStrip.rootedTrace": {
+    "path": "Research/Strip.lean",
+    "start": 177,
+    "proof_start": 179,
+    "end": 180,
+    "sha256": "997546ad95e3f423d02dba0d4b958e120d8604a41ae2f46c3984d2dab6572c07",
+    "statement_sha256": "82719da78871bc015439c148ca269a45bba48281316962399c7c00d7b0a6d492",
+    "proof_sha256": "93fd13b5b12b59e8ec79464d4838d5b3e5931437228ed27e87f830d3af8e5804"
+  },
+  "WilsonStrip.sameFieldFinite": {
+    "path": "Research/Strip.lean",
+    "start": 105,
+    "proof_start": 108,
+    "end": 110,
+    "sha256": "d7abb9a7d797052d0e9ff50b4d5cee50a7617e6820354a89d19b1d0839af95b0",
+    "statement_sha256": "dbd2a0bdba2a8c34ec69051c1672228d17f46131cacfc649737c7ba0e27c7712",
+    "proof_sha256": "83358cb97172ab05738d5cfe0b19083bad3bff28dd627725a5cc97ccaa4237ff"
+  },
+  "WilsonStrip.stripCounts": {
+    "path": "Research/Strip.lean",
+    "start": 47,
+    "proof_start": 50,
+    "end": 52,
+    "sha256": "1645345111d64e635693f40ba85cebfbcea9655e3386fed8c340c2ea8aac9a9a",
+    "statement_sha256": "574c12049d6279c629dd9c4456773e612d5505394c164293ddda3f80e38c6c51",
+    "proof_sha256": "3faebd497a6a25fa0aa48f4ba354d73e53e02eeba996e93244c6c17ac3f23c7f"
+  },
+  "WilsonStrip.transitionGauge": {
+    "path": "Research/Strip.lean",
+    "start": 116,
+    "proof_start": 121,
+    "end": 126,
+    "sha256": "b60765200d3fd402656a6cd4f97956b15799620d53ddb5032ffc5df02af5809b",
+    "statement_sha256": "dfb051e0162848c8e71e6b8ac9fde3da3c287e0aedb1ef357e6d39f93197dc3f",
+    "proof_sha256": "f614ce66ed16c37cbfe5c7bc75292e4ee0bf387d20a9c8563cd890b639ca35a4"
+  },
+  "WilsonStrip.transitionPowers": {
+    "path": "Research/Strip.lean",
+    "start": 170,
+    "proof_start": 172,
+    "end": 175,
+    "sha256": "6997a87551e3867438f53eb190f62cc8d9af7a9757ca73ced72851db20b20f0d",
+    "statement_sha256": "4ec1ba0b28ce5ed103a1a84f8f785322d70393d5c676fa5297c5aa02e0dce944",
+    "proof_sha256": "6808bddd87919f7fdc2e74ed35cd4ed450e3365ea58b57faa8e60be017c245eb"
+  },
+  "WilsonTracking.arithmetic_envelope": {
+    "path": "Research/Tracking.lean",
+    "start": 312,
+    "proof_start": 314,
+    "end": 339,
+    "sha256": "e27c819939abf2a1194968bb77707b7b6ff41f912bca67a51996de772ccdbaee",
+    "statement_sha256": "b9cece8d400a25c82aac801e2434d66b7abe36481cfaca6a5ac66e9999f174a5",
+    "proof_sha256": "b377c8c1d7131bdc219c3efbceb8ed94d000a34a79ba0f00aac698bf5e2e3001"
+  },
+  "WilsonTracking.arithmetic_tracks": {
+    "path": "Research/Tracking.lean",
+    "start": 351,
+    "proof_start": 351,
+    "end": 361,
+    "sha256": "e46f65968630576070db5b4cc200aeae037e03897a2d78d3fdd97569d663acd8",
+    "statement_sha256": "96cdc9ae1672231ab0f6c3563e4389c589e569dec4f3bf0618f40eb5f44a4326",
+    "proof_sha256": "61ecc186bd51255dd90a9bc0244e2192b005de2967f61390da267f01cd6afda8"
+  },
+  "WilsonTracking.center_holonomy": {
+    "path": "Research/Tracking.lean",
+    "start": 401,
+    "proof_start": 401,
+    "end": 403,
+    "sha256": "32e0b7d1cfe9d1fe05a0d63a0b5404678851f8bbe51bcc0f8caf7f301f2afa0e",
+    "statement_sha256": "3c820a37b83293a464c3a28b11c6ab75a97a84537949db75fb180ae3bdcf5bdb",
+    "proof_sha256": "69a5ac704c319f14fad492c3fb28fe09f20ac5c07fa37c764b3331bdd4d83261"
+  },
+  "WilsonTracking.close_symmetric": {
+    "path": "Research/Tracking.lean",
+    "start": 363,
+    "proof_start": 363,
+    "end": 365,
+    "sha256": "af8c81bc568d43256f7ed990936df764f759a4071ddb91654f3939da3bd6246f",
+    "statement_sha256": "b0edd7190de7d3f5a393dad39b731d85423944ddfa091dd03dbb1a6ed34793d1",
+    "proof_sha256": "8a4e1bb1f94ad0fa58b52a7a851fd6b32b2e5ee106cf2683b5416dda39bb49bd"
+  },
+  "WilsonTracking.close_transitive": {
+    "path": "Research/Tracking.lean",
+    "start": 367,
+    "proof_start": 367,
+    "end": 371,
+    "sha256": "a324f84b5c2c035d2b618e276ce027924779ef62b18466a5a057590329c722a1",
+    "statement_sha256": "828c35369be7ad2b8c84c9c286abff668075f6279cea417d9c98d36b9f98658c",
+    "proof_sha256": "63369d6ac4b6d60a2e4a36aa1f3e8dc92a8626df9e748d3d0f8339a143ecc529"
+  },
+  "WilsonTracking.defect_probability": {
+    "path": "Research/Tracking.lean",
+    "start": 73,
+    "proof_start": 74,
+    "end": 79,
+    "sha256": "3786cab5ced88c15101e4a0beddb2458593ac36b71a4b89e6e522270155b22c4",
+    "statement_sha256": "4ff8a20ec4200e8a6f5745516f91c4947fcfe13b4e78094edd3ac528c616ad8f",
+    "proof_sha256": "1edf709edc6c4015e197e8fa3f9371a97abf1dcf5880ad6c205d9b7275c55b11"
+  },
+  "WilsonTracking.expected_tally": {
+    "path": "Research/Tracking.lean",
+    "start": 522,
+    "proof_start": 522,
+    "end": 547,
+    "sha256": "6695095415249024bb4665b56403d3f73851bebab1788f518c7be56d79e0bae4",
+    "statement_sha256": "3298d9f1dd539375efc9263aa44eab28a0bfea59b9b687d1e79ba21b542dce4b",
+    "proof_sha256": "66869bfca47cd9437065464fd3f4e9419c0f4bfea3794a2933421cd9202d4603"
+  },
+  "WilsonTracking.explicit_tracking": {
+    "path": "Research/Tracking.lean",
+    "start": 213,
+    "proof_start": 214,
+    "end": 218,
+    "sha256": "0b64b391fa822f6adc7ddf1120d6ba80008303360c35084519fd04e10cc7c396",
+    "statement_sha256": "32bedcb909ec58f47b20cfd5971d540d4180dbf53e42de6d767e14635602af01",
+    "proof_sha256": "3f217eb96beb52ba5a6acb516a0bb848cb6a1b7f6506f419af6ae8b657f7de83"
+  },
+  "WilsonTracking.field_tracks": {
+    "path": "Research/Tracking.lean",
+    "start": 344,
+    "proof_start": 344,
+    "end": 349,
+    "sha256": "b06a9a71e81639872cb5064bd31d152a195f34610a64329ec2da3ffe329e9381",
+    "statement_sha256": "53656616749861f8e171d3d8137c400efef28d44b4c344fa3d51fad666bbaeac",
+    "proof_sha256": "06b074717824041ab7a15f74f7170132da8c3be8e0defeb1230a8f297af6c171"
+  },
+  "WilsonTracking.finite_flips_track": {
+    "path": "Research/Tracking.lean",
+    "start": 423,
+    "proof_start": 424,
+    "end": 459,
+    "sha256": "76d4597fdeb24dfcdf2ebc7d0e0b19f4216e1b0e474e5e9838883577ab25a6c5",
+    "statement_sha256": "f1bf3c0c4922e305d4e441418790bebf3917b5238b6840995b75e481111a6b2c",
+    "proof_sha256": "d53d94a1b0cda3bcf6ade2defab63d0f75c72265da15f78c52cc975eaa815e1c"
+  },
+  "WilsonTracking.first_cutoff": {
+    "path": "Research/Tracking.lean",
+    "start": 471,
+    "proof_start": 471,
+    "end": 475,
+    "sha256": "fa4371fa43ee12fa8b5fcfd7510536d6e5aefc1cc342e3f6af7697815e9d31f5",
+    "statement_sha256": "dbf0728042674f24b0df62411775733e3613b3367c81b5adc789b817dcb07723",
+    "proof_sha256": "2bf2c7b74f1e085d327fd02d31969e8f1d1d7b0f994899a88211ad655aec56db"
+  },
+  "WilsonTracking.holonomy_SU2": {
+    "path": "Research/Tracking.lean",
+    "start": 383,
+    "proof_start": 384,
+    "end": 393,
+    "sha256": "a6427feef3e503fdb6f733c04585ce7d589a7ec7f65a8dc8da0befa65f79d3ea",
+    "statement_sha256": "774a529766bbfad695f41d2677b121aeeb268a1614f84615f2c3b88d7e361b22",
+    "proof_sha256": "1e30e25bd30c536f27226dfca50fbe9d2adcc6eba64238b529497e63649c2f8c"
+  },
+  "WilsonTracking.imaginary_step": {
+    "path": "Research/Tracking.lean",
+    "start": 96,
+    "proof_start": 97,
+    "end": 101,
+    "sha256": "1cc28793ca484f23b07910cf57995bf6b0a6b9b9a7e3af757d82297ec0bdac86",
+    "statement_sha256": "9a9c104fb0f1939949e9ea41223f8b91c07b61da59f4f38370bd36d0607887b2",
+    "proof_sha256": "ebaf064efaf39fd6d4f25e52d6753b32be87c3fad6c24b40c84e9912ce102826"
+  },
+  "WilsonTracking.marginal_probability": {
+    "path": "Research/Tracking.lean",
+    "start": 504,
+    "proof_start": 505,
+    "end": 520,
+    "sha256": "4b652bbb5cc68a26a642e45eba70f59a960ada172cecec34e1bfd76bc5da5ed9",
+    "statement_sha256": "4ca39045751a6ad7a889940daffa98953e6bcba8b70603572e8737f89a19a166",
+    "proof_sha256": "db30dd77d1cb4182981d67b92e108496cd54da3312558b51d5bbed8d53eb6b8e"
+  },
+  "WilsonTracking.matrix_mixture": {
+    "path": "Research/Tracking.lean",
+    "start": 405,
+    "proof_start": 407,
+    "end": 409,
+    "sha256": "5282312a7461b16eade29e6fde1170aa767ba04af0271c3667ec4483b73c57dd",
+    "statement_sha256": "10ec9dfb271242504cb5370cdc58641aef315ee104f71baba36dbd2228909b36",
+    "proof_sha256": "9ba19e73b41e1ce202ec8eebb14982054954184cf5175af1524e2e3247dc7d72"
+  },
+  "WilsonTracking.mixture_difference": {
+    "path": "Research/Tracking.lean",
+    "start": 81,
+    "proof_start": 82,
+    "end": 87,
+    "sha256": "a8d2125c6dda289cbaa24ef75dd3d1e4c86605fe5c5a97d3eb6a5191210a3519",
+    "statement_sha256": "fe5b5d229c96e3f46d6bc87b3ae1b8b9548718cbd2973508576f8988dfaaffe5",
+    "proof_sha256": "7d78a4ea09edb861cefc8c86a1613516871d823b511817a8c824a50055c10035"
+  },
+  "WilsonTracking.phase_unit": {
+    "path": "Research/Tracking.lean",
+    "start": 63,
+    "proof_start": 63,
+    "end": 71,
+    "sha256": "6d196b135cd59e3512d202f5161a7fa773cb8b5c190e6007c8d7ff7e2f9f51eb",
+    "statement_sha256": "e140309feb1533419006e2531a0efd3f136052e90a6c55a6f2a5b446c4b3bf0e",
+    "proof_sha256": "d926778af9c3df3bccace5dc7977c7c669dff9a103aaf2f8c39d5f0d6e3d4816"
+  },
+  "WilsonTracking.prescribed_phases_tracking": {
+    "path": "Research/Tracking.lean",
+    "start": 559,
+    "proof_start": 564,
+    "end": 620,
+    "sha256": "8d873f3c3d54c4106e23b7fdcdce908fd327d317ae7f9ea44243a733a30ce4a6",
+    "statement_sha256": "301e0129225682cd7d0fec0e841a25bf80a407a7df122fe5f1c4f0d1446211b4",
+    "proof_sha256": "cc3e38d02f800abf512fd3efc4c90296f223d2b0b8b4fcb8a014b2f67c7eb37e"
+  },
+  "WilsonTracking.realized_rh_iff": {
+    "path": "Research/Tracking.lean",
+    "start": 553,
+    "proof_start": 554,
+    "end": 555,
+    "sha256": "a1b4dc662a38e37ab704753e6716f055a3452f9fd90c63c2395d8c19d591460a",
+    "statement_sha256": "b68a53c323cdd867fa9ad78889eeb0101de99540629b5625daf8c96bc6cbd4ac",
+    "proof_sha256": "1aba41d482e2c1c443c3cf31f5c53d972a738bd947d9881a38baf4e117e90b36"
+  },
+  "WilsonTracking.realized_tracking": {
+    "path": "Research/Tracking.lean",
+    "start": 549,
+    "proof_start": 550,
+    "end": 551,
+    "sha256": "49e9a7de6af1827b8f9dc32e3a8a3a8a2927e26527646af963ac9f9f58f8624a",
+    "statement_sha256": "45a774d0c6ecc33c033feea44e920d72fbc8a6d43f99a9aaf5fbbdaf86bc1c85",
+    "proof_sha256": "6066f5319edea22d31fecebc2ae35314c50b6379d16cf4ee0e6cfa8e384bd18a"
+  },
+  "WilsonTracking.rh_iff_field_centered": {
+    "path": "Research/Tracking.lean",
+    "start": 373,
+    "proof_start": 375,
+    "end": 378,
+    "sha256": "e2335bd2e118fccb2ebef68c0c84ce08a04c37b9762f1289c25da7e6db38c6d1",
+    "statement_sha256": "794c58ed5598918e703969c8efd3dea2666a9778600368c179be6b0e8f790878",
+    "proof_sha256": "adf3b946f0c30454365fc994966c5efcdc286c26b1332e15a08d613f25bb0e76"
+  },
+  "WilsonTracking.row_magnitude": {
+    "path": "Research/Tracking.lean",
+    "start": 133,
+    "proof_start": 134,
+    "end": 137,
+    "sha256": "3fdd89b63f58ec4070cb4b2508f56e5adc5eb59e3a7bbf9a037cd3c2f7390f10",
+    "statement_sha256": "ba9aec39c0bba41c9593e142404d631ed7cae90f1415c4ef1ed2e7a83d63eb91",
+    "proof_sha256": "8c39d5a5307c7f14355e1621201b006c541ec59016313e3adeeee929daf57f65"
+  },
+  "WilsonTracking.row_telescope": {
+    "path": "Research/Tracking.lean",
+    "start": 117,
+    "proof_start": 118,
+    "end": 131,
+    "sha256": "ddef8b209207e2e4e980c1c2850474a57cf949f043907c7ef263464824b505fa",
+    "statement_sha256": "d6b7eb2f4fc9079252ea08c1b8869a63e8e7bf8e788dce9a22e38fd34dcb4962",
+    "proof_sha256": "6fb405f6b14f210875bfe5194bb42639a2a100c272d93868ee3f80170b66679a"
+  },
+  "WilsonTracking.row_tracking": {
+    "path": "Research/Tracking.lean",
+    "start": 139,
+    "proof_start": 140,
+    "end": 158,
+    "sha256": "bbb87d57628fce8e4765272727e955813ddd498b19a79972f80ab8b77b9f454d",
+    "statement_sha256": "0e60563db96e28def12574de06bde3aebe7c9c2ac9bd9de056a00bb14711b410",
+    "proof_sha256": "a35f26a94b9fa93a34809724cc75646e9cff927a7787cd4982c544d5f2f3b7e4"
+  },
+  "WilsonTracking.sample_rh_almost_surely": {
+    "path": "Research/Tracking.lean",
+    "start": 477,
+    "proof_start": 481,
+    "end": 492,
+    "sha256": "456aaa1308f63d393a77af29bf8857666c76312a3039d77cdb58428b1258a7f8",
+    "statement_sha256": "398f5ba1b8dc23297d8aa9806137fbf58bc12fcace113c51d9ce873080eb632e",
+    "proof_sha256": "6b73c021ce9546b1e76d141d1d57415bf754305db2d7260b7bac3474ff4f0d6f"
+  },
+  "WilsonTracking.sample_tracks_almost_surely": {
+    "path": "Research/Tracking.lean",
+    "start": 461,
+    "proof_start": 464,
+    "end": 469,
+    "sha256": "c2bb14a9d61035a79a010d6d55c45994bdbfb0b0a0af9e184ff9958e696adf5f",
+    "statement_sha256": "bda513541ce6356e54e015972f4f368f6cb2c5c1613cb9cf749058172bd50bf1",
+    "proof_sha256": "4b51029d05953364ae66439679539dabe9f0f2bfcffbf3008248ddb64e35167c"
+  },
+  "WilsonTracking.trace_winding": {
+    "path": "Research/Tracking.lean",
+    "start": 395,
+    "proof_start": 396,
+    "end": 399,
+    "sha256": "c37aec5989ee55f35cc4807d97a9db86142d0699165f45b55698d0c34a152887",
+    "statement_sha256": "74f8dc48e50ced8e57feda48e1b9a26069fd2f207b40c36802619d5239ac8cdf",
+    "proof_sha256": "3f905fbf29e7149fe4a7e9580a0b02489238ad14b44ed7f511cbc4a5e8aa56c3"
+  },
+  "WilsonTracking.uniform_tracking": {
+    "path": "Research/Tracking.lean",
+    "start": 189,
+    "proof_start": 190,
+    "end": 211,
+    "sha256": "66f8413700cff1edb9d70aebc23e488ff85753ca997d6d228236b781a1812985",
+    "statement_sha256": "c1e6e0e27ce77f937baa49217774eb81c44c8c1d8130cc75c7ddb9f8bb713c9f",
+    "proof_sha256": "b43a905f50a10939152eecef2c8d0449690f9ac8e03e9bbf86ddf1ea75718b7a"
+  },
+  "WilsonTracking.winding_loss": {
+    "path": "Research/Tracking.lean",
+    "start": 239,
+    "proof_start": 241,
+    "end": 257,
+    "sha256": "120104231fff8b0496bff25e88e13205921d22d72aa39350faf9ad6973e15356",
+    "statement_sha256": "81bbe34d24d551c4ae575ac791ea75b98054dc6ab62bf3678f869d22c97932a5",
+    "proof_sha256": "ba304ab436dfbc48965758c4aa04af15007876286708f30863fbb422f34288db"
+  },
+  "WilsonWindows.centered_window_rate": {
+    "path": "Research/Windows.lean",
+    "start": 89,
+    "proof_start": 92,
+    "end": 105,
+    "sha256": "63a3958e2bc9b0fe7bec4ba2bdb302f408213572e74ce18dfd777076ecd2d78e",
+    "statement_sha256": "814e4e7df3661955c62e621d09421e3e18a7792059262efe1a3f6db28cc16a3c",
+    "proof_sha256": "5ff87769f9a5dd4ff9baeb6da069117e5f0961734ebd552d28fdfdd9b65d6c75"
+  },
+  "WilsonWindows.field_deficit_tends_to_infinity": {
+    "path": "Research/Windows.lean",
+    "start": 199,
+    "proof_start": 200,
+    "end": 216,
+    "sha256": "28e5b458d16de372ac38117c60c33b13b4171c2d68142e55022a4bcd76ccc556",
+    "statement_sha256": "44b69c56bfde521412735430946a2840eb7c5484da4641ee039f55885c2b3fd1",
+    "proof_sha256": "0b4340e0bc823f0c38710655461b76864911d4022d9d75b8a1c21b068fa14226"
+  },
+  "WilsonWindows.prime_two_row": {
+    "path": "Research/Windows.lean",
+    "start": 131,
+    "proof_start": 131,
+    "end": 152,
+    "sha256": "df66a9bd79ec4d4cc071bb05be48612c05b53caa523a3406bd6fbdac4b58b47e",
+    "statement_sha256": "ae27e165fd3ad75df3feaf5052eebb53dd9654fbde0cc309fa3e4bc20cc8c8f2",
+    "proof_sha256": "17bc6716716248b96908b8accc715a8417d321f33585d216ba9984f89230706e"
+  },
+  "WilsonWindows.rational_prime_two_lower": {
+    "path": "Research/Windows.lean",
+    "start": 155,
+    "proof_start": 156,
+    "end": 184,
+    "sha256": "4e48699463169f4cf572532504d0adcb002f225bf4f860d6dcdbf1d42a61eb13",
+    "statement_sha256": "a7ae388a15665852a8e3a9010b70732b74bb6f05c0744c751b677a1050e72aa5",
+    "proof_sha256": "e82a3029c7801ea2654d0a8579c9cd846a9c37f56a79e077bf8dd5d0fd61b911"
+  },
+  "WilsonWindows.reconciliation_band": {
+    "path": "Research/Windows.lean",
+    "start": 187,
+    "proof_start": 189,
+    "end": 197,
+    "sha256": "4b1e00727bfdf9f4a231af1cf73ac92f7a5c0e450493841a49a78731bdfd5f47",
+    "statement_sha256": "613baf65ed1833e8b0d5e8a9033968958c859cd9d88d18b763f2cd0f861913bf",
+    "proof_sha256": "203d1db2f9f661f590c1b6fb570652e873e660c0deef7bcd6ddabe3824beab2a"
+  },
+  "WilsonWindows.rh_window_law": {
+    "path": "Research/Windows.lean",
+    "start": 108,
+    "proof_start": 111,
+    "end": 121,
+    "sha256": "52f2c1cc637d92f04588d158e101c818df5e38baf35475b72c55815b4f304664",
+    "statement_sha256": "a823f3f1266e605bdf9fdb7c77c5ad9bf23e1d1c020c59b76d11a5f7c22dc37f",
+    "proof_sha256": "4da8b378fa0e2767902e987bda11f088c9166e4f52ffdbcbd6b44cc6eee10b36"
+  },
+  "WilsonWindows.window_relative_bound": {
+    "path": "Research/Windows.lean",
+    "start": 53,
+    "proof_start": 57,
+    "end": 86,
+    "sha256": "cd2a183bad3f300029f440ab86b94abaa78c16b027b82e50f630a2aeb352140f",
+    "statement_sha256": "9a7cabaae36e45195762a6cf907ab26fd5ed4c2c64f8c39e967880889720d7d0",
+    "proof_sha256": "d1a868d03c9782848ea3e05464b248d8efb7deca3417adfcabd118a8e4099036"
+  },
+  "WilsonWindows.window_tracking": {
+    "path": "Research/Windows.lean",
+    "start": 38,
+    "proof_start": 40,
+    "end": 44,
+    "sha256": "884a4675f5c32d8b33837fa3c0be2232f0c4b8a980884905fe86aad7a4654b08",
+    "statement_sha256": "8f20d8c54808d1fb97a098df9c4b05139d9cab139ec4a2769f105a20a9ee0ca2",
+    "proof_sha256": "12a974bf7c4733793bfcdef0d081c296ead97aa1f86f92f84751e780c8e6dd2b"
+  },
+  "WilsonWindows.window_tracking_lt_one": {
+    "path": "Research/Windows.lean",
+    "start": 46,
+    "proof_start": 47,
+    "end": 50,
+    "sha256": "1f467439dca42dad35df4250cc3a1ca4716f83b07ec31149d2686bb7e128e721",
+    "statement_sha256": "3afc1df347da367db6efb233e14aa0f8a4fbfb6372e4b2661ce09cd0ed6ba208",
+    "proof_sha256": "e75277907e75cb34723b2ba43f4f79acd71e28612cab5b67364495c87484707f"
+  },
+  "WilsonWindows.worked_window": {
+    "path": "Research/Windows.lean",
+    "start": 238,
+    "proof_start": 241,
+    "end": 251,
+    "sha256": "ae67cf86d04fe2ff2ddd0de45e0085dbd9d6a76a62f514d16a2dd463a166af99",
+    "statement_sha256": "1143a9ceab51cf6d415546622a78a18375593658acb9e40905065b0df8be57ed",
+    "proof_sha256": "17d9fe8e9e716f0b402a80f8978a1d431f6093ca6b596b7b3ea3fc5142106b31"
+  }
+}
