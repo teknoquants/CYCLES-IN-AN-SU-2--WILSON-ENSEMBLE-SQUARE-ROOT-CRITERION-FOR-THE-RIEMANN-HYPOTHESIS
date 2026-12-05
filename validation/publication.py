@@ -1,4 +1,4 @@
-# Citation: Roger Cooperman and A.E. Petrunina V.V. (2026). Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis. XISOSIS, Vienna. GitHub [GITHUB PLACEHOLDER]. DOI [DOI PLACEHOLDER].
+# Citation: Roger Cooperman and A.E. Petrunina V.V. (2026). Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis. XISOSIS, Vienna. GitHub https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS. DOI https://doi.org/10.5281/zenodo.24872028.
 #
 # Work: Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis
 #
@@ -52,7 +52,7 @@ def publication():
                 "THE SOFTWARE IS PROVIDED" in s and required in s and title in s, f"Licence citation missing in {path}")
     for path in [*ROOT.glob("README.md"),*ROOT.glob("*/README.md")]:
         s=path.read_text()
-        require(all(t in s for t in (title,"[DOI PLACEHOLDER]","[GITHUB PLACEHOLDER]")),f"Incomplete citation in {path}")
+        require(all(t in s for t in (title,"https://doi.org/10.5281/zenodo.24872028","https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS")),f"Incomplete citation in {path}")
     require(title in (ROOT/"CITATION.cff").read_text(),"Title in CITATION.cff")
     index=json.loads((ROOT/"records/proof-index.json").read_text())
     mapping=json.loads((ROOT/"records/result-map.json").read_text())
@@ -108,7 +108,7 @@ def publication():
                     require(bare in fragment,f"Incorrect appendix destination for {name} on page {n}")
                 total_links+=len(source_links)
             if n in (1,90):
-                require('[GITHUB PLACEHOLDER]' in txt and '[DOI PLACEHOLDER]' in txt,"Repository placeholders")
+                require('https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS' in txt.replace('\n','') and 'https://doi.org/10.5281/zenodo.24872028' in txt.replace('\n',''),"Repository identifiers")
         require('Licence. MIT License.' in doc[-1].get_text(),"Missing authors’ licence citation on final page")
     print(f"91 black pages, {len(mapping)} numbered results, {total_links} exact clickable source references, {len(paths)} licensed scripts and three matching PDF attachments.")
 

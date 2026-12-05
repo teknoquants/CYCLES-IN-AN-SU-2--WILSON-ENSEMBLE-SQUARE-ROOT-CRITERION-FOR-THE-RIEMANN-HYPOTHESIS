@@ -12,7 +12,10 @@ authors:
 date-released: 2026-12-05
 version: "1.0.0"
 license: MIT
-abstract: "An explicit, all-cutoff half-unit tracking theorem in a calibrated prime-labelled SU(2) ensemble and a square-root criterion equivalent to ordinary RH. GitHub [GITHUB PLACEHOLDER]. DOI [DOI PLACEHOLDER]."
+doi: "10.5281/zenodo.24872028"
+repository-code: "https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS"
+url: "https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS"
+abstract: "An explicit, all-cutoff half-unit tracking theorem in a calibrated prime-labelled SU(2) ensemble and a square-root criterion equivalent to ordinary RH. GitHub https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS. DOI https://doi.org/10.5281/zenodo.24872028."
 preferred-citation:
   type: report
   title: "Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis"
@@ -28,3 +31,4 @@ preferred-citation:
   institution:
     name: XISOSIS
     city: Vienna
+  doi: "10.5281/zenodo.24872028"

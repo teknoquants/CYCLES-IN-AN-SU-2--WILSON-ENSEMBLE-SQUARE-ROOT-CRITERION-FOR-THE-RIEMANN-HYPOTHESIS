@@ -2,7 +2,7 @@
 
 Roger Cooperman and A.E. Petrunina V.V. · XISOSIS Institutional Research Paper · Vienna, 5 December 2026
 
-GitHub [GITHUB PLACEHOLDER] · DOI [DOI PLACEHOLDER]
+GitHub https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS · DOI https://doi.org/10.5281/zenodo.24872028
 
 ## Read the paper
 
@@ -54,6 +54,6 @@ The complete release fixes all dependency commits in lake-manifest.json. SHA256S
 
 ## Citation and licence
 
-Roger Cooperman and A.E. Petrunina V.V. (2026). **Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis**. XISOSIS, Vienna. GitHub [GITHUB PLACEHOLDER]. DOI [DOI PLACEHOLDER].
+Roger Cooperman and A.E. Petrunina V.V. (2026). **Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis**. XISOSIS, Vienna. GitHub https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS. DOI https://doi.org/10.5281/zenodo.24872028.
 
 MIT License. Copyright (c) 2026 Roger Cooperman; A.E. Petrunina V.V. The complete notice is in LICENSE, the authors’ licence citation is in AUTHORS-LICENCE-CITATION.txt and both notices appear in each Lean and Python file. Previously released W2 material retains its attribution.

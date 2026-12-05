@@ -1,6 +1,6 @@
 # Uniform Half-Unit Tracking of Prime-Labelled Cycles in an SU(2) Wilson Ensemble and a Square-Root Criterion for the Riemann Hypothesis
 
-GitHub [GITHUB PLACEHOLDER] · DOI [DOI PLACEHOLDER]
+GitHub https://github.com/teknoquants/CYCLES-IN-AN-SU-2--WILSON-ENSEMBLE-SQUARE-ROOT-CRITERION-FOR-THE-RIEMANN-HYPOTHESIS · DOI https://doi.org/10.5281/zenodo.24872028
 
 Run from the project root using Python 3.12.
 
